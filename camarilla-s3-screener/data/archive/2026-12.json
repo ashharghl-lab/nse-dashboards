@@ -4,7 +4,7 @@
   "sourceMonthKey": "2026-11",
   "sourceMonthLabel": "November 2026",
   "archived": false,
-  "generatedAt": "2026-12-21T00:34:46.440Z",
+  "generatedAt": "2026-12-21T18:32:01.076Z",
   "dataAsOf": "2026-12-18",
   "tradingDates": [
     "2026-12-01",
@@ -328,6 +328,41 @@
       "trafficLight": "AMBER"
     },
     {
+      "symbol": "DRREDDY",
+      "companyName": "Dr. Reddy's Laboratories Ltd.",
+      "industry": "Healthcare",
+      "latestClose": 1385.7,
+      "s3": 1347.21,
+      "s4": 1327.52,
+      "pivot": 1370.63,
+      "r3": 1386.59,
+      "r4": 1406.28,
+      "distFromS3Pct": 2.86,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 51.52,
+      "rsiDiv": false,
+      "histRising": true,
+      "adx": 25.3,
+      "rsVsNifty": -2.88,
+      "priorRangePct": 5.24,
+      "wickRatio": 0.64,
+      "rr": 0.02,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": 1,
+      "sectorQuartile": "top",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 64.88,
+      "trafficLight": "AMBER"
+    },
+    {
       "symbol": "ASIANPAINT",
       "companyName": "Asian Paints Ltd.",
       "industry": "Consumer Durables",
@@ -396,6 +431,42 @@
         "WEAK_SECTOR"
       ],
       "readinessScore": 58.98,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "GAIL",
+      "companyName": "GAIL (India) Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "latestClose": 189.53,
+      "s3": 184.16,
+      "s4": 177.69,
+      "pivot": 183.9,
+      "r3": 197.1,
+      "r4": 203.57,
+      "distFromS3Pct": 2.91,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 49.72,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 30.36,
+      "rsVsNifty": -2.23,
+      "priorRangePct": 12.34,
+      "wickRatio": 0.99,
+      "rr": 0.64,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": 17,
+      "sectorQuartile": "bottom",
+      "traps": [
+        "LOW_RR",
+        "WEAK_SECTOR"
+      ],
+      "readinessScore": 58.95,
       "trafficLight": "AMBER"
     },
     {
@@ -469,41 +540,6 @@
       "trafficLight": "AMBER"
     },
     {
-      "symbol": "DRREDDY",
-      "companyName": "Dr. Reddy's Laboratories Ltd.",
-      "industry": "Healthcare",
-      "latestClose": 1385.7,
-      "s3": 1347.21,
-      "s4": 1327.52,
-      "pivot": 1370.63,
-      "r3": 1386.59,
-      "r4": 1406.28,
-      "distFromS3Pct": 2.86,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 51.52,
-      "rsiDiv": false,
-      "histRising": true,
-      "adx": 25.3,
-      "rsVsNifty": -2.88,
-      "priorRangePct": 5.24,
-      "wickRatio": 0.64,
-      "rr": 0.02,
-      "annualZone": "Above Ann R3",
-      "hasGoldenConfluence": false,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": 1,
-      "sectorQuartile": "top",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 46.88,
-      "trafficLight": "AMBER"
-    },
-    {
       "symbol": "TBOTEK",
       "companyName": "TBO Tek Ltd.",
       "industry": "Consumer Services",
@@ -569,42 +605,6 @@
       "sectorQuartile": "mid",
       "traps": [],
       "readinessScore": 46.63,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "GAIL",
-      "companyName": "GAIL (India) Ltd.",
-      "industry": "Oil Gas & Consumable Fuels",
-      "latestClose": 189.53,
-      "s3": 184.16,
-      "s4": 177.69,
-      "pivot": 183.9,
-      "r3": 197.1,
-      "r4": 203.57,
-      "distFromS3Pct": 2.91,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 49.72,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 30.36,
-      "rsVsNifty": -2.23,
-      "priorRangePct": 12.34,
-      "wickRatio": 0.99,
-      "rr": 0.64,
-      "annualZone": "Above Ann R3",
-      "hasGoldenConfluence": false,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": 17,
-      "sectorQuartile": "bottom",
-      "traps": [
-        "LOW_RR",
-        "WEAK_SECTOR"
-      ],
-      "readinessScore": 40.95,
       "trafficLight": "AMBER"
     },
     {
@@ -1096,41 +1096,6 @@
       "trafficLight": "RED"
     },
     {
-      "symbol": "HYUNDAI",
-      "companyName": "Hyundai Motor India Ltd.",
-      "industry": "Automobile and Auto Components",
-      "latestClose": 1876,
-      "s3": 1900.78,
-      "s4": 1815.56,
-      "pivot": 2057.17,
-      "r3": 2071.22,
-      "r4": 2156.44,
-      "distFromS3Pct": -1.3,
-      "zone": "Just Below S3",
-      "above200": false,
-      "sma200Rising": false,
-      "rsi": 33.68,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 20.85,
-      "rsVsNifty": -12.54,
-      "priorRangePct": 15.6,
-      "wickRatio": 0.05,
-      "rr": 3.23,
-      "annualZone": "Below Ann S3",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": true,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": 4,
-      "sectorQuartile": "top",
-      "traps": [
-        "BELOW_FALLING_200DMA"
-      ],
-      "readinessScore": 28.5,
-      "trafficLight": "RED"
-    },
-    {
       "symbol": "BATAINDIA",
       "companyName": "Bata India Ltd.",
       "industry": "Consumer Durables",
@@ -1346,42 +1311,6 @@
       "trafficLight": "RED"
     },
     {
-      "symbol": "PCBL",
-      "companyName": "PCBL Chemical Ltd.",
-      "industry": "Chemicals",
-      "latestClose": 249.55,
-      "s3": 250.03,
-      "s4": 241.01,
-      "pivot": 268.75,
-      "r3": 268.07,
-      "r4": 277.09,
-      "distFromS3Pct": -0.19,
-      "zone": "Just Below S3",
-      "above200": false,
-      "sma200Rising": false,
-      "rsi": 33.86,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 24.95,
-      "rsVsNifty": -10.1,
-      "priorRangePct": 12.66,
-      "wickRatio": 0.35,
-      "rr": 2.17,
-      "annualZone": "Ann S3–P Zone",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": 16,
-      "sectorQuartile": "bottom",
-      "traps": [
-        "BELOW_FALLING_200DMA",
-        "WEAK_SECTOR"
-      ],
-      "readinessScore": 21.5,
-      "trafficLight": "RED"
-    },
-    {
       "symbol": "UTIAMC",
       "companyName": "UTI Asset Management Company Ltd.",
       "industry": "Financial Services",
@@ -1578,7 +1507,7 @@
       "priorRangePct": 19.3,
       "wickRatio": 0.09,
       "rr": 2.03,
-      "annualZone": "Below Ann S3",
+      "annualZone": "Below Ann S4",
       "hasGoldenConfluence": false,
       "isPriorWinner": true,
       "deliveryPct": null,
@@ -1613,7 +1542,7 @@
       "priorRangePct": 22.99,
       "wickRatio": 0.23,
       "rr": 1.68,
-      "annualZone": "Below Ann S3",
+      "annualZone": "Below Ann S4",
       "hasGoldenConfluence": false,
       "isPriorWinner": true,
       "deliveryPct": null,
@@ -1625,6 +1554,41 @@
         "WIDE_RANGE"
       ],
       "readinessScore": 12.3,
+      "trafficLight": "RED"
+    },
+    {
+      "symbol": "HYUNDAI",
+      "companyName": "Hyundai Motor India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "latestClose": 1876,
+      "s3": 1900.78,
+      "s4": 1815.56,
+      "pivot": 2057.17,
+      "r3": 2071.22,
+      "r4": 2156.44,
+      "distFromS3Pct": -1.3,
+      "zone": "Just Below S3",
+      "above200": false,
+      "sma200Rising": false,
+      "rsi": 33.68,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 20.85,
+      "rsVsNifty": -12.54,
+      "priorRangePct": 15.6,
+      "wickRatio": 0.05,
+      "rr": 3.23,
+      "annualZone": "Below Ann S3",
+      "hasGoldenConfluence": false,
+      "isPriorWinner": true,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": 4,
+      "sectorQuartile": "top",
+      "traps": [
+        "BELOW_FALLING_200DMA"
+      ],
+      "readinessScore": 10.5,
       "trafficLight": "RED"
     },
     {
@@ -1805,6 +1769,42 @@
         "WEAK_SECTOR"
       ],
       "readinessScore": 4.57,
+      "trafficLight": "RED"
+    },
+    {
+      "symbol": "PCBL",
+      "companyName": "PCBL Chemical Ltd.",
+      "industry": "Chemicals",
+      "latestClose": 249.55,
+      "s3": 250.03,
+      "s4": 241.01,
+      "pivot": 268.75,
+      "r3": 268.07,
+      "r4": 277.09,
+      "distFromS3Pct": -0.19,
+      "zone": "Just Below S3",
+      "above200": false,
+      "sma200Rising": false,
+      "rsi": 33.86,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 24.95,
+      "rsVsNifty": -10.1,
+      "priorRangePct": 12.66,
+      "wickRatio": 0.35,
+      "rr": 2.17,
+      "annualZone": "Below Ann S3",
+      "hasGoldenConfluence": false,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": 16,
+      "sectorQuartile": "bottom",
+      "traps": [
+        "BELOW_FALLING_200DMA",
+        "WEAK_SECTOR"
+      ],
+      "readinessScore": 3.5,
       "trafficLight": "RED"
     },
     {
@@ -2026,8 +2026,8 @@
     "touchCount": 163,
     "crossCount": 66,
     "s4SpringBonusCount": 20,
-    "confluenceCount": 82,
-    "greenCount": 48,
+    "confluenceCount": 81,
+    "greenCount": 49,
     "trapCount": 185,
     "approachingCount": 49,
     "holdingS3": 123,
@@ -5196,6 +5196,306 @@
       "readyRank": 11
     },
     {
+      "symbol": "TRENT",
+      "companyName": "Trent Ltd.",
+      "industry": "Consumer Services",
+      "triggerType": "touch",
+      "triggerDate": "2026-12-11",
+      "triggerClose": 3225,
+      "reclaimedAfterS4": true,
+      "abovePivotOnTrig": true,
+      "trigGreen": false,
+      "wickRatio": 0.48,
+      "priorRangePct": 11.04,
+      "triggerRelVol": 0.39,
+      "triggerDelPct": 46.31,
+      "latestDelPct": 89.42,
+      "prevMonth": {
+        "h": 3355.4,
+        "l": 2990,
+        "c": 3309,
+        "range": 365.4
+      },
+      "levels": {
+        "s4": 3108.03,
+        "s3": 3208.52,
+        "pivot": 3218.13,
+        "r3": 3409.48,
+        "r4": 3509.97
+      },
+      "planner": {
+        "entry50": 3225,
+        "hardStop": 3108.03,
+        "addOnAtPivot": 3218.13,
+        "target1": 3409.48,
+        "target2": 3509.97,
+        "rrRatio": 2.43
+      },
+      "tech": {
+        "sma50": 3106.8,
+        "sma200": 2875.27,
+        "above200": true,
+        "sma200Rising": true,
+        "rsi": 48.89,
+        "rsiDiv": false,
+        "macd": 20.45,
+        "macdSig": 48.92,
+        "histRising": true,
+        "adx": 28.24,
+        "rsVsNifty": -1.8
+      },
+      "annualZone": "Below Ann S3",
+      "annS3": 3299.19,
+      "annPivot": 5234.05,
+      "annStatus": "Below S3",
+      "isPriorWinner": false,
+      "hasGoldenConfluence": true,
+      "latestDate": "2026-12-18",
+      "latestClose": 3195.9,
+      "currentRetPct": -0.9,
+      "peakRetPct": 1.9,
+      "maxDrawdownPct": -3.74,
+      "daysTracked": 6,
+      "daysHeld": 2,
+      "holdRatePct": 33.33,
+      "hitR3Date": null,
+      "status": "Below S3",
+      "daily": {
+        "2026-12-01": {
+          "state": "pre",
+          "o": 3309,
+          "h": 3358,
+          "l": 3296.4,
+          "c": 3325,
+          "vol": 817162,
+          "delPct": 54.03,
+          "dailyChgPct": 0.48,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-02": {
+          "state": "pre",
+          "o": 3325,
+          "h": 3465,
+          "l": 3286.1,
+          "c": 3450,
+          "vol": 2459615,
+          "delPct": 39.79,
+          "dailyChgPct": 3.76,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-03": {
+          "state": "pre",
+          "o": 3451,
+          "h": 3463.2,
+          "l": 3372,
+          "c": 3445,
+          "vol": 1054703,
+          "delPct": 45.82,
+          "dailyChgPct": -0.14,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-04": {
+          "state": "pre",
+          "o": 3439.9,
+          "h": 3439.9,
+          "l": 3308,
+          "c": 3354.3,
+          "vol": 867233,
+          "delPct": 48.01,
+          "dailyChgPct": -2.63,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-07": {
+          "state": "pre",
+          "o": 3354.4,
+          "h": 3373.3,
+          "l": 3298,
+          "c": 3321.1,
+          "vol": 574174,
+          "delPct": 47.69,
+          "dailyChgPct": -0.99,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-08": {
+          "state": "pre",
+          "o": 3323.7,
+          "h": 3340.6,
+          "l": 3268,
+          "c": 3302,
+          "vol": 705184,
+          "delPct": 49.38,
+          "dailyChgPct": -0.58,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-09": {
+          "state": "pre",
+          "o": 3288.9,
+          "h": 3307.9,
+          "l": 3265.4,
+          "c": 3295,
+          "vol": 535284,
+          "delPct": 50.01,
+          "dailyChgPct": -0.21,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-10": {
+          "state": "pre",
+          "o": 3290,
+          "h": 3293.7,
+          "l": 3211.7,
+          "c": 3245.7,
+          "vol": 778980,
+          "delPct": 48.13,
+          "dailyChgPct": -1.5,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-11": {
+          "state": "trigger",
+          "o": 3231.3,
+          "h": 3245.7,
+          "l": 3206.1,
+          "c": 3225,
+          "vol": 343588,
+          "delPct": 46.31,
+          "dailyChgPct": -0.64,
+          "retPct": 0,
+          "isTrigger": true,
+          "hitR3": false
+        },
+        "2026-12-14": {
+          "state": "below_s3",
+          "o": 3267.8,
+          "h": 3267.8,
+          "l": 3151.5,
+          "c": 3164,
+          "vol": 620796,
+          "delPct": 42.23,
+          "dailyChgPct": -1.89,
+          "retPct": -1.89,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-15": {
+          "state": "below_s3",
+          "o": 3190,
+          "h": 3205.5,
+          "l": 3121.3,
+          "c": 3204.2,
+          "vol": 793691,
+          "delPct": 56.62,
+          "dailyChgPct": 1.27,
+          "retPct": -0.64,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-16": {
+          "state": "below_s3",
+          "o": 3176.1,
+          "h": 3188.3,
+          "l": 3104.5,
+          "c": 3155.3,
+          "vol": 1303959,
+          "delPct": 57.27,
+          "dailyChgPct": -1.53,
+          "retPct": -2.16,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-17": {
+          "state": "above_s3",
+          "o": 3149.1,
+          "h": 3249.6,
+          "l": 3140.1,
+          "c": 3221,
+          "vol": 1047840,
+          "delPct": 40.35,
+          "dailyChgPct": 2.08,
+          "retPct": -0.12,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-18": {
+          "state": "below_s3",
+          "o": 3209,
+          "h": 3286.3,
+          "l": 3147,
+          "c": 3195.9,
+          "vol": 11116751,
+          "delPct": 89.42,
+          "dailyChgPct": -0.78,
+          "retPct": -0.9,
+          "isTrigger": false,
+          "hitR3": false
+        }
+      },
+      "enrichment": {
+        "source": "Tapetide (cached)",
+        "updatedAt": "2026-12-18",
+        "deliveryPct": 89.42,
+        "triggerDeliveryPct": 57.27,
+        "deliveryByDate": {
+          "2026-12-01": 54.03,
+          "2026-12-02": 39.79,
+          "2026-12-03": 45.82,
+          "2026-12-04": 48.01,
+          "2026-12-07": 47.69,
+          "2026-12-08": 49.38,
+          "2026-12-09": 50.01,
+          "2026-12-10": 48.13,
+          "2026-12-11": 46.31,
+          "2026-12-14": 42.23,
+          "2026-12-15": 56.62,
+          "2026-12-16": 57.27,
+          "2026-12-17": 40.35,
+          "2026-12-18": 89.42
+        },
+        "tapetideScore": null,
+        "earningsStatus": null,
+        "promoterPledgePct": null,
+        "newsSummary": null,
+        "verdict": null
+      },
+      "sectorRank": 3,
+      "sectorAvgRet": 3.39,
+      "sectorQuartile": "top",
+      "traps": [],
+      "readinessScore": 71.64,
+      "readinessBreakdown": {
+        "trendPts": 20.1,
+        "rejPts": 18.92,
+        "momPts": 14,
+        "confPts": 10,
+        "convPts": 8.62
+      },
+      "rankScore": 38.02,
+      "scoreBreakdown": {
+        "returnPts": 12.42,
+        "peakPts": 2.53,
+        "holdPts": 6.67,
+        "delPts": 6.39,
+        "sigPts": 10
+      },
+      "trafficLight": "GREEN",
+      "rank": 145,
+      "readyRank": 12
+    },
+    {
       "symbol": "CHOLAFIN",
       "companyName": "Cholamandalam Investment and Finance Company Ltd.",
       "industry": "Financial Services",
@@ -5469,7 +5769,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 42,
-      "readyRank": 12
+      "readyRank": 13
     },
     {
       "symbol": "OBEROIRLTY",
@@ -5520,7 +5820,7 @@
         "adx": 27.37,
         "rsVsNifty": 0.25
       },
-      "annualZone": "Above Ann P",
+      "annualZone": "Ann S3–P Zone",
       "annS3": 1430.29,
       "annPivot": 1816.12,
       "annStatus": "Hit R3",
@@ -5745,7 +6045,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 173,
-      "readyRank": 13
+      "readyRank": 14
     },
     {
       "symbol": "BALKRISIND",
@@ -6021,7 +6321,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 27,
-      "readyRank": 14
+      "readyRank": 15
     },
     {
       "symbol": "KPIL",
@@ -6297,7 +6597,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 69,
-      "readyRank": 15
+      "readyRank": 16
     },
     {
       "symbol": "ANANDRATHI",
@@ -6571,7 +6871,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 21,
-      "readyRank": 16
+      "readyRank": 17
     },
     {
       "symbol": "REDINGTON",
@@ -6847,7 +7147,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 62,
-      "readyRank": 17
+      "readyRank": 18
     },
     {
       "symbol": "NUVOCO",
@@ -7123,7 +7423,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 214,
-      "readyRank": 18
+      "readyRank": 19
     },
     {
       "symbol": "BAJAJHLDNG",
@@ -7399,7 +7699,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 146,
-      "readyRank": 19
+      "readyRank": 20
     },
     {
       "symbol": "ENDURANCE",
@@ -7673,7 +7973,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 2,
-      "readyRank": 20
+      "readyRank": 21
     },
     {
       "symbol": "KPRMILL",
@@ -7947,7 +8247,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 34,
-      "readyRank": 21
+      "readyRank": 22
     },
     {
       "symbol": "ULTRACEMCO",
@@ -8249,7 +8549,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 158,
-      "readyRank": 22
+      "readyRank": 23
     },
     {
       "symbol": "ALKEM",
@@ -8300,7 +8600,7 @@
         "adx": 20.56,
         "rsVsNifty": 1.27
       },
-      "annualZone": "Above Ann P",
+      "annualZone": "Ann S3–P Zone",
       "annS3": 5128,
       "annPivot": 5288.72,
       "annStatus": "Holding S3",
@@ -8525,7 +8825,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 49,
-      "readyRank": 23
+      "readyRank": 24
     },
     {
       "symbol": "ASTERDM",
@@ -8799,7 +9099,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 1,
-      "readyRank": 24
+      "readyRank": 25
     },
     {
       "symbol": "SUNPHARMA",
@@ -9099,7 +9399,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 4,
-      "readyRank": 25
+      "readyRank": 26
     },
     {
       "symbol": "NTPC",
@@ -9401,7 +9701,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 177,
-      "readyRank": 26
+      "readyRank": 27
     },
     {
       "symbol": "PRESTIGE",
@@ -9678,7 +9978,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 217,
-      "readyRank": 27
+      "readyRank": 28
     },
     {
       "symbol": "LENSKART",
@@ -9954,7 +10254,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 66,
-      "readyRank": 28
+      "readyRank": 29
     },
     {
       "symbol": "TECHM",
@@ -10256,7 +10556,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 33,
-      "readyRank": 29
+      "readyRank": 30
     },
     {
       "symbol": "SOBHA",
@@ -10534,7 +10834,7 @@
       },
       "trafficLight": "RED",
       "rank": 89,
-      "readyRank": 30
+      "readyRank": 31
     },
     {
       "symbol": "JSWINFRA",
@@ -10810,7 +11110,309 @@
       },
       "trafficLight": "GREEN",
       "rank": 204,
-      "readyRank": 31
+      "readyRank": 32
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "companyName": "IndusInd Bank Ltd.",
+      "industry": "Financial Services",
+      "triggerType": "touch",
+      "triggerDate": "2026-12-04",
+      "triggerClose": 919.35,
+      "reclaimedAfterS4": false,
+      "abovePivotOnTrig": false,
+      "trigGreen": false,
+      "wickRatio": 0.83,
+      "priorRangePct": 18.64,
+      "triggerRelVol": 0.8,
+      "triggerDelPct": 32.97,
+      "latestDelPct": 74.94,
+      "prevMonth": {
+        "h": 1004.6,
+        "l": 827.5,
+        "c": 950,
+        "range": 177.1
+      },
+      "levels": {
+        "s4": 852.6,
+        "s3": 901.3,
+        "pivot": 927.37,
+        "r3": 998.7,
+        "r4": 1047.4
+      },
+      "planner": {
+        "entry50": 919.35,
+        "hardStop": 852.6,
+        "addOnAtPivot": 927.37,
+        "target1": 998.7,
+        "target2": 1047.4,
+        "rrRatio": 0
+      },
+      "tech": {
+        "sma50": 911.53,
+        "sma200": 926.75,
+        "above200": true,
+        "sma200Rising": true,
+        "rsi": 65.08,
+        "rsiDiv": false,
+        "macd": 20.08,
+        "macdSig": 16.52,
+        "histRising": true,
+        "adx": 35.06,
+        "rsVsNifty": 9.38
+      },
+      "annualZone": "Above Ann P",
+      "annS3": 732.05,
+      "annPivot": 852.25,
+      "annStatus": null,
+      "isPriorWinner": false,
+      "hasGoldenConfluence": true,
+      "latestDate": "2026-12-18",
+      "latestClose": 1015.45,
+      "currentRetPct": 10.45,
+      "peakRetPct": 10.45,
+      "maxDrawdownPct": -2.61,
+      "daysTracked": 11,
+      "daysHeld": 11,
+      "holdRatePct": 100,
+      "hitR3Date": "2026-12-15",
+      "status": "Hit R3",
+      "daily": {
+        "2026-12-01": {
+          "state": "pre",
+          "o": 949,
+          "h": 962.3,
+          "l": 935.65,
+          "c": 961.05,
+          "vol": 2259887,
+          "delPct": 50.61,
+          "dailyChgPct": 1.16,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-02": {
+          "state": "pre",
+          "o": 959,
+          "h": 959,
+          "l": 935,
+          "c": 935,
+          "vol": 2109824,
+          "delPct": 48.89,
+          "dailyChgPct": -2.71,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-03": {
+          "state": "pre",
+          "o": 941.4,
+          "h": 942.85,
+          "l": 916,
+          "c": 926,
+          "vol": 6112043,
+          "delPct": 65.85,
+          "dailyChgPct": -0.96,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-04": {
+          "state": "trigger",
+          "o": 923,
+          "h": 924.35,
+          "l": 895.4,
+          "c": 919.35,
+          "vol": 3489505,
+          "delPct": 32.97,
+          "dailyChgPct": -0.72,
+          "retPct": 0,
+          "isTrigger": true,
+          "hitR3": false
+        },
+        "2026-12-07": {
+          "state": "above_s3",
+          "o": 920.9,
+          "h": 937,
+          "l": 919,
+          "c": 932,
+          "vol": 2287752,
+          "delPct": 51.74,
+          "dailyChgPct": 1.38,
+          "retPct": 1.38,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-08": {
+          "state": "above_s3",
+          "o": 936.4,
+          "h": 948.95,
+          "l": 929.9,
+          "c": 937.5,
+          "vol": 2351457,
+          "delPct": 51.32,
+          "dailyChgPct": 0.59,
+          "retPct": 1.97,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-09": {
+          "state": "above_s3",
+          "o": 939,
+          "h": 978,
+          "l": 937.55,
+          "c": 978,
+          "vol": 3758305,
+          "delPct": 34.25,
+          "dailyChgPct": 4.32,
+          "retPct": 6.38,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-10": {
+          "state": "above_s3",
+          "o": 968,
+          "h": 984.7,
+          "l": 960.45,
+          "c": 969.9,
+          "vol": 2014207,
+          "delPct": 38.23,
+          "dailyChgPct": -0.83,
+          "retPct": 5.5,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-11": {
+          "state": "above_s3",
+          "o": 966,
+          "h": 979.7,
+          "l": 961.4,
+          "c": 974.75,
+          "vol": 1034445,
+          "delPct": 38.56,
+          "dailyChgPct": 0.5,
+          "retPct": 6.03,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-14": {
+          "state": "above_s3",
+          "o": 982,
+          "h": 998.7,
+          "l": 980.3,
+          "c": 986,
+          "vol": 2362676,
+          "delPct": 54.42,
+          "dailyChgPct": 1.15,
+          "retPct": 7.25,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-15": {
+          "state": "above_s3",
+          "o": 998.5,
+          "h": 1011.65,
+          "l": 963.7,
+          "c": 963.7,
+          "vol": 3089754,
+          "delPct": 37.25,
+          "dailyChgPct": -2.26,
+          "retPct": 4.82,
+          "isTrigger": false,
+          "hitR3": true
+        },
+        "2026-12-16": {
+          "state": "above_s3",
+          "o": 973,
+          "h": 985.5,
+          "l": 961.6,
+          "c": 981.85,
+          "vol": 3500396,
+          "delPct": 45.5,
+          "dailyChgPct": 1.88,
+          "retPct": 6.8,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-17": {
+          "state": "above_s3",
+          "o": 981,
+          "h": 988.75,
+          "l": 963.15,
+          "c": 985.7,
+          "vol": 1855240,
+          "delPct": 43.41,
+          "dailyChgPct": 0.39,
+          "retPct": 7.22,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-18": {
+          "state": "above_r3",
+          "o": 985.65,
+          "h": 1015.45,
+          "l": 977.9,
+          "c": 1015.45,
+          "vol": 6082152,
+          "delPct": 74.94,
+          "dailyChgPct": 3.02,
+          "retPct": 10.45,
+          "isTrigger": false,
+          "hitR3": true
+        }
+      },
+      "enrichment": {
+        "source": "Tapetide (cached)",
+        "updatedAt": "2026-12-18",
+        "deliveryPct": 74.94,
+        "triggerDeliveryPct": 32.97,
+        "deliveryByDate": {
+          "2026-12-01": 50.61,
+          "2026-12-02": 48.89,
+          "2026-12-03": 65.85,
+          "2026-12-04": 32.97,
+          "2026-12-07": 51.74,
+          "2026-12-08": 51.32,
+          "2026-12-09": 34.25,
+          "2026-12-10": 38.23,
+          "2026-12-11": 38.56,
+          "2026-12-14": 54.42,
+          "2026-12-15": 37.25,
+          "2026-12-16": 45.5,
+          "2026-12-17": 43.41,
+          "2026-12-18": 74.94
+        },
+        "tapetideScore": null,
+        "earningsStatus": null,
+        "promoterPledgePct": null,
+        "newsSummary": null,
+        "verdict": null
+      },
+      "sectorRank": 9,
+      "sectorAvgRet": -0.77,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_DELIVERY"
+      ],
+      "readinessScore": 64.98,
+      "readinessBreakdown": {
+        "trendPts": 25,
+        "rejPts": 12.32,
+        "momPts": 14,
+        "confPts": 10,
+        "convPts": 3.66
+      },
+      "rankScore": 75.61,
+      "scoreBreakdown": {
+        "returnPts": 32.29,
+        "peakPts": 13.93,
+        "holdPts": 20,
+        "delPts": 2.39,
+        "sigPts": 7
+      },
+      "trafficLight": "GREEN",
+      "rank": 12,
+      "readyRank": 33
     },
     {
       "symbol": "UNIONBANK",
@@ -11110,7 +11712,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 147,
-      "readyRank": 32
+      "readyRank": 34
     },
     {
       "symbol": "LAURUSLABS",
@@ -11384,7 +11986,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 9,
-      "readyRank": 33
+      "readyRank": 35
     },
     {
       "symbol": "TORNTPHARM",
@@ -11660,7 +12262,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 43,
-      "readyRank": 34
+      "readyRank": 36
     },
     {
       "symbol": "GRASIM",
@@ -11962,7 +12564,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 168,
-      "readyRank": 35
+      "readyRank": 37
     },
     {
       "symbol": "AJANTPHARM",
@@ -12238,7 +12840,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 103,
-      "readyRank": 36
+      "readyRank": 38
     },
     {
       "symbol": "MRF",
@@ -12514,7 +13116,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 60,
-      "readyRank": 37
+      "readyRank": 39
     },
     {
       "symbol": "UNITDSPR",
@@ -12814,7 +13416,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 100,
-      "readyRank": 38
+      "readyRank": 40
     },
     {
       "symbol": "ETERNAL",
@@ -13088,7 +13690,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 7,
-      "readyRank": 39
+      "readyRank": 41
     },
     {
       "symbol": "PTCIL",
@@ -13362,7 +13964,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 20,
-      "readyRank": 40
+      "readyRank": 42
     },
     {
       "symbol": "SBIN",
@@ -13662,7 +14264,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 110,
-      "readyRank": 41
+      "readyRank": 43
     },
     {
       "symbol": "GRAPHITE",
@@ -13938,307 +14540,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 25,
-      "readyRank": 42
-    },
-    {
-      "symbol": "TRENT",
-      "companyName": "Trent Ltd.",
-      "industry": "Consumer Services",
-      "triggerType": "touch",
-      "triggerDate": "2026-12-11",
-      "triggerClose": 3225,
-      "reclaimedAfterS4": true,
-      "abovePivotOnTrig": true,
-      "trigGreen": false,
-      "wickRatio": 0.48,
-      "priorRangePct": 11.04,
-      "triggerRelVol": 0.39,
-      "triggerDelPct": 46.31,
-      "latestDelPct": 89.42,
-      "prevMonth": {
-        "h": 3355.4,
-        "l": 2990,
-        "c": 3309,
-        "range": 365.4
-      },
-      "levels": {
-        "s4": 3108.03,
-        "s3": 3208.52,
-        "pivot": 3218.13,
-        "r3": 3409.48,
-        "r4": 3509.97
-      },
-      "planner": {
-        "entry50": 3225,
-        "hardStop": 3108.03,
-        "addOnAtPivot": 3218.13,
-        "target1": 3409.48,
-        "target2": 3509.97,
-        "rrRatio": 2.43
-      },
-      "tech": {
-        "sma50": 3106.8,
-        "sma200": 2875.27,
-        "above200": true,
-        "sma200Rising": true,
-        "rsi": 48.89,
-        "rsiDiv": false,
-        "macd": 20.45,
-        "macdSig": 48.92,
-        "histRising": true,
-        "adx": 28.24,
-        "rsVsNifty": -1.8
-      },
-      "annualZone": "Below Ann S3",
-      "annS3": 3299.19,
-      "annPivot": 5234.05,
-      "annStatus": "Below S3",
-      "isPriorWinner": false,
-      "hasGoldenConfluence": false,
-      "latestDate": "2026-12-18",
-      "latestClose": 3195.9,
-      "currentRetPct": -0.9,
-      "peakRetPct": 1.9,
-      "maxDrawdownPct": -3.74,
-      "daysTracked": 6,
-      "daysHeld": 2,
-      "holdRatePct": 33.33,
-      "hitR3Date": null,
-      "status": "Below S3",
-      "daily": {
-        "2026-12-01": {
-          "state": "pre",
-          "o": 3309,
-          "h": 3358,
-          "l": 3296.4,
-          "c": 3325,
-          "vol": 817162,
-          "delPct": 54.03,
-          "dailyChgPct": 0.48,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-02": {
-          "state": "pre",
-          "o": 3325,
-          "h": 3465,
-          "l": 3286.1,
-          "c": 3450,
-          "vol": 2459615,
-          "delPct": 39.79,
-          "dailyChgPct": 3.76,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-03": {
-          "state": "pre",
-          "o": 3451,
-          "h": 3463.2,
-          "l": 3372,
-          "c": 3445,
-          "vol": 1054703,
-          "delPct": 45.82,
-          "dailyChgPct": -0.14,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-04": {
-          "state": "pre",
-          "o": 3439.9,
-          "h": 3439.9,
-          "l": 3308,
-          "c": 3354.3,
-          "vol": 867233,
-          "delPct": 48.01,
-          "dailyChgPct": -2.63,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-07": {
-          "state": "pre",
-          "o": 3354.4,
-          "h": 3373.3,
-          "l": 3298,
-          "c": 3321.1,
-          "vol": 574174,
-          "delPct": 47.69,
-          "dailyChgPct": -0.99,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-08": {
-          "state": "pre",
-          "o": 3323.7,
-          "h": 3340.6,
-          "l": 3268,
-          "c": 3302,
-          "vol": 705184,
-          "delPct": 49.38,
-          "dailyChgPct": -0.58,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-09": {
-          "state": "pre",
-          "o": 3288.9,
-          "h": 3307.9,
-          "l": 3265.4,
-          "c": 3295,
-          "vol": 535284,
-          "delPct": 50.01,
-          "dailyChgPct": -0.21,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-10": {
-          "state": "pre",
-          "o": 3290,
-          "h": 3293.7,
-          "l": 3211.7,
-          "c": 3245.7,
-          "vol": 778980,
-          "delPct": 48.13,
-          "dailyChgPct": -1.5,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-11": {
-          "state": "trigger",
-          "o": 3231.3,
-          "h": 3245.7,
-          "l": 3206.1,
-          "c": 3225,
-          "vol": 343588,
-          "delPct": 46.31,
-          "dailyChgPct": -0.64,
-          "retPct": 0,
-          "isTrigger": true,
-          "hitR3": false
-        },
-        "2026-12-14": {
-          "state": "below_s3",
-          "o": 3267.8,
-          "h": 3267.8,
-          "l": 3151.5,
-          "c": 3164,
-          "vol": 620796,
-          "delPct": 42.23,
-          "dailyChgPct": -1.89,
-          "retPct": -1.89,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-15": {
-          "state": "below_s3",
-          "o": 3190,
-          "h": 3205.5,
-          "l": 3121.3,
-          "c": 3204.2,
-          "vol": 793691,
-          "delPct": 56.62,
-          "dailyChgPct": 1.27,
-          "retPct": -0.64,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-16": {
-          "state": "below_s3",
-          "o": 3176.1,
-          "h": 3188.3,
-          "l": 3104.5,
-          "c": 3155.3,
-          "vol": 1303959,
-          "delPct": 57.27,
-          "dailyChgPct": -1.53,
-          "retPct": -2.16,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-17": {
-          "state": "above_s3",
-          "o": 3149.1,
-          "h": 3249.6,
-          "l": 3140.1,
-          "c": 3221,
-          "vol": 1047840,
-          "delPct": 40.35,
-          "dailyChgPct": 2.08,
-          "retPct": -0.12,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-18": {
-          "state": "below_s3",
-          "o": 3209,
-          "h": 3286.3,
-          "l": 3147,
-          "c": 3195.9,
-          "vol": 11116751,
-          "delPct": 89.42,
-          "dailyChgPct": -0.78,
-          "retPct": -0.9,
-          "isTrigger": false,
-          "hitR3": false
-        }
-      },
-      "enrichment": {
-        "source": "Tapetide (cached)",
-        "updatedAt": "2026-12-18",
-        "deliveryPct": 89.42,
-        "triggerDeliveryPct": 57.27,
-        "deliveryByDate": {
-          "2026-12-01": 54.03,
-          "2026-12-02": 39.79,
-          "2026-12-03": 45.82,
-          "2026-12-04": 48.01,
-          "2026-12-07": 47.69,
-          "2026-12-08": 49.38,
-          "2026-12-09": 50.01,
-          "2026-12-10": 48.13,
-          "2026-12-11": 46.31,
-          "2026-12-14": 42.23,
-          "2026-12-15": 56.62,
-          "2026-12-16": 57.27,
-          "2026-12-17": 40.35,
-          "2026-12-18": 89.42
-        },
-        "tapetideScore": null,
-        "earningsStatus": null,
-        "promoterPledgePct": null,
-        "newsSummary": null,
-        "verdict": null
-      },
-      "sectorRank": 3,
-      "sectorAvgRet": 3.39,
-      "sectorQuartile": "top",
-      "traps": [],
-      "readinessScore": 61.64,
-      "readinessBreakdown": {
-        "trendPts": 20.1,
-        "rejPts": 18.92,
-        "momPts": 14,
-        "confPts": 0,
-        "convPts": 8.62
-      },
-      "rankScore": 38.02,
-      "scoreBreakdown": {
-        "returnPts": 12.42,
-        "peakPts": 2.53,
-        "holdPts": 6.67,
-        "delPts": 6.39,
-        "sigPts": 10
-      },
-      "trafficLight": "GREEN",
-      "rank": 145,
-      "readyRank": 43
+      "readyRank": 44
     },
     {
       "symbol": "CEMPRO",
@@ -14512,7 +14814,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 24,
-      "readyRank": 44
+      "readyRank": 45
     },
     {
       "symbol": "EXIDEIND",
@@ -14788,7 +15090,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 44,
-      "readyRank": 45
+      "readyRank": 46
     },
     {
       "symbol": "NYKAA",
@@ -15062,7 +15364,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 11,
-      "readyRank": 46
+      "readyRank": 47
     },
     {
       "symbol": "MOTHERSON",
@@ -15336,7 +15638,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 124,
-      "readyRank": 47
+      "readyRank": 48
     },
     {
       "symbol": "NAUKRI",
@@ -15610,7 +15912,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 19,
-      "readyRank": 48
+      "readyRank": 49
     },
     {
       "symbol": "DEVYANI",
@@ -15661,10 +15963,10 @@
         "adx": 15,
         "rsVsNifty": 2.24
       },
-      "annualZone": "Ann S3–P Zone",
+      "annualZone": "Below Ann S3",
       "annS3": 123.89,
       "annPivot": 159.98,
-      "annStatus": "Holding S3",
+      "annStatus": "Below S3",
       "isPriorWinner": false,
       "hasGoldenConfluence": true,
       "latestDate": "2026-12-18",
@@ -15886,7 +16188,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 77,
-      "readyRank": 49
+      "readyRank": 50
     },
     {
       "symbol": "DIXON",
@@ -16163,7 +16465,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 65,
-      "readyRank": 50
+      "readyRank": 51
     },
     {
       "symbol": "BAJAJFINSV",
@@ -16465,7 +16767,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 32,
-      "readyRank": 51
+      "readyRank": 52
     },
     {
       "symbol": "ATHERENERG",
@@ -16741,7 +17043,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 5,
-      "readyRank": 52
+      "readyRank": 53
     },
     {
       "symbol": "SHRIPISTON",
@@ -17015,7 +17317,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 3,
-      "readyRank": 53
+      "readyRank": 54
     },
     {
       "symbol": "BELRISE",
@@ -17292,7 +17594,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 53,
-      "readyRank": 54
+      "readyRank": 55
     },
     {
       "symbol": "POWERINDIA",
@@ -17569,7 +17871,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 64,
-      "readyRank": 55
+      "readyRank": 56
     },
     {
       "symbol": "JSWSTEEL",
@@ -17871,7 +18173,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 39,
-      "readyRank": 56
+      "readyRank": 57
     },
     {
       "symbol": "GLAND",
@@ -18145,7 +18447,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 119,
-      "readyRank": 57
+      "readyRank": 58
     },
     {
       "symbol": "TITAN",
@@ -18447,7 +18749,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 29,
-      "readyRank": 58
+      "readyRank": 59
     },
     {
       "symbol": "PAYTM",
@@ -18747,7 +19049,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 206,
-      "readyRank": 59
+      "readyRank": 60
     },
     {
       "symbol": "ITC",
@@ -19049,7 +19351,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 58,
-      "readyRank": 60
+      "readyRank": 61
     },
     {
       "symbol": "AUBANK",
@@ -19325,7 +19627,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 182,
-      "readyRank": 61
+      "readyRank": 62
     },
     {
       "symbol": "PHOENIXLTD",
@@ -19601,7 +19903,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 79,
-      "readyRank": 62
+      "readyRank": 63
     },
     {
       "symbol": "BIRET",
@@ -19879,7 +20181,7 @@
       },
       "trafficLight": "RED",
       "rank": 120,
-      "readyRank": 63
+      "readyRank": 64
     },
     {
       "symbol": "PGEL",
@@ -20156,7 +20458,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 96,
-      "readyRank": 64
+      "readyRank": 65
     },
     {
       "symbol": "JINDALSTEL",
@@ -20432,7 +20734,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 200,
-      "readyRank": 65
+      "readyRank": 66
     },
     {
       "symbol": "LICHSGFIN",
@@ -20483,7 +20785,7 @@
         "adx": 23.04,
         "rsVsNifty": -8.56
       },
-      "annualZone": "Above Ann P",
+      "annualZone": "Ann S3–P Zone",
       "annS3": 494.78,
       "annPivot": 556.58,
       "annStatus": "Hit R3",
@@ -20708,7 +21010,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 41,
-      "readyRank": 66
+      "readyRank": 67
     },
     {
       "symbol": "USHAMART",
@@ -20982,7 +21284,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 87,
-      "readyRank": 67
+      "readyRank": 68
     },
     {
       "symbol": "KARURVYSYA",
@@ -21256,7 +21558,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 196,
-      "readyRank": 68
+      "readyRank": 69
     },
     {
       "symbol": "GVT&D",
@@ -21530,7 +21832,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 141,
-      "readyRank": 69
+      "readyRank": 70
     },
     {
       "symbol": "BRIGADE",
@@ -21806,7 +22108,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 132,
-      "readyRank": 70
+      "readyRank": 71
     },
     {
       "symbol": "GABRIEL",
@@ -22083,7 +22385,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 16,
-      "readyRank": 71
+      "readyRank": 72
     },
     {
       "symbol": "ABDL",
@@ -22359,7 +22661,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 202,
-      "readyRank": 72
+      "readyRank": 73
     },
     {
       "symbol": "GMRAIRPORT",
@@ -22635,7 +22937,7 @@
       },
       "trafficLight": "GREEN",
       "rank": 171,
-      "readyRank": 73
+      "readyRank": 74
     },
     {
       "symbol": "VBL",
@@ -22938,585 +23240,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 70,
-      "readyRank": 74
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "companyName": "IndusInd Bank Ltd.",
-      "industry": "Financial Services",
-      "triggerType": "touch",
-      "triggerDate": "2026-12-04",
-      "triggerClose": 919.35,
-      "reclaimedAfterS4": false,
-      "abovePivotOnTrig": false,
-      "trigGreen": false,
-      "wickRatio": 0.83,
-      "priorRangePct": 18.64,
-      "triggerRelVol": 0.8,
-      "triggerDelPct": 32.97,
-      "latestDelPct": 74.94,
-      "prevMonth": {
-        "h": 1004.6,
-        "l": 827.5,
-        "c": 950,
-        "range": 177.1
-      },
-      "levels": {
-        "s4": 852.6,
-        "s3": 901.3,
-        "pivot": 927.37,
-        "r3": 998.7,
-        "r4": 1047.4
-      },
-      "planner": {
-        "entry50": 919.35,
-        "hardStop": 852.6,
-        "addOnAtPivot": 927.37,
-        "target1": 998.7,
-        "target2": 1047.4,
-        "rrRatio": 0
-      },
-      "tech": {
-        "sma50": 911.53,
-        "sma200": 926.75,
-        "above200": true,
-        "sma200Rising": true,
-        "rsi": 65.08,
-        "rsiDiv": false,
-        "macd": 20.08,
-        "macdSig": 16.52,
-        "histRising": true,
-        "adx": 35.06,
-        "rsVsNifty": 9.38
-      },
-      "annualZone": "Above Ann R3",
-      "annS3": 732.05,
-      "annPivot": 852.25,
-      "annStatus": null,
-      "isPriorWinner": false,
-      "hasGoldenConfluence": false,
-      "latestDate": "2026-12-18",
-      "latestClose": 1015.45,
-      "currentRetPct": 10.45,
-      "peakRetPct": 10.45,
-      "maxDrawdownPct": -2.61,
-      "daysTracked": 11,
-      "daysHeld": 11,
-      "holdRatePct": 100,
-      "hitR3Date": "2026-12-15",
-      "status": "Hit R3",
-      "daily": {
-        "2026-12-01": {
-          "state": "pre",
-          "o": 949,
-          "h": 962.3,
-          "l": 935.65,
-          "c": 961.05,
-          "vol": 2259887,
-          "delPct": 50.61,
-          "dailyChgPct": 1.16,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-02": {
-          "state": "pre",
-          "o": 959,
-          "h": 959,
-          "l": 935,
-          "c": 935,
-          "vol": 2109824,
-          "delPct": 48.89,
-          "dailyChgPct": -2.71,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-03": {
-          "state": "pre",
-          "o": 941.4,
-          "h": 942.85,
-          "l": 916,
-          "c": 926,
-          "vol": 6112043,
-          "delPct": 65.85,
-          "dailyChgPct": -0.96,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-04": {
-          "state": "trigger",
-          "o": 923,
-          "h": 924.35,
-          "l": 895.4,
-          "c": 919.35,
-          "vol": 3489505,
-          "delPct": 32.97,
-          "dailyChgPct": -0.72,
-          "retPct": 0,
-          "isTrigger": true,
-          "hitR3": false
-        },
-        "2026-12-07": {
-          "state": "above_s3",
-          "o": 920.9,
-          "h": 937,
-          "l": 919,
-          "c": 932,
-          "vol": 2287752,
-          "delPct": 51.74,
-          "dailyChgPct": 1.38,
-          "retPct": 1.38,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-08": {
-          "state": "above_s3",
-          "o": 936.4,
-          "h": 948.95,
-          "l": 929.9,
-          "c": 937.5,
-          "vol": 2351457,
-          "delPct": 51.32,
-          "dailyChgPct": 0.59,
-          "retPct": 1.97,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-09": {
-          "state": "above_s3",
-          "o": 939,
-          "h": 978,
-          "l": 937.55,
-          "c": 978,
-          "vol": 3758305,
-          "delPct": 34.25,
-          "dailyChgPct": 4.32,
-          "retPct": 6.38,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-10": {
-          "state": "above_s3",
-          "o": 968,
-          "h": 984.7,
-          "l": 960.45,
-          "c": 969.9,
-          "vol": 2014207,
-          "delPct": 38.23,
-          "dailyChgPct": -0.83,
-          "retPct": 5.5,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-11": {
-          "state": "above_s3",
-          "o": 966,
-          "h": 979.7,
-          "l": 961.4,
-          "c": 974.75,
-          "vol": 1034445,
-          "delPct": 38.56,
-          "dailyChgPct": 0.5,
-          "retPct": 6.03,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-14": {
-          "state": "above_s3",
-          "o": 982,
-          "h": 998.7,
-          "l": 980.3,
-          "c": 986,
-          "vol": 2362676,
-          "delPct": 54.42,
-          "dailyChgPct": 1.15,
-          "retPct": 7.25,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-15": {
-          "state": "above_s3",
-          "o": 998.5,
-          "h": 1011.65,
-          "l": 963.7,
-          "c": 963.7,
-          "vol": 3089754,
-          "delPct": 37.25,
-          "dailyChgPct": -2.26,
-          "retPct": 4.82,
-          "isTrigger": false,
-          "hitR3": true
-        },
-        "2026-12-16": {
-          "state": "above_s3",
-          "o": 973,
-          "h": 985.5,
-          "l": 961.6,
-          "c": 981.85,
-          "vol": 3500396,
-          "delPct": 45.5,
-          "dailyChgPct": 1.88,
-          "retPct": 6.8,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-17": {
-          "state": "above_s3",
-          "o": 981,
-          "h": 988.75,
-          "l": 963.15,
-          "c": 985.7,
-          "vol": 1855240,
-          "delPct": 43.41,
-          "dailyChgPct": 0.39,
-          "retPct": 7.22,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-18": {
-          "state": "above_r3",
-          "o": 985.65,
-          "h": 1015.45,
-          "l": 977.9,
-          "c": 1015.45,
-          "vol": 6082152,
-          "delPct": 74.94,
-          "dailyChgPct": 3.02,
-          "retPct": 10.45,
-          "isTrigger": false,
-          "hitR3": true
-        }
-      },
-      "enrichment": {
-        "source": "Tapetide (cached)",
-        "updatedAt": "2026-12-18",
-        "deliveryPct": 74.94,
-        "triggerDeliveryPct": 32.97,
-        "deliveryByDate": {
-          "2026-12-01": 50.61,
-          "2026-12-02": 48.89,
-          "2026-12-03": 65.85,
-          "2026-12-04": 32.97,
-          "2026-12-07": 51.74,
-          "2026-12-08": 51.32,
-          "2026-12-09": 34.25,
-          "2026-12-10": 38.23,
-          "2026-12-11": 38.56,
-          "2026-12-14": 54.42,
-          "2026-12-15": 37.25,
-          "2026-12-16": 45.5,
-          "2026-12-17": 43.41,
-          "2026-12-18": 74.94
-        },
-        "tapetideScore": null,
-        "earningsStatus": null,
-        "promoterPledgePct": null,
-        "newsSummary": null,
-        "verdict": null
-      },
-      "sectorRank": 9,
-      "sectorAvgRet": -0.77,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_DELIVERY"
-      ],
-      "readinessScore": 54.98,
-      "readinessBreakdown": {
-        "trendPts": 25,
-        "rejPts": 12.32,
-        "momPts": 14,
-        "confPts": 0,
-        "convPts": 3.66
-      },
-      "rankScore": 75.61,
-      "scoreBreakdown": {
-        "returnPts": 32.29,
-        "peakPts": 13.93,
-        "holdPts": 20,
-        "delPts": 2.39,
-        "sigPts": 7
-      },
-      "trafficLight": "AMBER",
-      "rank": 12,
       "readyRank": 75
-    },
-    {
-      "symbol": "APOLLOTYRE",
-      "companyName": "Apollo Tyres Ltd.",
-      "industry": "Automobile and Auto Components",
-      "triggerType": "touch",
-      "triggerDate": "2026-12-03",
-      "triggerClose": 413.4,
-      "reclaimedAfterS4": false,
-      "abovePivotOnTrig": false,
-      "trigGreen": false,
-      "wickRatio": 0.68,
-      "priorRangePct": 13.59,
-      "triggerRelVol": 0.76,
-      "triggerDelPct": 48.62,
-      "latestDelPct": 58.86,
-      "prevMonth": {
-        "h": 439.8,
-        "l": 382,
-        "c": 425.25,
-        "range": 57.8
-      },
-      "levels": {
-        "s4": 393.46,
-        "s3": 409.36,
-        "pivot": 415.68,
-        "r3": 441.14,
-        "r4": 457.04
-      },
-      "planner": {
-        "entry50": 413.4,
-        "hardStop": 393.46,
-        "addOnAtPivot": 415.68,
-        "target1": 441.14,
-        "target2": 457.04,
-        "rrRatio": 0.04
-      },
-      "tech": {
-        "sma50": 415.44,
-        "sma200": 419.66,
-        "above200": true,
-        "sma200Rising": false,
-        "rsi": 55.9,
-        "rsiDiv": false,
-        "macd": 8.85,
-        "macdSig": 7.64,
-        "histRising": false,
-        "adx": 40.99,
-        "rsVsNifty": 3.8
-      },
-      "annualZone": "Below Ann S3",
-      "annS3": 453.36,
-      "annPivot": 470.47,
-      "annStatus": "Below S3",
-      "isPriorWinner": false,
-      "hasGoldenConfluence": true,
-      "latestDate": "2026-12-18",
-      "latestClose": 439.1,
-      "currentRetPct": 6.22,
-      "peakRetPct": 12.42,
-      "maxDrawdownPct": -1.27,
-      "daysTracked": 12,
-      "daysHeld": 12,
-      "holdRatePct": 100,
-      "hitR3Date": "2026-12-11",
-      "status": "Hit R3",
-      "daily": {
-        "2026-12-01": {
-          "state": "pre",
-          "o": 425.25,
-          "h": 431.35,
-          "l": 423.5,
-          "c": 428.25,
-          "vol": 374790,
-          "delPct": 57.68,
-          "dailyChgPct": 0.71,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-02": {
-          "state": "pre",
-          "o": 426.5,
-          "h": 427.45,
-          "l": 411.3,
-          "c": 412.85,
-          "vol": 683829,
-          "delPct": 58.24,
-          "dailyChgPct": -3.6,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-03": {
-          "state": "trigger",
-          "o": 414.9,
-          "h": 415.9,
-          "l": 408.15,
-          "c": 413.4,
-          "vol": 833337,
-          "delPct": 48.62,
-          "dailyChgPct": 0.13,
-          "retPct": 0,
-          "isTrigger": true,
-          "hitR3": false
-        },
-        "2026-12-04": {
-          "state": "above_s3",
-          "o": 415.75,
-          "h": 418.4,
-          "l": 410.6,
-          "c": 411.35,
-          "vol": 326025,
-          "delPct": 47.14,
-          "dailyChgPct": -0.5,
-          "retPct": -0.5,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-07": {
-          "state": "above_s3",
-          "o": 412,
-          "h": 416.75,
-          "l": 410,
-          "c": 415.65,
-          "vol": 342267,
-          "delPct": 44.51,
-          "dailyChgPct": 1.05,
-          "retPct": 0.54,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-08": {
-          "state": "above_s3",
-          "o": 417,
-          "h": 419.5,
-          "l": 414.2,
-          "c": 416.6,
-          "vol": 648479,
-          "delPct": 55.46,
-          "dailyChgPct": 0.23,
-          "retPct": 0.77,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-09": {
-          "state": "above_s3",
-          "o": 415.05,
-          "h": 431,
-          "l": 415.05,
-          "c": 429.85,
-          "vol": 1562090,
-          "delPct": 48.39,
-          "dailyChgPct": 3.18,
-          "retPct": 3.98,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-10": {
-          "state": "above_s3",
-          "o": 428.05,
-          "h": 440.75,
-          "l": 428,
-          "c": 435.7,
-          "vol": 1920424,
-          "delPct": 40.02,
-          "dailyChgPct": 1.36,
-          "retPct": 5.39,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-11": {
-          "state": "above_r3",
-          "o": 435.7,
-          "h": 458.7,
-          "l": 432.55,
-          "c": 456.8,
-          "vol": 4882732,
-          "delPct": 25.83,
-          "dailyChgPct": 4.84,
-          "retPct": 10.5,
-          "isTrigger": false,
-          "hitR3": true
-        },
-        "2026-12-14": {
-          "state": "above_r3",
-          "o": 459,
-          "h": 464.5,
-          "l": 450.35,
-          "c": 462.5,
-          "vol": 2182310,
-          "delPct": 39.6,
-          "dailyChgPct": 1.25,
-          "retPct": 11.88,
-          "isTrigger": false,
-          "hitR3": true
-        },
-        "2026-12-15": {
-          "state": "above_r3",
-          "o": 462.5,
-          "h": 464.75,
-          "l": 451.6,
-          "c": 455.35,
-          "vol": 1000823,
-          "delPct": 54.2,
-          "dailyChgPct": -1.55,
-          "retPct": 10.15,
-          "isTrigger": false,
-          "hitR3": true
-        },
-        "2026-12-16": {
-          "state": "above_r3",
-          "o": 453,
-          "h": 455.65,
-          "l": 443.05,
-          "c": 446.6,
-          "vol": 992517,
-          "delPct": 58.51,
-          "dailyChgPct": -1.92,
-          "retPct": 8.03,
-          "isTrigger": false,
-          "hitR3": true
-        },
-        "2026-12-17": {
-          "state": "above_r3",
-          "o": 444,
-          "h": 446.1,
-          "l": 438.05,
-          "c": 442.25,
-          "vol": 626065,
-          "delPct": 52.6,
-          "dailyChgPct": -0.97,
-          "retPct": 6.98,
-          "isTrigger": false,
-          "hitR3": true
-        },
-        "2026-12-18": {
-          "state": "above_s3",
-          "o": 440.35,
-          "h": 447.05,
-          "l": 436.5,
-          "c": 439.1,
-          "vol": 893873,
-          "delPct": 58.86,
-          "dailyChgPct": -0.71,
-          "retPct": 6.22,
-          "isTrigger": false,
-          "hitR3": true
-        }
-      },
-      "enrichment": null,
-      "sectorRank": 4,
-      "sectorAvgRet": 3.28,
-      "sectorQuartile": "top",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 54.76,
-      "readinessBreakdown": {
-        "trendPts": 17.9,
-        "rejPts": 11.72,
-        "momPts": 8,
-        "confPts": 10,
-        "convPts": 7.14
-      },
-      "rankScore": 75.53,
-      "scoreBreakdown": {
-        "returnPts": 24.88,
-        "peakPts": 16.56,
-        "holdPts": 20,
-        "delPts": 7.09,
-        "sigPts": 7
-      },
-      "trafficLight": "AMBER",
-      "rank": 13,
-      "readyRank": 76
     },
     {
       "symbol": "SIEMENS",
@@ -23793,7 +23517,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 22,
-      "readyRank": 77
+      "readyRank": 76
     },
     {
       "symbol": "HCLTECH",
@@ -24069,7 +23793,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 15,
-      "readyRank": 78
+      "readyRank": 77
     },
     {
       "symbol": "SAIL",
@@ -24371,7 +24095,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 185,
-      "readyRank": 79
+      "readyRank": 78
     },
     {
       "symbol": "DLF",
@@ -24675,7 +24399,7 @@
       },
       "trafficLight": "RED",
       "rank": 126,
-      "readyRank": 80
+      "readyRank": 79
     },
     {
       "symbol": "RADICO",
@@ -24949,7 +24673,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 194,
-      "readyRank": 81
+      "readyRank": 80
     },
     {
       "symbol": "KIMS",
@@ -25225,7 +24949,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 84,
-      "readyRank": 82
+      "readyRank": 81
     },
     {
       "symbol": "DMART",
@@ -25503,7 +25227,7 @@
       },
       "trafficLight": "RED",
       "rank": 134,
-      "readyRank": 83
+      "readyRank": 82
     },
     {
       "symbol": "IGIL",
@@ -25781,7 +25505,7 @@
       },
       "trafficLight": "RED",
       "rank": 38,
-      "readyRank": 84
+      "readyRank": 83
     },
     {
       "symbol": "JSWENERGY",
@@ -26055,7 +25779,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 95,
-      "readyRank": 85
+      "readyRank": 84
     },
     {
       "symbol": "AIIL",
@@ -26106,10 +25830,10 @@
         "adx": 15.37,
         "rsVsNifty": -8.91
       },
-      "annualZone": "Ann S3–P Zone",
+      "annualZone": "Below Ann S3",
       "annS3": 517.05,
       "annPivot": 518.51,
-      "annStatus": "Holding S3",
+      "annStatus": "Below S3",
       "isPriorWinner": true,
       "hasGoldenConfluence": true,
       "latestDate": "2026-12-18",
@@ -26329,7 +26053,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 198,
-      "readyRank": 86
+      "readyRank": 85
     },
     {
       "symbol": "HINDALCO",
@@ -26632,7 +26356,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 54,
-      "readyRank": 87
+      "readyRank": 86
     },
     {
       "symbol": "TCS",
@@ -26932,7 +26656,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 71,
-      "readyRank": 88
+      "readyRank": 87
     },
     {
       "symbol": "WELCORP",
@@ -27209,7 +26933,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 55,
-      "readyRank": 89
+      "readyRank": 88
     },
     {
       "symbol": "CGCL",
@@ -27485,7 +27209,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 10,
-      "readyRank": 90
+      "readyRank": 89
     },
     {
       "symbol": "SYNGENE",
@@ -27761,7 +27485,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 67,
-      "readyRank": 91
+      "readyRank": 90
     },
     {
       "symbol": "LODHA",
@@ -28039,7 +27763,7 @@
       },
       "trafficLight": "RED",
       "rank": 156,
-      "readyRank": 92
+      "readyRank": 91
     },
     {
       "symbol": "NUVAMA",
@@ -28315,7 +28039,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 68,
-      "readyRank": 93
+      "readyRank": 92
     },
     {
       "symbol": "ELECON",
@@ -28589,7 +28313,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 188,
-      "readyRank": 94
+      "readyRank": 93
     },
     {
       "symbol": "LTF",
@@ -28643,7 +28367,7 @@
       "annualZone": "Above Ann P",
       "annS3": 264.42,
       "annPivot": 253.92,
-      "annStatus": "Holding S3",
+      "annStatus": "Below S3",
       "isPriorWinner": true,
       "hasGoldenConfluence": true,
       "latestDate": "2026-12-18",
@@ -28865,7 +28589,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 130,
-      "readyRank": 95
+      "readyRank": 94
     },
     {
       "symbol": "EMCURE",
@@ -29142,7 +28866,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 14,
-      "readyRank": 96
+      "readyRank": 95
     },
     {
       "symbol": "TIMKEN",
@@ -29419,7 +29143,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 72,
-      "readyRank": 97
+      "readyRank": 96
     },
     {
       "symbol": "CUB",
@@ -29695,7 +29419,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 225,
-      "readyRank": 98
+      "readyRank": 97
     },
     {
       "symbol": "NATIONALUM",
@@ -29997,7 +29721,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 128,
-      "readyRank": 99
+      "readyRank": 98
     },
     {
       "symbol": "GODREJPROP",
@@ -30275,7 +29999,7 @@
       },
       "trafficLight": "RED",
       "rank": 94,
-      "readyRank": 100
+      "readyRank": 99
     },
     {
       "symbol": "OLAELEC",
@@ -30551,7 +30275,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 189,
-      "readyRank": 101
+      "readyRank": 100
     },
     {
       "symbol": "PNBHOUSING",
@@ -30827,7 +30551,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 143,
-      "readyRank": 102
+      "readyRank": 101
     },
     {
       "symbol": "COALINDIA",
@@ -31131,7 +30855,7 @@
       },
       "trafficLight": "RED",
       "rank": 91,
-      "readyRank": 103
+      "readyRank": 102
     },
     {
       "symbol": "SAGILITY",
@@ -31405,309 +31129,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 151,
-      "readyRank": 104
-    },
-    {
-      "symbol": "CANBK",
-      "companyName": "Canara Bank",
-      "industry": "Financial Services",
-      "triggerType": "touch",
-      "triggerDate": "2026-12-03",
-      "triggerClose": 128.38,
-      "reclaimedAfterS4": false,
-      "abovePivotOnTrig": false,
-      "trigGreen": false,
-      "wickRatio": 0.22,
-      "priorRangePct": 17.38,
-      "triggerRelVol": 0.94,
-      "triggerDelPct": 49.42,
-      "latestDelPct": 37.25,
-      "prevMonth": {
-        "h": 140.3,
-        "l": 117.01,
-        "c": 133.99,
-        "range": 23.29
-      },
-      "levels": {
-        "s4": 121.18,
-        "s3": 127.59,
-        "pivot": 130.43,
-        "r3": 140.39,
-        "r4": 146.8
-      },
-      "planner": {
-        "entry50": 128.38,
-        "hardStop": 121.18,
-        "addOnAtPivot": 130.43,
-        "target1": 140.39,
-        "target2": 146.8,
-        "rrRatio": 1.3
-      },
-      "tech": {
-        "sma50": 126.57,
-        "sma200": 130.09,
-        "above200": false,
-        "sma200Rising": false,
-        "rsi": 48.94,
-        "rsiDiv": false,
-        "macd": 0.26,
-        "macdSig": 1.35,
-        "histRising": true,
-        "adx": 22.07,
-        "rsVsNifty": -4.87
-      },
-      "annualZone": "Below Ann S3",
-      "annS3": 133.08,
-      "annPivot": 130.5,
-      "annStatus": "Below S3",
-      "isPriorWinner": true,
-      "hasGoldenConfluence": true,
-      "latestDate": "2026-12-18",
-      "latestClose": 129.55,
-      "currentRetPct": 0.91,
-      "peakRetPct": 8.33,
-      "maxDrawdownPct": -2.63,
-      "daysTracked": 12,
-      "daysHeld": 10,
-      "holdRatePct": 83.33,
-      "hitR3Date": null,
-      "status": "Holding S3",
-      "daily": {
-        "2026-12-01": {
-          "state": "pre",
-          "o": 133.05,
-          "h": 134.75,
-          "l": 131.99,
-          "c": 131.99,
-          "vol": 21260525,
-          "delPct": 54.28,
-          "dailyChgPct": -1.49,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-02": {
-          "state": "pre",
-          "o": 131.7,
-          "h": 132.1,
-          "l": 129.24,
-          "c": 130.85,
-          "vol": 21674551,
-          "delPct": 49.5,
-          "dailyChgPct": -0.86,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-03": {
-          "state": "trigger",
-          "o": 131.1,
-          "h": 131.2,
-          "l": 127.57,
-          "c": 128.38,
-          "vol": 28439984,
-          "delPct": 49.42,
-          "dailyChgPct": -1.89,
-          "retPct": 0,
-          "isTrigger": true,
-          "hitR3": false
-        },
-        "2026-12-04": {
-          "state": "above_s3",
-          "o": 128.38,
-          "h": 131.47,
-          "l": 126.3,
-          "c": 131.47,
-          "vol": 43538808,
-          "delPct": 37.83,
-          "dailyChgPct": 2.41,
-          "retPct": 2.41,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-07": {
-          "state": "above_s3",
-          "o": 131.8,
-          "h": 134,
-          "l": 130.68,
-          "c": 134,
-          "vol": 23811831,
-          "delPct": 38.56,
-          "dailyChgPct": 1.92,
-          "retPct": 4.38,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-08": {
-          "state": "above_s3",
-          "o": 134,
-          "h": 136.38,
-          "l": 132.5,
-          "c": 132.96,
-          "vol": 32783331,
-          "delPct": 42.8,
-          "dailyChgPct": -0.78,
-          "retPct": 3.57,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-09": {
-          "state": "above_s3",
-          "o": 133,
-          "h": 137.85,
-          "l": 132.8,
-          "c": 136,
-          "vol": 40963693,
-          "delPct": 48.23,
-          "dailyChgPct": 2.29,
-          "retPct": 5.94,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-10": {
-          "state": "above_s3",
-          "o": 136.1,
-          "h": 139.08,
-          "l": 135.52,
-          "c": 135.8,
-          "vol": 29765756,
-          "delPct": 38.89,
-          "dailyChgPct": -0.15,
-          "retPct": 5.78,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-11": {
-          "state": "above_s3",
-          "o": 135.3,
-          "h": 136.22,
-          "l": 132.62,
-          "c": 136,
-          "vol": 24274464,
-          "delPct": 36.96,
-          "dailyChgPct": 0.15,
-          "retPct": 5.94,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-14": {
-          "state": "above_s3",
-          "o": 133.5,
-          "h": 134.08,
-          "l": 130.2,
-          "c": 131.13,
-          "vol": 28848952,
-          "delPct": 43.78,
-          "dailyChgPct": -3.58,
-          "retPct": 2.14,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-15": {
-          "state": "above_s3",
-          "o": 131.15,
-          "h": 132.25,
-          "l": 129.6,
-          "c": 129.74,
-          "vol": 18330715,
-          "delPct": 46.37,
-          "dailyChgPct": -1.06,
-          "retPct": 1.06,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-16": {
-          "state": "below_s3",
-          "o": 129.55,
-          "h": 130.2,
-          "l": 125.02,
-          "c": 126.01,
-          "vol": 27943315,
-          "delPct": 40.8,
-          "dailyChgPct": -2.87,
-          "retPct": -1.85,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-17": {
-          "state": "below_s3",
-          "o": 126,
-          "h": 126.75,
-          "l": 125.31,
-          "c": 125.4,
-          "vol": 15575040,
-          "delPct": 37.55,
-          "dailyChgPct": -0.48,
-          "retPct": -2.32,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-18": {
-          "state": "above_s3",
-          "o": 126,
-          "h": 129.55,
-          "l": 125,
-          "c": 129.55,
-          "vol": 24630373,
-          "delPct": 37.25,
-          "dailyChgPct": 3.31,
-          "retPct": 0.91,
-          "isTrigger": false,
-          "hitR3": false
-        }
-      },
-      "enrichment": {
-        "source": "Tapetide (cached)",
-        "updatedAt": "2026-12-18",
-        "deliveryPct": 37.25,
-        "triggerDeliveryPct": 37.25,
-        "deliveryByDate": {
-          "2026-12-01": 54.28,
-          "2026-12-02": 49.5,
-          "2026-12-03": 49.42,
-          "2026-12-04": 37.83,
-          "2026-12-07": 38.56,
-          "2026-12-08": 42.8,
-          "2026-12-09": 48.23,
-          "2026-12-10": 38.89,
-          "2026-12-11": 36.96,
-          "2026-12-14": 43.78,
-          "2026-12-15": 46.37,
-          "2026-12-16": 40.8,
-          "2026-12-17": 37.55,
-          "2026-12-18": 37.25
-        },
-        "tapetideScore": null,
-        "earningsStatus": null,
-        "promoterPledgePct": null,
-        "newsSummary": null,
-        "verdict": null
-      },
-      "sectorRank": 9,
-      "sectorAvgRet": -0.77,
-      "sectorQuartile": "mid",
-      "traps": [
-        "BELOW_FALLING_200DMA"
-      ],
-      "readinessScore": 47.76,
-      "readinessBreakdown": {
-        "trendPts": 1.56,
-        "rejPts": 9.88,
-        "momPts": 14,
-        "confPts": 15,
-        "convPts": 7.32
-      },
-      "rankScore": 57.69,
-      "scoreBreakdown": {
-        "returnPts": 15.59,
-        "peakPts": 11.11,
-        "holdPts": 16.67,
-        "delPts": 7.33,
-        "sigPts": 7
-      },
-      "trafficLight": "AMBER",
-      "rank": 46,
-      "readyRank": 105
+      "readyRank": 103
     },
     {
       "symbol": "SHRIRAMFIN",
@@ -32009,7 +31431,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 109,
-      "readyRank": 106
+      "readyRank": 104
     },
     {
       "symbol": "YESBANK",
@@ -32287,7 +31709,7 @@
       },
       "trafficLight": "RED",
       "rank": 35,
-      "readyRank": 107
+      "readyRank": 105
     },
     {
       "symbol": "NHPC",
@@ -32561,7 +31983,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 142,
-      "readyRank": 108
+      "readyRank": 106
     },
     {
       "symbol": "CROMPTON",
@@ -32839,7 +32261,7 @@
       },
       "trafficLight": "RED",
       "rank": 23,
-      "readyRank": 109
+      "readyRank": 107
     },
     {
       "symbol": "TATATECH",
@@ -33113,7 +32535,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 135,
-      "readyRank": 110
+      "readyRank": 108
     },
     {
       "symbol": "SARDAEN",
@@ -33390,7 +32812,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 111,
-      "readyRank": 111
+      "readyRank": 109
     },
     {
       "symbol": "POLYCAB",
@@ -33666,7 +33088,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 48,
-      "readyRank": 112
+      "readyRank": 110
     },
     {
       "symbol": "TMCV",
@@ -33942,7 +33364,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 26,
-      "readyRank": 113
+      "readyRank": 111
     },
     {
       "symbol": "HDFCLIFE",
@@ -34244,7 +33666,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 36,
-      "readyRank": 114
+      "readyRank": 112
     },
     {
       "symbol": "ZYDUSWELL",
@@ -34518,7 +33940,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 98,
-      "readyRank": 115
+      "readyRank": 113
     },
     {
       "symbol": "MPHASIS",
@@ -34795,7 +34217,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 50,
-      "readyRank": 116
+      "readyRank": 114
     },
     {
       "symbol": "MAHABANK",
@@ -35072,7 +34494,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 82,
-      "readyRank": 117
+      "readyRank": 115
     },
     {
       "symbol": "KIRLOSENG",
@@ -35348,7 +34770,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 149,
-      "readyRank": 118
+      "readyRank": 116
     },
     {
       "symbol": "KPITTECH",
@@ -35625,7 +35047,283 @@
       },
       "trafficLight": "AMBER",
       "rank": 45,
-      "readyRank": 119
+      "readyRank": 117
+    },
+    {
+      "symbol": "APOLLOTYRE",
+      "companyName": "Apollo Tyres Ltd.",
+      "industry": "Automobile and Auto Components",
+      "triggerType": "touch",
+      "triggerDate": "2026-12-03",
+      "triggerClose": 413.4,
+      "reclaimedAfterS4": false,
+      "abovePivotOnTrig": false,
+      "trigGreen": false,
+      "wickRatio": 0.68,
+      "priorRangePct": 13.59,
+      "triggerRelVol": 0.76,
+      "triggerDelPct": 48.62,
+      "latestDelPct": 58.86,
+      "prevMonth": {
+        "h": 439.8,
+        "l": 382,
+        "c": 425.25,
+        "range": 57.8
+      },
+      "levels": {
+        "s4": 393.46,
+        "s3": 409.36,
+        "pivot": 415.68,
+        "r3": 441.14,
+        "r4": 457.04
+      },
+      "planner": {
+        "entry50": 413.4,
+        "hardStop": 393.46,
+        "addOnAtPivot": 415.68,
+        "target1": 441.14,
+        "target2": 457.04,
+        "rrRatio": 0.04
+      },
+      "tech": {
+        "sma50": 415.44,
+        "sma200": 419.66,
+        "above200": true,
+        "sma200Rising": false,
+        "rsi": 55.9,
+        "rsiDiv": false,
+        "macd": 8.85,
+        "macdSig": 7.64,
+        "histRising": false,
+        "adx": 40.99,
+        "rsVsNifty": 3.8
+      },
+      "annualZone": "Below Ann S3",
+      "annS3": 453.36,
+      "annPivot": 470.47,
+      "annStatus": "Below S3",
+      "isPriorWinner": false,
+      "hasGoldenConfluence": false,
+      "latestDate": "2026-12-18",
+      "latestClose": 439.1,
+      "currentRetPct": 6.22,
+      "peakRetPct": 12.42,
+      "maxDrawdownPct": -1.27,
+      "daysTracked": 12,
+      "daysHeld": 12,
+      "holdRatePct": 100,
+      "hitR3Date": "2026-12-11",
+      "status": "Hit R3",
+      "daily": {
+        "2026-12-01": {
+          "state": "pre",
+          "o": 425.25,
+          "h": 431.35,
+          "l": 423.5,
+          "c": 428.25,
+          "vol": 374790,
+          "delPct": 57.68,
+          "dailyChgPct": 0.71,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-02": {
+          "state": "pre",
+          "o": 426.5,
+          "h": 427.45,
+          "l": 411.3,
+          "c": 412.85,
+          "vol": 683829,
+          "delPct": 58.24,
+          "dailyChgPct": -3.6,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-03": {
+          "state": "trigger",
+          "o": 414.9,
+          "h": 415.9,
+          "l": 408.15,
+          "c": 413.4,
+          "vol": 833337,
+          "delPct": 48.62,
+          "dailyChgPct": 0.13,
+          "retPct": 0,
+          "isTrigger": true,
+          "hitR3": false
+        },
+        "2026-12-04": {
+          "state": "above_s3",
+          "o": 415.75,
+          "h": 418.4,
+          "l": 410.6,
+          "c": 411.35,
+          "vol": 326025,
+          "delPct": 47.14,
+          "dailyChgPct": -0.5,
+          "retPct": -0.5,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-07": {
+          "state": "above_s3",
+          "o": 412,
+          "h": 416.75,
+          "l": 410,
+          "c": 415.65,
+          "vol": 342267,
+          "delPct": 44.51,
+          "dailyChgPct": 1.05,
+          "retPct": 0.54,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-08": {
+          "state": "above_s3",
+          "o": 417,
+          "h": 419.5,
+          "l": 414.2,
+          "c": 416.6,
+          "vol": 648479,
+          "delPct": 55.46,
+          "dailyChgPct": 0.23,
+          "retPct": 0.77,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-09": {
+          "state": "above_s3",
+          "o": 415.05,
+          "h": 431,
+          "l": 415.05,
+          "c": 429.85,
+          "vol": 1562090,
+          "delPct": 48.39,
+          "dailyChgPct": 3.18,
+          "retPct": 3.98,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-10": {
+          "state": "above_s3",
+          "o": 428.05,
+          "h": 440.75,
+          "l": 428,
+          "c": 435.7,
+          "vol": 1920424,
+          "delPct": 40.02,
+          "dailyChgPct": 1.36,
+          "retPct": 5.39,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-11": {
+          "state": "above_r3",
+          "o": 435.7,
+          "h": 458.7,
+          "l": 432.55,
+          "c": 456.8,
+          "vol": 4882732,
+          "delPct": 25.83,
+          "dailyChgPct": 4.84,
+          "retPct": 10.5,
+          "isTrigger": false,
+          "hitR3": true
+        },
+        "2026-12-14": {
+          "state": "above_r3",
+          "o": 459,
+          "h": 464.5,
+          "l": 450.35,
+          "c": 462.5,
+          "vol": 2182310,
+          "delPct": 39.6,
+          "dailyChgPct": 1.25,
+          "retPct": 11.88,
+          "isTrigger": false,
+          "hitR3": true
+        },
+        "2026-12-15": {
+          "state": "above_r3",
+          "o": 462.5,
+          "h": 464.75,
+          "l": 451.6,
+          "c": 455.35,
+          "vol": 1000823,
+          "delPct": 54.2,
+          "dailyChgPct": -1.55,
+          "retPct": 10.15,
+          "isTrigger": false,
+          "hitR3": true
+        },
+        "2026-12-16": {
+          "state": "above_r3",
+          "o": 453,
+          "h": 455.65,
+          "l": 443.05,
+          "c": 446.6,
+          "vol": 992517,
+          "delPct": 58.51,
+          "dailyChgPct": -1.92,
+          "retPct": 8.03,
+          "isTrigger": false,
+          "hitR3": true
+        },
+        "2026-12-17": {
+          "state": "above_r3",
+          "o": 444,
+          "h": 446.1,
+          "l": 438.05,
+          "c": 442.25,
+          "vol": 626065,
+          "delPct": 52.6,
+          "dailyChgPct": -0.97,
+          "retPct": 6.98,
+          "isTrigger": false,
+          "hitR3": true
+        },
+        "2026-12-18": {
+          "state": "above_s3",
+          "o": 440.35,
+          "h": 447.05,
+          "l": 436.5,
+          "c": 439.1,
+          "vol": 893873,
+          "delPct": 58.86,
+          "dailyChgPct": -0.71,
+          "retPct": 6.22,
+          "isTrigger": false,
+          "hitR3": true
+        }
+      },
+      "enrichment": null,
+      "sectorRank": 4,
+      "sectorAvgRet": 3.28,
+      "sectorQuartile": "top",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 44.76,
+      "readinessBreakdown": {
+        "trendPts": 17.9,
+        "rejPts": 11.72,
+        "momPts": 8,
+        "confPts": 0,
+        "convPts": 7.14
+      },
+      "rankScore": 75.53,
+      "scoreBreakdown": {
+        "returnPts": 24.88,
+        "peakPts": 16.56,
+        "holdPts": 20,
+        "delPts": 7.09,
+        "sigPts": 7
+      },
+      "trafficLight": "AMBER",
+      "rank": 13,
+      "readyRank": 118
     },
     {
       "symbol": "JUBLFOOD",
@@ -35902,7 +35600,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 102,
-      "readyRank": 120
+      "readyRank": 119
     },
     {
       "symbol": "GICRE",
@@ -36178,7 +35876,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 136,
-      "readyRank": 121
+      "readyRank": 120
     },
     {
       "symbol": "NIACL",
@@ -36454,7 +36152,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 122,
-      "readyRank": 122
+      "readyRank": 121
     },
     {
       "symbol": "BRITANNIA",
@@ -36757,7 +36455,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 37,
-      "readyRank": 123
+      "readyRank": 122
     },
     {
       "symbol": "TARIL",
@@ -37031,7 +36729,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 187,
-      "readyRank": 124
+      "readyRank": 123
     },
     {
       "symbol": "ICICIGI",
@@ -37307,283 +37005,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 137,
-      "readyRank": 125
-    },
-    {
-      "symbol": "IIFL",
-      "companyName": "IIFL Finance Ltd.",
-      "industry": "Financial Services",
-      "triggerType": "touch",
-      "triggerDate": "2026-12-08",
-      "triggerClose": 533.55,
-      "reclaimedAfterS4": false,
-      "abovePivotOnTrig": false,
-      "trigGreen": false,
-      "wickRatio": 0.2,
-      "priorRangePct": 30.12,
-      "triggerRelVol": 0.35,
-      "triggerDelPct": 50.05,
-      "latestDelPct": 50.85,
-      "prevMonth": {
-        "h": 694.4,
-        "l": 520.3,
-        "c": 577.95,
-        "range": 174.1
-      },
-      "levels": {
-        "s4": 482.19,
-        "s3": 530.07,
-        "pivot": 597.55,
-        "r3": 625.83,
-        "r4": 673.71
-      },
-      "planner": {
-        "entry50": 533.55,
-        "hardStop": 482.19,
-        "addOnAtPivot": 597.55,
-        "target1": 625.83,
-        "target2": 673.71,
-        "rrRatio": 2.51
-      },
-      "tech": {
-        "sma50": 580.28,
-        "sma200": 544.2,
-        "above200": false,
-        "sma200Rising": true,
-        "rsi": 34.51,
-        "rsiDiv": false,
-        "macd": -19.88,
-        "macdSig": -17.24,
-        "histRising": true,
-        "adx": 25.82,
-        "rsVsNifty": -22.95
-      },
-      "annualZone": "Above Ann P",
-      "annS3": 518.62,
-      "annPivot": 501.4,
-      "annStatus": "Hit R3",
-      "isPriorWinner": true,
-      "hasGoldenConfluence": true,
-      "latestDate": "2026-12-18",
-      "latestClose": 523.15,
-      "currentRetPct": -1.95,
-      "peakRetPct": 3.61,
-      "maxDrawdownPct": -3.32,
-      "daysTracked": 9,
-      "daysHeld": 6,
-      "holdRatePct": 66.67,
-      "hitR3Date": null,
-      "status": "Below S3",
-      "daily": {
-        "2026-12-01": {
-          "state": "pre",
-          "o": 576.6,
-          "h": 579.5,
-          "l": 566.45,
-          "c": 570.6,
-          "vol": 2850823,
-          "delPct": 51.37,
-          "dailyChgPct": -1.27,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-02": {
-          "state": "pre",
-          "o": 565,
-          "h": 571.45,
-          "l": 549.35,
-          "c": 553.4,
-          "vol": 3149158,
-          "delPct": 51.49,
-          "dailyChgPct": -3.01,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-03": {
-          "state": "pre",
-          "o": 556,
-          "h": 574.4,
-          "l": 548,
-          "c": 549.95,
-          "vol": 3265861,
-          "delPct": 46.66,
-          "dailyChgPct": -0.62,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-04": {
-          "state": "pre",
-          "o": 548.85,
-          "h": 562,
-          "l": 539.5,
-          "c": 541.1,
-          "vol": 3625527,
-          "delPct": 44.57,
-          "dailyChgPct": -1.61,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-07": {
-          "state": "pre",
-          "o": 547.1,
-          "h": 560.9,
-          "l": 538.15,
-          "c": 540.75,
-          "vol": 2396797,
-          "delPct": 38.43,
-          "dailyChgPct": -0.06,
-          "retPct": null,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-08": {
-          "state": "trigger",
-          "o": 545,
-          "h": 552.8,
-          "l": 528.75,
-          "c": 533.55,
-          "vol": 2829411,
-          "delPct": 50.05,
-          "dailyChgPct": -1.33,
-          "retPct": 0,
-          "isTrigger": true,
-          "hitR3": false
-        },
-        "2026-12-09": {
-          "state": "above_s3",
-          "o": 535,
-          "h": 539.7,
-          "l": 530.3,
-          "c": 536.25,
-          "vol": 1900915,
-          "delPct": 58.31,
-          "dailyChgPct": 0.51,
-          "retPct": 0.51,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-10": {
-          "state": "above_s3",
-          "o": 535,
-          "h": 545.1,
-          "l": 525.5,
-          "c": 533.65,
-          "vol": 3515421,
-          "delPct": 49.42,
-          "dailyChgPct": -0.48,
-          "retPct": 0.02,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-11": {
-          "state": "above_s3",
-          "o": 527,
-          "h": 544,
-          "l": 525,
-          "c": 539.45,
-          "vol": 3031109,
-          "delPct": 47.94,
-          "dailyChgPct": 1.09,
-          "retPct": 1.11,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-14": {
-          "state": "above_s3",
-          "o": 540.5,
-          "h": 542.65,
-          "l": 530,
-          "c": 532.35,
-          "vol": 1698110,
-          "delPct": 59.77,
-          "dailyChgPct": -1.32,
-          "retPct": -0.22,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-15": {
-          "state": "below_s3",
-          "o": 535,
-          "h": 536.9,
-          "l": 515.85,
-          "c": 525.8,
-          "vol": 3046733,
-          "delPct": 51.34,
-          "dailyChgPct": -1.23,
-          "retPct": -1.45,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-16": {
-          "state": "above_s3",
-          "o": 526,
-          "h": 540.5,
-          "l": 524.9,
-          "c": 532.15,
-          "vol": 2002514,
-          "delPct": 52.03,
-          "dailyChgPct": 1.21,
-          "retPct": -0.26,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-17": {
-          "state": "below_s3",
-          "o": 534.05,
-          "h": 535.25,
-          "l": 524.45,
-          "c": 527.95,
-          "vol": 1042665,
-          "delPct": 51.03,
-          "dailyChgPct": -0.79,
-          "retPct": -1.05,
-          "isTrigger": false,
-          "hitR3": false
-        },
-        "2026-12-18": {
-          "state": "below_s3",
-          "o": 530.5,
-          "h": 532.6,
-          "l": 521.95,
-          "c": 523.15,
-          "vol": 902920,
-          "delPct": 50.85,
-          "dailyChgPct": -0.91,
-          "retPct": -1.95,
-          "isTrigger": false,
-          "hitR3": false
-        }
-      },
-      "enrichment": null,
-      "sectorRank": 9,
-      "sectorAvgRet": -0.77,
-      "sectorQuartile": "mid",
-      "traps": [
-        "WIDE_RANGE"
-      ],
-      "readinessScore": 44.26,
-      "readinessBreakdown": {
-        "trendPts": 5,
-        "rejPts": 9.8,
-        "momPts": 10,
-        "confPts": 15,
-        "convPts": 4.46
-      },
-      "rankScore": 43.25,
-      "scoreBreakdown": {
-        "returnPts": 10.59,
-        "peakPts": 4.81,
-        "holdPts": 13.33,
-        "delPts": 7.51,
-        "sigPts": 7
-      },
-      "trafficLight": "AMBER",
-      "rank": 129,
-      "readyRank": 126
+      "readyRank": 124
     },
     {
       "symbol": "IRCON",
@@ -37861,7 +37283,7 @@
       },
       "trafficLight": "RED",
       "rank": 107,
-      "readyRank": 127
+      "readyRank": 125
     },
     {
       "symbol": "JUBLINGREA",
@@ -38139,7 +37561,7 @@
       },
       "trafficLight": "RED",
       "rank": 31,
-      "readyRank": 128
+      "readyRank": 126
     },
     {
       "symbol": "ABREL",
@@ -38419,7 +37841,7 @@
       },
       "trafficLight": "RED",
       "rank": 57,
-      "readyRank": 129
+      "readyRank": 127
     },
     {
       "symbol": "TORNTPOWER",
@@ -38696,7 +38118,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 51,
-      "readyRank": 130
+      "readyRank": 128
     },
     {
       "symbol": "THANGAMAYL",
@@ -38972,7 +38394,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 121,
-      "readyRank": 131
+      "readyRank": 129
     },
     {
       "symbol": "WIPRO",
@@ -39274,7 +38696,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 157,
-      "readyRank": 132
+      "readyRank": 130
     },
     {
       "symbol": "OIL",
@@ -39551,7 +38973,7 @@
       },
       "trafficLight": "RED",
       "rank": 174,
-      "readyRank": 133
+      "readyRank": 131
     },
     {
       "symbol": "HONAUT",
@@ -39853,7 +39275,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 153,
-      "readyRank": 134
+      "readyRank": 132
     },
     {
       "symbol": "CGPOWER",
@@ -40129,7 +39551,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 52,
-      "readyRank": 135
+      "readyRank": 133
     },
     {
       "symbol": "RRKABEL",
@@ -40405,7 +39827,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 229,
-      "readyRank": 136
+      "readyRank": 134
     },
     {
       "symbol": "RELIANCE",
@@ -40708,7 +40130,7 @@
       },
       "trafficLight": "RED",
       "rank": 197,
-      "readyRank": 137
+      "readyRank": 135
     },
     {
       "symbol": "NLCINDIA",
@@ -40985,7 +40407,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 138,
-      "readyRank": 138
+      "readyRank": 136
     },
     {
       "symbol": "BPCL",
@@ -41288,7 +40710,7 @@
       },
       "trafficLight": "RED",
       "rank": 191,
-      "readyRank": 139
+      "readyRank": 137
     },
     {
       "symbol": "ADANIPORTS",
@@ -41590,7 +41012,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 83,
-      "readyRank": 140
+      "readyRank": 138
     },
     {
       "symbol": "SBICARD",
@@ -41866,7 +41288,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 75,
-      "readyRank": 141
+      "readyRank": 139
     },
     {
       "symbol": "CESC",
@@ -42142,7 +41564,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 18,
-      "readyRank": 142
+      "readyRank": 140
     },
     {
       "symbol": "AAVAS",
@@ -42419,7 +41841,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 30,
-      "readyRank": 143
+      "readyRank": 141
     },
     {
       "symbol": "BHARATFORG",
@@ -42693,7 +42115,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 8,
-      "readyRank": 144
+      "readyRank": 142
     },
     {
       "symbol": "VEDL",
@@ -42970,7 +42392,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 184,
-      "readyRank": 145
+      "readyRank": 143
     },
     {
       "symbol": "NMDC",
@@ -43246,7 +42668,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 165,
-      "readyRank": 146
+      "readyRank": 144
     },
     {
       "symbol": "LINDEINDIA",
@@ -43523,7 +42945,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 201,
-      "readyRank": 147
+      "readyRank": 145
     },
     {
       "symbol": "SUNDARMFIN",
@@ -43799,7 +43221,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 105,
-      "readyRank": 148
+      "readyRank": 146
     },
     {
       "symbol": "BAJAJHFL",
@@ -44076,7 +43498,7 @@
       },
       "trafficLight": "AMBER",
       "rank": 73,
-      "readyRank": 149
+      "readyRank": 147
     },
     {
       "symbol": "ONGC",
@@ -44379,7 +43801,7 @@
       },
       "trafficLight": "RED",
       "rank": 161,
-      "readyRank": 150
+      "readyRank": 148
     },
     {
       "symbol": "PIRAMALFIN",
@@ -44681,7 +44103,309 @@
       },
       "trafficLight": "AMBER",
       "rank": 80,
-      "readyRank": 151
+      "readyRank": 149
+    },
+    {
+      "symbol": "CANBK",
+      "companyName": "Canara Bank",
+      "industry": "Financial Services",
+      "triggerType": "touch",
+      "triggerDate": "2026-12-03",
+      "triggerClose": 128.38,
+      "reclaimedAfterS4": false,
+      "abovePivotOnTrig": false,
+      "trigGreen": false,
+      "wickRatio": 0.22,
+      "priorRangePct": 17.38,
+      "triggerRelVol": 0.94,
+      "triggerDelPct": 49.42,
+      "latestDelPct": 37.25,
+      "prevMonth": {
+        "h": 140.3,
+        "l": 117.01,
+        "c": 133.99,
+        "range": 23.29
+      },
+      "levels": {
+        "s4": 121.18,
+        "s3": 127.59,
+        "pivot": 130.43,
+        "r3": 140.39,
+        "r4": 146.8
+      },
+      "planner": {
+        "entry50": 128.38,
+        "hardStop": 121.18,
+        "addOnAtPivot": 130.43,
+        "target1": 140.39,
+        "target2": 146.8,
+        "rrRatio": 1.3
+      },
+      "tech": {
+        "sma50": 126.57,
+        "sma200": 130.09,
+        "above200": false,
+        "sma200Rising": false,
+        "rsi": 48.94,
+        "rsiDiv": false,
+        "macd": 0.26,
+        "macdSig": 1.35,
+        "histRising": true,
+        "adx": 22.07,
+        "rsVsNifty": -4.87
+      },
+      "annualZone": "Below Ann S3",
+      "annS3": 133.08,
+      "annPivot": 130.5,
+      "annStatus": "Below S3",
+      "isPriorWinner": true,
+      "hasGoldenConfluence": false,
+      "latestDate": "2026-12-18",
+      "latestClose": 129.55,
+      "currentRetPct": 0.91,
+      "peakRetPct": 8.33,
+      "maxDrawdownPct": -2.63,
+      "daysTracked": 12,
+      "daysHeld": 10,
+      "holdRatePct": 83.33,
+      "hitR3Date": null,
+      "status": "Holding S3",
+      "daily": {
+        "2026-12-01": {
+          "state": "pre",
+          "o": 133.05,
+          "h": 134.75,
+          "l": 131.99,
+          "c": 131.99,
+          "vol": 21260525,
+          "delPct": 54.28,
+          "dailyChgPct": -1.49,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-02": {
+          "state": "pre",
+          "o": 131.7,
+          "h": 132.1,
+          "l": 129.24,
+          "c": 130.85,
+          "vol": 21674551,
+          "delPct": 49.5,
+          "dailyChgPct": -0.86,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-03": {
+          "state": "trigger",
+          "o": 131.1,
+          "h": 131.2,
+          "l": 127.57,
+          "c": 128.38,
+          "vol": 28439984,
+          "delPct": 49.42,
+          "dailyChgPct": -1.89,
+          "retPct": 0,
+          "isTrigger": true,
+          "hitR3": false
+        },
+        "2026-12-04": {
+          "state": "above_s3",
+          "o": 128.38,
+          "h": 131.47,
+          "l": 126.3,
+          "c": 131.47,
+          "vol": 43538808,
+          "delPct": 37.83,
+          "dailyChgPct": 2.41,
+          "retPct": 2.41,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-07": {
+          "state": "above_s3",
+          "o": 131.8,
+          "h": 134,
+          "l": 130.68,
+          "c": 134,
+          "vol": 23811831,
+          "delPct": 38.56,
+          "dailyChgPct": 1.92,
+          "retPct": 4.38,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-08": {
+          "state": "above_s3",
+          "o": 134,
+          "h": 136.38,
+          "l": 132.5,
+          "c": 132.96,
+          "vol": 32783331,
+          "delPct": 42.8,
+          "dailyChgPct": -0.78,
+          "retPct": 3.57,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-09": {
+          "state": "above_s3",
+          "o": 133,
+          "h": 137.85,
+          "l": 132.8,
+          "c": 136,
+          "vol": 40963693,
+          "delPct": 48.23,
+          "dailyChgPct": 2.29,
+          "retPct": 5.94,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-10": {
+          "state": "above_s3",
+          "o": 136.1,
+          "h": 139.08,
+          "l": 135.52,
+          "c": 135.8,
+          "vol": 29765756,
+          "delPct": 38.89,
+          "dailyChgPct": -0.15,
+          "retPct": 5.78,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-11": {
+          "state": "above_s3",
+          "o": 135.3,
+          "h": 136.22,
+          "l": 132.62,
+          "c": 136,
+          "vol": 24274464,
+          "delPct": 36.96,
+          "dailyChgPct": 0.15,
+          "retPct": 5.94,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-14": {
+          "state": "above_s3",
+          "o": 133.5,
+          "h": 134.08,
+          "l": 130.2,
+          "c": 131.13,
+          "vol": 28848952,
+          "delPct": 43.78,
+          "dailyChgPct": -3.58,
+          "retPct": 2.14,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-15": {
+          "state": "above_s3",
+          "o": 131.15,
+          "h": 132.25,
+          "l": 129.6,
+          "c": 129.74,
+          "vol": 18330715,
+          "delPct": 46.37,
+          "dailyChgPct": -1.06,
+          "retPct": 1.06,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-16": {
+          "state": "below_s3",
+          "o": 129.55,
+          "h": 130.2,
+          "l": 125.02,
+          "c": 126.01,
+          "vol": 27943315,
+          "delPct": 40.8,
+          "dailyChgPct": -2.87,
+          "retPct": -1.85,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-17": {
+          "state": "below_s3",
+          "o": 126,
+          "h": 126.75,
+          "l": 125.31,
+          "c": 125.4,
+          "vol": 15575040,
+          "delPct": 37.55,
+          "dailyChgPct": -0.48,
+          "retPct": -2.32,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-18": {
+          "state": "above_s3",
+          "o": 126,
+          "h": 129.55,
+          "l": 125,
+          "c": 129.55,
+          "vol": 24630373,
+          "delPct": 37.25,
+          "dailyChgPct": 3.31,
+          "retPct": 0.91,
+          "isTrigger": false,
+          "hitR3": false
+        }
+      },
+      "enrichment": {
+        "source": "Tapetide (cached)",
+        "updatedAt": "2026-12-18",
+        "deliveryPct": 37.25,
+        "triggerDeliveryPct": 37.25,
+        "deliveryByDate": {
+          "2026-12-01": 54.28,
+          "2026-12-02": 49.5,
+          "2026-12-03": 49.42,
+          "2026-12-04": 37.83,
+          "2026-12-07": 38.56,
+          "2026-12-08": 42.8,
+          "2026-12-09": 48.23,
+          "2026-12-10": 38.89,
+          "2026-12-11": 36.96,
+          "2026-12-14": 43.78,
+          "2026-12-15": 46.37,
+          "2026-12-16": 40.8,
+          "2026-12-17": 37.55,
+          "2026-12-18": 37.25
+        },
+        "tapetideScore": null,
+        "earningsStatus": null,
+        "promoterPledgePct": null,
+        "newsSummary": null,
+        "verdict": null
+      },
+      "sectorRank": 9,
+      "sectorAvgRet": -0.77,
+      "sectorQuartile": "mid",
+      "traps": [
+        "BELOW_FALLING_200DMA"
+      ],
+      "readinessScore": 37.76,
+      "readinessBreakdown": {
+        "trendPts": 1.56,
+        "rejPts": 9.88,
+        "momPts": 14,
+        "confPts": 5,
+        "convPts": 7.32
+      },
+      "rankScore": 57.69,
+      "scoreBreakdown": {
+        "returnPts": 15.59,
+        "peakPts": 11.11,
+        "holdPts": 16.67,
+        "delPts": 7.33,
+        "sigPts": 7
+      },
+      "trafficLight": "RED",
+      "rank": 46,
+      "readyRank": 150
     },
     {
       "symbol": "IREDA",
@@ -44959,7 +44683,7 @@
       },
       "trafficLight": "RED",
       "rank": 227,
-      "readyRank": 152
+      "readyRank": 151
     },
     {
       "symbol": "ATUL",
@@ -45237,7 +44961,7 @@
       },
       "trafficLight": "RED",
       "rank": 61,
-      "readyRank": 153
+      "readyRank": 152
     },
     {
       "symbol": "AMBER",
@@ -45514,7 +45238,7 @@
       },
       "trafficLight": "RED",
       "rank": 123,
-      "readyRank": 154
+      "readyRank": 153
     },
     {
       "symbol": "ADANIENT",
@@ -45565,7 +45289,7 @@
         "adx": 23.68,
         "rsVsNifty": -13.1
       },
-      "annualZone": "Above Ann P",
+      "annualZone": "Ann S3–P Zone",
       "annS3": 2055.88,
       "annPivot": 2320.42,
       "annStatus": "Hit R4",
@@ -45816,7 +45540,7 @@
       },
       "trafficLight": "RED",
       "rank": 221,
-      "readyRank": 155
+      "readyRank": 154
     },
     {
       "symbol": "INDIAMART",
@@ -46093,7 +45817,7 @@
       },
       "trafficLight": "RED",
       "rank": 86,
-      "readyRank": 156
+      "readyRank": 155
     },
     {
       "symbol": "TIINDIA",
@@ -46369,7 +46093,7 @@
       },
       "trafficLight": "RED",
       "rank": 215,
-      "readyRank": 157
+      "readyRank": 156
     },
     {
       "symbol": "ICICILIFE",
@@ -46646,7 +46370,7 @@
       },
       "trafficLight": "RED",
       "rank": 211,
-      "readyRank": 158
+      "readyRank": 157
     },
     {
       "symbol": "JSWCEMENT",
@@ -46923,7 +46647,7 @@
       },
       "trafficLight": "RED",
       "rank": 181,
-      "readyRank": 159
+      "readyRank": 158
     },
     {
       "symbol": "EMAMILTD",
@@ -47199,7 +46923,7 @@
       },
       "trafficLight": "RED",
       "rank": 88,
-      "readyRank": 160
+      "readyRank": 159
     },
     {
       "symbol": "IFCI",
@@ -47476,7 +47200,7 @@
       },
       "trafficLight": "RED",
       "rank": 155,
-      "readyRank": 161
+      "readyRank": 160
     },
     {
       "symbol": "TATAELXSI",
@@ -47753,7 +47477,7 @@
       },
       "trafficLight": "RED",
       "rank": 219,
-      "readyRank": 162
+      "readyRank": 161
     },
     {
       "symbol": "RVNL",
@@ -48031,7 +47755,7 @@
       },
       "trafficLight": "RED",
       "rank": 127,
-      "readyRank": 163
+      "readyRank": 162
     },
     {
       "symbol": "IRCTC",
@@ -48307,7 +48031,7 @@
       },
       "trafficLight": "RED",
       "rank": 192,
-      "readyRank": 164
+      "readyRank": 163
     },
     {
       "symbol": "CREDITACC",
@@ -48583,7 +48307,7 @@
       },
       "trafficLight": "RED",
       "rank": 63,
-      "readyRank": 165
+      "readyRank": 164
     },
     {
       "symbol": "HDBFS",
@@ -48859,7 +48583,7 @@
       },
       "trafficLight": "RED",
       "rank": 148,
-      "readyRank": 166
+      "readyRank": 165
     },
     {
       "symbol": "IDBI",
@@ -49136,7 +48860,7 @@
       },
       "trafficLight": "RED",
       "rank": 175,
-      "readyRank": 167
+      "readyRank": 166
     },
     {
       "symbol": "UPL",
@@ -49414,7 +49138,7 @@
       },
       "trafficLight": "RED",
       "rank": 213,
-      "readyRank": 168
+      "readyRank": 167
     },
     {
       "symbol": "MANAPPURAM",
@@ -49692,7 +49416,7 @@
       },
       "trafficLight": "RED",
       "rank": 112,
-      "readyRank": 169
+      "readyRank": 168
     },
     {
       "symbol": "SWIGGY",
@@ -49969,6 +49693,282 @@
       },
       "trafficLight": "RED",
       "rank": 6,
+      "readyRank": 169
+    },
+    {
+      "symbol": "IIFL",
+      "companyName": "IIFL Finance Ltd.",
+      "industry": "Financial Services",
+      "triggerType": "touch",
+      "triggerDate": "2026-12-08",
+      "triggerClose": 533.55,
+      "reclaimedAfterS4": false,
+      "abovePivotOnTrig": false,
+      "trigGreen": false,
+      "wickRatio": 0.2,
+      "priorRangePct": 30.12,
+      "triggerRelVol": 0.35,
+      "triggerDelPct": 50.05,
+      "latestDelPct": 50.85,
+      "prevMonth": {
+        "h": 694.4,
+        "l": 520.3,
+        "c": 577.95,
+        "range": 174.1
+      },
+      "levels": {
+        "s4": 482.19,
+        "s3": 530.07,
+        "pivot": 597.55,
+        "r3": 625.83,
+        "r4": 673.71
+      },
+      "planner": {
+        "entry50": 533.55,
+        "hardStop": 482.19,
+        "addOnAtPivot": 597.55,
+        "target1": 625.83,
+        "target2": 673.71,
+        "rrRatio": 2.51
+      },
+      "tech": {
+        "sma50": 580.28,
+        "sma200": 544.2,
+        "above200": false,
+        "sma200Rising": true,
+        "rsi": 34.51,
+        "rsiDiv": false,
+        "macd": -19.88,
+        "macdSig": -17.24,
+        "histRising": true,
+        "adx": 25.82,
+        "rsVsNifty": -22.95
+      },
+      "annualZone": "Below Ann S3",
+      "annS3": 518.62,
+      "annPivot": 501.4,
+      "annStatus": "Below S3",
+      "isPriorWinner": true,
+      "hasGoldenConfluence": false,
+      "latestDate": "2026-12-18",
+      "latestClose": 523.15,
+      "currentRetPct": -1.95,
+      "peakRetPct": 3.61,
+      "maxDrawdownPct": -3.32,
+      "daysTracked": 9,
+      "daysHeld": 6,
+      "holdRatePct": 66.67,
+      "hitR3Date": null,
+      "status": "Below S3",
+      "daily": {
+        "2026-12-01": {
+          "state": "pre",
+          "o": 576.6,
+          "h": 579.5,
+          "l": 566.45,
+          "c": 570.6,
+          "vol": 2850823,
+          "delPct": 51.37,
+          "dailyChgPct": -1.27,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-02": {
+          "state": "pre",
+          "o": 565,
+          "h": 571.45,
+          "l": 549.35,
+          "c": 553.4,
+          "vol": 3149158,
+          "delPct": 51.49,
+          "dailyChgPct": -3.01,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-03": {
+          "state": "pre",
+          "o": 556,
+          "h": 574.4,
+          "l": 548,
+          "c": 549.95,
+          "vol": 3265861,
+          "delPct": 46.66,
+          "dailyChgPct": -0.62,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-04": {
+          "state": "pre",
+          "o": 548.85,
+          "h": 562,
+          "l": 539.5,
+          "c": 541.1,
+          "vol": 3625527,
+          "delPct": 44.57,
+          "dailyChgPct": -1.61,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-07": {
+          "state": "pre",
+          "o": 547.1,
+          "h": 560.9,
+          "l": 538.15,
+          "c": 540.75,
+          "vol": 2396797,
+          "delPct": 38.43,
+          "dailyChgPct": -0.06,
+          "retPct": null,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-08": {
+          "state": "trigger",
+          "o": 545,
+          "h": 552.8,
+          "l": 528.75,
+          "c": 533.55,
+          "vol": 2829411,
+          "delPct": 50.05,
+          "dailyChgPct": -1.33,
+          "retPct": 0,
+          "isTrigger": true,
+          "hitR3": false
+        },
+        "2026-12-09": {
+          "state": "above_s3",
+          "o": 535,
+          "h": 539.7,
+          "l": 530.3,
+          "c": 536.25,
+          "vol": 1900915,
+          "delPct": 58.31,
+          "dailyChgPct": 0.51,
+          "retPct": 0.51,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-10": {
+          "state": "above_s3",
+          "o": 535,
+          "h": 545.1,
+          "l": 525.5,
+          "c": 533.65,
+          "vol": 3515421,
+          "delPct": 49.42,
+          "dailyChgPct": -0.48,
+          "retPct": 0.02,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-11": {
+          "state": "above_s3",
+          "o": 527,
+          "h": 544,
+          "l": 525,
+          "c": 539.45,
+          "vol": 3031109,
+          "delPct": 47.94,
+          "dailyChgPct": 1.09,
+          "retPct": 1.11,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-14": {
+          "state": "above_s3",
+          "o": 540.5,
+          "h": 542.65,
+          "l": 530,
+          "c": 532.35,
+          "vol": 1698110,
+          "delPct": 59.77,
+          "dailyChgPct": -1.32,
+          "retPct": -0.22,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-15": {
+          "state": "below_s3",
+          "o": 535,
+          "h": 536.9,
+          "l": 515.85,
+          "c": 525.8,
+          "vol": 3046733,
+          "delPct": 51.34,
+          "dailyChgPct": -1.23,
+          "retPct": -1.45,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-16": {
+          "state": "above_s3",
+          "o": 526,
+          "h": 540.5,
+          "l": 524.9,
+          "c": 532.15,
+          "vol": 2002514,
+          "delPct": 52.03,
+          "dailyChgPct": 1.21,
+          "retPct": -0.26,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-17": {
+          "state": "below_s3",
+          "o": 534.05,
+          "h": 535.25,
+          "l": 524.45,
+          "c": 527.95,
+          "vol": 1042665,
+          "delPct": 51.03,
+          "dailyChgPct": -0.79,
+          "retPct": -1.05,
+          "isTrigger": false,
+          "hitR3": false
+        },
+        "2026-12-18": {
+          "state": "below_s3",
+          "o": 530.5,
+          "h": 532.6,
+          "l": 521.95,
+          "c": 523.15,
+          "vol": 902920,
+          "delPct": 50.85,
+          "dailyChgPct": -0.91,
+          "retPct": -1.95,
+          "isTrigger": false,
+          "hitR3": false
+        }
+      },
+      "enrichment": null,
+      "sectorRank": 9,
+      "sectorAvgRet": -0.77,
+      "sectorQuartile": "mid",
+      "traps": [
+        "WIDE_RANGE"
+      ],
+      "readinessScore": 34.26,
+      "readinessBreakdown": {
+        "trendPts": 5,
+        "rejPts": 9.8,
+        "momPts": 10,
+        "confPts": 5,
+        "convPts": 4.46
+      },
+      "rankScore": 43.25,
+      "scoreBreakdown": {
+        "returnPts": 10.59,
+        "peakPts": 4.81,
+        "holdPts": 13.33,
+        "delPts": 7.51,
+        "sigPts": 7
+      },
+      "trafficLight": "RED",
+      "rank": 129,
       "readyRank": 170
     },
     {

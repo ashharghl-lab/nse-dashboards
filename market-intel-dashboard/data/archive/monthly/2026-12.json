@@ -2,72 +2,72 @@
   "monthKey": "2026-12",
   "label": "December 2026",
   "dataAsOf": "2026-12-18",
-  "generatedAt": "2026-12-21T03:18:13.972Z",
+  "generatedAt": "2026-12-21T18:32:17.712Z",
   "macro": [
     {
       "group": "indices",
       "name": "Nifty 50",
       "ticker": "^NSEI",
       "unit": "pts",
-      "level": 25728.55,
+      "level": 25562.55,
       "dayChgPct": null,
-      "momPct": 0,
-      "yoyPct": 1.61,
-      "asOf": "2026-12-18"
+      "momPct": -0.65,
+      "yoyPct": 0.96,
+      "asOf": "2026-12-21"
     },
     {
       "group": "indices",
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
       "unit": "pts",
-      "level": 63909.6,
+      "level": 62906.95,
       "dayChgPct": null,
-      "momPct": 0,
-      "yoyPct": 7.21,
-      "asOf": "2026-12-18"
+      "momPct": -1.57,
+      "yoyPct": 5.53,
+      "asOf": "2026-12-21"
     },
     {
       "group": "indices",
       "name": "S&P 500",
       "ticker": "^GSPC",
       "unit": "pts",
-      "level": 7301.33,
+      "level": 7334.05,
       "dayChgPct": null,
-      "momPct": 0,
-      "yoyPct": 5.22,
-      "asOf": "2026-12-19"
+      "momPct": 0.45,
+      "yoyPct": 5.69,
+      "asOf": "2026-12-22"
     },
     {
       "group": "indices",
       "name": "Nasdaq",
       "ticker": "^IXIC",
       "unit": "pts",
-      "level": 24888.18,
+      "level": 24955.85,
       "dayChgPct": null,
-      "momPct": 0,
-      "yoyPct": 6.08,
-      "asOf": "2026-12-19"
+      "momPct": 0.27,
+      "yoyPct": 6.37,
+      "asOf": "2026-12-22"
     },
     {
       "group": "indices",
       "name": "Dow Jones",
       "ticker": "^DJI",
       "unit": "pts",
-      "level": 49574.63,
+      "level": 49708.75,
       "dayChgPct": null,
-      "momPct": 0,
-      "yoyPct": 1.4,
-      "asOf": "2026-12-19"
+      "momPct": 0.27,
+      "yoyPct": 1.67,
+      "asOf": "2026-12-22"
     },
     {
       "group": "indices",
       "name": "Nikkei 225",
       "ticker": "^N225",
       "unit": "pts",
-      "level": 61236.37,
+      "level": 61438.76,
       "dayChgPct": null,
-      "momPct": 1.25,
-      "yoyPct": 14.84,
+      "momPct": 1.58,
+      "yoyPct": 15.22,
       "asOf": "2026-12-21"
     },
     {
@@ -75,10 +75,10 @@
       "name": "Hang Seng",
       "ticker": "^HSI",
       "unit": "pts",
-      "level": 22204.28,
+      "level": 22214.8,
       "dayChgPct": null,
-      "momPct": 0.9,
-      "yoyPct": -18.92,
+      "momPct": 0.95,
+      "yoyPct": -18.89,
       "asOf": "2026-12-21"
     },
     {
@@ -86,32 +86,32 @@
       "name": "FTSE 100",
       "ticker": "^FTSE",
       "unit": "pts",
-      "level": 10684.84,
+      "level": 10753.45,
       "dayChgPct": null,
-      "momPct": 0,
-      "yoyPct": 4.51,
-      "asOf": "2026-12-18"
+      "momPct": 0.64,
+      "yoyPct": 5.18,
+      "asOf": "2026-12-21"
     },
     {
       "group": "indices",
       "name": "DAX",
       "ticker": "^GDAXI",
       "unit": "pts",
-      "level": 25464.88,
+      "level": 25786.97,
       "dayChgPct": null,
-      "momPct": 0,
-      "yoyPct": 3.77,
-      "asOf": "2026-12-18"
+      "momPct": 1.26,
+      "yoyPct": 5.09,
+      "asOf": "2026-12-21"
     },
     {
       "group": "commodities",
       "name": "Brent Crude",
       "ticker": "BZ=F",
       "unit": "USD/bbl",
-      "level": 88.09,
+      "level": 88.16,
       "dayChgPct": null,
-      "momPct": -2.14,
-      "yoyPct": 35.38,
+      "momPct": -2.07,
+      "yoyPct": 35.48,
       "asOf": "2026-12-21"
     },
     {
@@ -119,10 +119,10 @@
       "name": "WTI Crude",
       "ticker": "CL=F",
       "unit": "USD/bbl",
-      "level": 81.08,
+      "level": 81.29,
       "dayChgPct": null,
-      "momPct": -0.21,
-      "yoyPct": 32.96,
+      "momPct": 0.05,
+      "yoyPct": 33.31,
       "asOf": "2026-12-21"
     },
     {
@@ -130,10 +130,10 @@
       "name": "Gold",
       "ticker": "GC=F",
       "unit": "USD/oz",
-      "level": 3666.1,
+      "level": 3633.1,
       "dayChgPct": null,
-      "momPct": -0.32,
-      "yoyPct": -8.27,
+      "momPct": -1.22,
+      "yoyPct": -9.09,
       "asOf": "2026-12-21"
     },
     {
@@ -141,10 +141,10 @@
       "name": "Silver",
       "ticker": "SI=F",
       "unit": "USD/oz",
-      "level": 43.13,
+      "level": 42.27,
       "dayChgPct": null,
-      "momPct": 0.89,
-      "yoyPct": -10.15,
+      "momPct": -1.13,
+      "yoyPct": -11.94,
       "asOf": "2026-12-21"
     },
     {
@@ -152,10 +152,10 @@
       "name": "Copper",
       "ticker": "HG=F",
       "unit": "USD/lb",
-      "level": 5.52,
+      "level": 5.49,
       "dayChgPct": null,
-      "momPct": 2.6,
-      "yoyPct": 9.03,
+      "momPct": 1.95,
+      "yoyPct": 8.34,
       "asOf": "2026-12-21"
     },
     {
@@ -163,10 +163,10 @@
       "name": "Natural Gas",
       "ticker": "NG=F",
       "unit": "USD/mmBtu",
-      "level": 3.51,
+      "level": 3.5,
       "dayChgPct": null,
-      "momPct": -1.62,
-      "yoyPct": -14.82,
+      "momPct": -1.85,
+      "yoyPct": -15.01,
       "asOf": "2026-12-21"
     },
     {
@@ -174,10 +174,10 @@
       "name": "USD / INR",
       "ticker": "INR=X",
       "unit": "₹",
-      "level": 92.3,
+      "level": 92.36,
       "dayChgPct": null,
-      "momPct": 0,
-      "yoyPct": 0.67,
+      "momPct": 0.07,
+      "yoyPct": 0.74,
       "asOf": "2026-12-21"
     },
     {
@@ -185,10 +185,10 @@
       "name": "DXY Dollar Index",
       "ticker": "DX-Y.NYB",
       "unit": "pts",
-      "level": 106.35,
+      "level": 106.2,
       "dayChgPct": null,
-      "momPct": 0.05,
-      "yoyPct": 9.65,
+      "momPct": -0.08,
+      "yoyPct": 9.5,
       "asOf": "2026-12-21"
     },
     {
@@ -196,22 +196,22 @@
       "name": "US 10Y Yield",
       "ticker": "^TNX",
       "unit": "%",
-      "level": 4.98,
+      "level": 5.02,
       "dayChgPct": null,
-      "momPct": 0,
-      "yoyPct": 17.4,
-      "asOf": "2026-12-19"
+      "momPct": 0.78,
+      "yoyPct": 18.32,
+      "asOf": "2026-12-21"
     },
     {
       "group": "fx_rates",
       "name": "India VIX",
       "ticker": "^INDIAVIX",
       "unit": "pts",
-      "level": 13.39,
+      "level": 13.62,
       "dayChgPct": null,
-      "momPct": 0.01,
-      "yoyPct": -1.75,
-      "asOf": "2026-12-18"
+      "momPct": 1.68,
+      "yoyPct": -0.11,
+      "asOf": "2026-12-21"
     }
   ],
   "nse": {
@@ -441,7 +441,7 @@
         "totalShort": 25679093
       }
     ],
-    "foBanDate": "21-DEC-2026",
+    "foBanDate": "22-DEC-2026",
     "foBan": [
       "AMBUJACEM",
       "BANDHANBNK",
@@ -451,1858 +451,1077 @@
     ],
     "bulkDeals": [
       {
-        "date": "18-DEC-2026",
-        "symbol": "ATOMBERG",
-        "security": "Atomberg Technologies Ltd",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "ACOL",
+        "security": "Aditya Creative Ornamnt L",
+        "client": "YASH HITESH PATEL",
         "side": "BUY",
-        "qty": 5072404,
-        "price": 178.48,
-        "valueCr": 90.53
+        "qty": 102000,
+        "price": 98.08,
+        "valueCr": 1
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "ATOMBERG",
-        "security": "Atomberg Technologies Ltd",
-        "client": "FIDELITY FUNDS - INDIA FOCUS FUND",
+        "date": "21-DEC-2026",
+        "symbol": "AGIIL",
+        "security": "Agi Infra Limited",
+        "client": "ARIHANT CAPITAL MARKETS LIMITED",
         "side": "BUY",
-        "qty": 8139148,
-        "price": 173.83,
-        "valueCr": 141.48
+        "qty": 1042525,
+        "price": 378.05,
+        "valueCr": 39.41
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "ATOMBERG",
-        "security": "Atomberg Technologies Ltd",
-        "client": "PLUTUS WEALTH MANAGEMENT LLP",
+        "date": "21-DEC-2026",
+        "symbol": "AQYLON",
+        "security": "Aqylon Nexus Limited",
+        "client": "JUPITER CITY DEVELOPERS (INDIA) LIMITED",
         "side": "BUY",
-        "qty": 6043248,
-        "price": 178.96,
-        "valueCr": 108.15
+        "qty": 3500000,
+        "price": 9.94,
+        "valueCr": 3.48
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "BAJAJHCARE",
-        "security": "Bajaj Healthcare Limited",
-        "client": "QE SECURITIES LLP",
+        "date": "21-DEC-2026",
+        "symbol": "COMSYN",
+        "security": "Commercial Syn Bags Ltd",
+        "client": "ARIHANT CAPITAL MARKETS LIMITED",
         "side": "BUY",
-        "qty": 216970,
-        "price": 477.19,
-        "valueCr": 10.35
+        "qty": 2000,
+        "price": 250,
+        "valueCr": 0.05
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "CHAVDA",
-        "security": "Chavda Infra Limited",
-        "client": "SAI ENTERPRISE",
+        "date": "21-DEC-2026",
+        "symbol": "CROMPTON",
+        "security": "Crompt Grea Con Elec Ltd",
+        "client": "GRAVITON RESEARCH CAPITAL LLP",
         "side": "BUY",
-        "qty": 546000,
-        "price": 50,
-        "valueCr": 2.73
+        "qty": 3957162,
+        "price": 223.4,
+        "valueCr": 88.4
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "DBSTOCKBRO",
-        "security": "DB (Int) Stock Brokers",
-        "client": "VAIBHAV  GANGWAL",
+        "date": "21-DEC-2026",
+        "symbol": "DHARAN",
+        "security": "DHARAN INFRA-EPC LIMITED",
+        "client": "TARA CAPITAL PARTNERS INDIA PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 205652,
-        "price": 30.3,
-        "valueCr": 0.62
+        "qty": 39000000,
+        "price": 0.06,
+        "valueCr": 0.23
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "DSKULKARNI",
-        "security": "DS Kulkarni Developers L",
-        "client": "STATSOL RESEARCH LLP",
+        "date": "21-DEC-2026",
+        "symbol": "DHTL",
+        "security": "Docmode Health Tech Ltd",
+        "client": "RAMESH KUMAR JAIN",
         "side": "BUY",
-        "qty": 2801,
-        "price": 68.87,
-        "valueCr": 0.02
+        "qty": 20000,
+        "price": 16.02,
+        "valueCr": 0.03
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "EMMIL",
-        "security": "Energy Mission Mach Ind L",
-        "client": "SOLIDARITY ADVISORS PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "FEDDERSHOL",
+        "security": "Fedders Holding Ltd.",
+        "client": "SKYLINE INVESTMENTS PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 91500,
-        "price": 99.99,
-        "valueCr": 0.91
+        "qty": 1025000,
+        "price": 53.5,
+        "valueCr": 5.48
       },
       {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "GUJVICTORY",
         "security": "Gujarat Victory Forging L",
-        "client": "A AND S TRADELINK",
+        "client": "HRTI PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 30013,
-        "price": 168.66,
-        "valueCr": 0.51
+        "qty": 590520,
+        "price": 168.27,
+        "valueCr": 9.94
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "GUJVICTORY",
-        "security": "Gujarat Victory Forging L",
-        "client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 400000,
-        "price": 168.07,
-        "valueCr": 6.72
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "GUJVICTORY",
-        "security": "Gujarat Victory Forging L",
-        "client": "SETU SECURITIES PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 400000,
-        "price": 163.52,
-        "valueCr": 6.54
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "J4S FINANCIAL SOLUTIONS LLP",
-        "side": "BUY",
-        "qty": 488169,
-        "price": 80.44,
-        "valueCr": 3.93
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "QE SECURITIES LLP",
-        "side": "BUY",
-        "qty": 719311,
-        "price": 80.02,
-        "valueCr": 5.76
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "ALGOCORE TRADING LLP",
-        "side": "BUY",
-        "qty": 860303,
-        "price": 80.4,
-        "valueCr": 6.92
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 1577673,
-        "price": 80.27,
-        "valueCr": 12.66
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "ARK GLOBAL EMERGING COMPANIES LP",
-        "side": "BUY",
-        "qty": 659300,
-        "price": 79.89,
-        "valueCr": 5.27
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 538893,
-        "price": 80.33,
-        "valueCr": 4.33
-      },
-      {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "HUBTOWN",
         "security": "Ackruti City Limited",
         "client": "ARIHANT CAPITAL MARKETS LIMITED",
         "side": "BUY",
-        "qty": 2851517,
-        "price": 280.47,
-        "valueCr": 79.98
+        "qty": 1843569,
+        "price": 278.67,
+        "valueCr": 51.37
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "HUBTOWN",
+        "security": "Ackruti City Limited",
+        "client": "DEALMONEY COMMODITIES PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 116341,
-        "price": 434.02,
-        "valueCr": 5.05
+        "qty": 900000,
+        "price": 279.28,
+        "valueCr": 25.14
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "J4S FINANCIAL SOLUTIONS LLP",
-        "side": "BUY",
-        "qty": 226993,
-        "price": 427.65,
-        "valueCr": 9.71
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
         "client": "MICROCURVES TRADING PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 618686,
-        "price": 429.22,
-        "valueCr": 26.56
+        "qty": 558576,
+        "price": 320.39,
+        "valueCr": 17.9
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
+        "client": "J4S FINANCIAL SOLUTIONS LLP",
         "side": "BUY",
-        "qty": 285749,
-        "price": 430.17,
-        "valueCr": 12.29
+        "qty": 574423,
+        "price": 320.19,
+        "valueCr": 18.39
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "MARWADI SHARES AND FINANCE LTD.",
-        "side": "BUY",
-        "qty": 212268,
-        "price": 430.29,
-        "valueCr": 9.13
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "IRAGE BROKING SERVICES LLP",
-        "side": "BUY",
-        "qty": 259398,
-        "price": 434.75,
-        "valueCr": 11.28
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 228831,
-        "price": 430.12,
-        "valueCr": 9.84
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
         "client": "ALGOCORE TRADING LLP",
         "side": "BUY",
-        "qty": 340687,
-        "price": 578.59,
-        "valueCr": 19.71
+        "qty": 541606,
+        "price": 320.6,
+        "valueCr": 17.36
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 288519,
-        "price": 580.87,
-        "valueCr": 16.76
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "BLITZQUANT RESEARCH LLP",
-        "side": "BUY",
-        "qty": 168213,
-        "price": 579.45,
-        "valueCr": 9.75
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 175138,
-        "price": 585.57,
-        "valueCr": 10.26
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 181990,
-        "price": 586.86,
-        "valueCr": 10.68
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "MARWADI SHARES AND FINANCE LTD.",
-        "side": "BUY",
-        "qty": 171645,
-        "price": 578.4,
-        "valueCr": 9.93
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
         "client": "QE SECURITIES LLP",
         "side": "BUY",
-        "qty": 196758,
-        "price": 580.21,
-        "valueCr": 11.42
+        "qty": 876057,
+        "price": 319.64,
+        "valueCr": 28
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
+        "client": "HRTI PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 602683,
-        "price": 580.54,
-        "valueCr": 34.99
+        "qty": 550491,
+        "price": 318.13,
+        "valueCr": 17.51
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
+        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 308349,
-        "price": 581.9,
-        "valueCr": 17.94
+        "qty": 729359,
+        "price": 319.03,
+        "valueCr": 23.27
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
+        "date": "21-DEC-2026",
+        "symbol": "JSIPL",
+        "security": "Jindal Supreme (India) L",
+        "client": "NEOMILE GROWTH FUND - SERIES I",
+        "side": "BUY",
+        "qty": 350000,
+        "price": 155,
+        "valueCr": 5.42
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "KALAMANDIR",
+        "security": "Sai Silks (Kalamandir) L",
+        "client": "ALGOCORE TRADING LLP",
+        "side": "BUY",
+        "qty": 1750030,
+        "price": 95.69,
+        "valueCr": 16.75
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "KALAMANDIR",
+        "security": "Sai Silks (Kalamandir) L",
+        "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+        "side": "BUY",
+        "qty": 871577,
+        "price": 96.06,
+        "valueCr": 8.37
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "KALAMANDIR",
+        "security": "Sai Silks (Kalamandir) L",
         "client": "J4S FINANCIAL SOLUTIONS LLP",
         "side": "BUY",
-        "qty": 189268,
-        "price": 577.6,
-        "valueCr": 10.93
+        "qty": 849516,
+        "price": 95.75,
+        "valueCr": 8.13
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MADHURKNIT",
-        "security": "Madhur Knit Crafts Ltd",
-        "client": "PROGNOSIS SECURITIES PVT. LTD",
+        "date": "21-DEC-2026",
+        "symbol": "KALAMANDIR",
+        "security": "Sai Silks (Kalamandir) L",
+        "client": "MICROCURVES TRADING PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 152400,
-        "price": 78,
-        "valueCr": 1.19
+        "qty": 2373181,
+        "price": 96.26,
+        "valueCr": 22.84
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MANAKSIA",
-        "security": "Manaksia Limited",
-        "client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "KALAMANDIR",
+        "security": "Sai Silks (Kalamandir) L",
+        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 272608,
-        "price": 86.16,
-        "valueCr": 2.35
+        "qty": 1253999,
+        "price": 95.57,
+        "valueCr": 11.98
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MANOMAY",
-        "security": "Manomay Tex India Ltd",
-        "client": "PAWAN KUMAR MITTAL",
-        "side": "BUY",
-        "qty": 108564,
-        "price": 295.28,
-        "valueCr": 3.21
-      },
-      {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "MARKOLINES",
         "security": "Markolines Pavement Tec L",
-        "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+        "client": "VAIBHAV RAJENDRA DOSHI",
         "side": "BUY",
-        "qty": 124958,
-        "price": 165.26,
-        "valueCr": 2.07
+        "qty": 168023,
+        "price": 171.87,
+        "valueCr": 2.89
       },
       {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "MARKOLINES",
         "security": "Markolines Pavement Tec L",
         "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 135000,
-        "price": 166.82,
-        "valueCr": 2.25
+        "qty": 111217,
+        "price": 171.13,
+        "valueCr": 1.9
       },
       {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
+        "symbol": "MEHTAHITEC",
+        "security": "Mehta Hitech Industries L",
+        "client": "GOLDENDUNES LAND DEVELOPERS PRIVATE LIMITED",
+        "side": "BUY",
+        "qty": 330000,
+        "price": 230.75,
+        "valueCr": 7.61
+      },
+      {
+        "date": "21-DEC-2026",
         "symbol": "MKJEWELS",
         "security": "MK Sons Fine Jewels Ltd",
-        "client": "SAPAN ANIL SHAH HUF",
+        "client": "MANUJA GAUTAM SHROFF",
         "side": "BUY",
-        "qty": 374100,
-        "price": 164.53,
-        "valueCr": 6.16
+        "qty": 312927,
+        "price": 167.72,
+        "valueCr": 5.25
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MOS",
-        "security": "Mos Utility Limited",
-        "client": "PIYUSH VINODRAI PAREKH",
+        "date": "21-DEC-2026",
+        "symbol": "MVELECTRO",
+        "security": "MV Electrosystems Limited",
+        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 5540000,
-        "price": 7.88,
-        "valueCr": 4.37
+        "qty": 174271,
+        "price": 728.04,
+        "valueCr": 12.69
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "BASS TRADING PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 603593,
-        "price": 9.73,
-        "valueCr": 0.59
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "PAWAN KUMAR MITTAL",
-        "side": "BUY",
-        "qty": 1794743,
-        "price": 9.45,
-        "valueCr": 1.7
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "NIVESH CONSULTANCY PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 1000000,
-        "price": 9.86,
-        "valueCr": 0.99
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "BHANSALI VALUE CREATIONS PVT LTD",
-        "side": "BUY",
-        "qty": 500000,
-        "price": 9.68,
-        "valueCr": 0.48
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "PIYUSH SECURITIES PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 848480,
-        "price": 9.29,
-        "valueCr": 0.79
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
+        "date": "21-DEC-2026",
+        "symbol": "MVELECTRO",
+        "security": "MV Electrosystems Limited",
         "client": "QE SECURITIES LLP",
         "side": "BUY",
-        "qty": 384754,
-        "price": 9.55,
-        "valueCr": 0.37
+        "qty": 227782,
+        "price": 729.44,
+        "valueCr": 16.62
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
+        "date": "21-DEC-2026",
+        "symbol": "MVELECTRO",
+        "security": "MV Electrosystems Limited",
+        "client": "ALGOCORE TRADING LLP",
+        "side": "BUY",
+        "qty": 233219,
+        "price": 733.29,
+        "valueCr": 17.1
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "MVELECTRO",
+        "security": "MV Electrosystems Limited",
         "client": "MICROCURVES TRADING PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 450082,
-        "price": 9.31,
-        "valueCr": 0.42
+        "qty": 172078,
+        "price": 730.34,
+        "valueCr": 12.57
       },
       {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
+        "symbol": "MVKAGRO",
+        "security": "M.V.K. Agro Food Prod Ltd",
+        "client": "ONIX RENEWABLE LIMITED",
+        "side": "BUY",
+        "qty": 966300,
+        "price": 172.04,
+        "valueCr": 16.62
+      },
+      {
+        "date": "21-DEC-2026",
         "symbol": "NARMADA",
         "security": "Narmada Agrobase Limited",
-        "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
+        "client": "LABH INSTRUMENTS",
         "side": "BUY",
-        "qty": 543704,
-        "price": 9.42,
-        "valueCr": 0.51
+        "qty": 450000,
+        "price": 9.14,
+        "valueCr": 0.41
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "ACME CAPITAL MARKET LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "NAZARA",
+        "security": "Nazara Technologies Ltd",
+        "client": "THAKKAR NILESHKUMAR FARSHURAM HUF",
         "side": "BUY",
-        "qty": 3595020,
-        "price": 9.44,
-        "valueCr": 3.39
+        "qty": 842057,
+        "price": 395.79,
+        "valueCr": 33.33
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NECCLTD",
-        "security": "North East Carry Corp Ltd",
-        "client": "RATHOD MANOJ CHHAGANLAL HUF",
+        "date": "21-DEC-2026",
+        "symbol": "ONEPOINT",
+        "security": "One Point One Sol Ltd",
+        "client": "RENU GOYAL",
         "side": "BUY",
-        "qty": 752765,
-        "price": 25.75,
-        "valueCr": 1.94
+        "qty": 1026619,
+        "price": 96.45,
+        "valueCr": 9.9
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NFL",
-        "security": "National Fertilizers Limi",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "ONIXSOLAR",
+        "security": "Onix Solar Energy Ltd.",
+        "client": "ONIX RENEWABLE LIMITED",
         "side": "BUY",
-        "qty": 3055850,
-        "price": 67.13,
-        "valueCr": 20.51
+        "qty": 915000,
+        "price": 315.19,
+        "valueCr": 28.84
       },
       {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
+        "symbol": "ONIXSOLAR",
+        "security": "Onix Solar Energy Ltd.",
+        "client": "ABHISHEK ASHVINBHAI KAMDAR",
+        "side": "BUY",
+        "qty": 500000,
+        "price": 315.15,
+        "valueCr": 15.76
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "ONIXSOLAR",
+        "security": "Onix Solar Energy Ltd.",
+        "client": "ABHISHEK ASHVINBHAI KAMDAR HUF",
+        "side": "BUY",
+        "qty": 99906,
+        "price": 309.94,
+        "valueCr": 3.1
+      },
+      {
+        "date": "21-DEC-2026",
         "symbol": "PAPADMALJI",
         "security": "Papadmalji Agro Foods Ltd",
         "client": "PROGNOSIS SECURITIES PVT. LTD",
         "side": "BUY",
-        "qty": 217600,
-        "price": 41.17,
-        "valueCr": 0.9
+        "qty": 318400,
+        "price": 45.2,
+        "valueCr": 1.44
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "PARAGMILK",
-        "security": "Parag Milk Foods Ltd.",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "PAPADMALJI",
+        "security": "Papadmalji Agro Foods Ltd",
+        "client": "GIRIRAJ STOCK BROKING PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 662650,
-        "price": 390.43,
-        "valueCr": 25.87
+        "qty": 334400,
+        "price": 45.1,
+        "valueCr": 1.51
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "PREMIERENE",
-        "security": "Premier Energies Limited",
-        "client": "GRAVITON RESEARCH CAPITAL LLP",
+        "date": "21-DEC-2026",
+        "symbol": "PAPADMALJI",
+        "security": "Papadmalji Agro Foods Ltd",
+        "client": "ARIHANT CAPITAL MARKETS LIMITED",
         "side": "BUY",
-        "qty": 3082377,
-        "price": 714.65,
-        "valueCr": 220.28
+        "qty": 171200,
+        "price": 45.2,
+        "valueCr": 0.77
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "QUICKHEAL",
-        "security": "Quick Heal Tech Ltd",
-        "client": "QE SECURITIES LLP",
-        "side": "BUY",
-        "qty": 290525,
-        "price": 313.69,
-        "valueCr": 9.11
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "QUICKHEAL",
-        "security": "Quick Heal Tech Ltd",
-        "client": "HRTI PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 427337,
-        "price": 313,
-        "valueCr": 13.38
-      },
-      {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "QUICKHEAL",
         "security": "Quick Heal Tech Ltd",
         "client": "D3 STOCK VISION LLP",
         "side": "BUY",
-        "qty": 281299,
-        "price": 302.63,
-        "valueCr": 8.51
+        "qty": 249219,
+        "price": 286.68,
+        "valueCr": 7.14
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "RATNAVEER",
-        "security": "Ratnaveer Precision Eng L",
-        "client": "ARIHANT CAPITAL MARKETS LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "SAWALIYA",
+        "security": "Sawaliya Food Products L",
+        "client": "KRISHNA AWTAR KABRA",
         "side": "BUY",
-        "qty": 599309,
-        "price": 515.88,
-        "valueCr": 30.92
+        "qty": 100200,
+        "price": 190,
+        "valueCr": 1.9
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "RATNAVEER",
-        "security": "Ratnaveer Precision Eng L",
-        "client": "JAINAM BROKING LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "SBTAPES",
+        "security": "Shree Balajee Tapes N P L",
+        "client": "THE RAAVI SAMRIDDHI TRUST",
         "side": "BUY",
-        "qty": 670000,
-        "price": 513.14,
-        "valueCr": 34.38
+        "qty": 100800,
+        "price": 131.47,
+        "valueCr": 1.33
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "SAMBHV",
-        "security": "Sambhv Steel Tubes Ltd",
-        "client": "MAHINDRA  MANULIFE MUTUAL FUND SMALL CAP FUND",
-        "side": "BUY",
-        "qty": 1500000,
-        "price": 184,
-        "valueCr": 27.6
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SANGANI",
-        "security": "Sangani Hospitals Limited",
-        "client": "AJAYKUMAR NATAVARLAL SANGANI",
-        "side": "BUY",
-        "qty": 105000,
-        "price": 57.37,
-        "valueCr": 0.6
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SANGANI",
-        "security": "Sangani Hospitals Limited",
-        "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 100500,
-        "price": 57.5,
-        "valueCr": 0.58
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SHALPAINTS",
-        "security": "Shalimar Paints Ltd",
-        "client": "HJS SECURITIES PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 768372,
-        "price": 150.79,
-        "valueCr": 11.59
-      },
-      {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "SHALPAINTS",
         "security": "Shalimar Paints Ltd",
         "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 690000,
-        "price": 150.66,
-        "valueCr": 10.4
+        "qty": 760000,
+        "price": 154.6,
+        "valueCr": 11.75
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "SHALPAINTS",
-        "security": "Shalimar Paints Ltd",
-        "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 690500,
-        "price": 150.68,
-        "valueCr": 10.4
-      },
-      {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "SHALPAINTS",
         "security": "Shalimar Paints Ltd",
         "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 1070151,
-        "price": 151.71,
-        "valueCr": 16.24
+        "qty": 3474822,
+        "price": 155.16,
+        "valueCr": 53.92
       },
       {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
+        "client": "HJS SECURITIES PRIVATE LIMITED",
+        "side": "BUY",
+        "qty": 794248,
+        "price": 154.69,
+        "valueCr": 12.29
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
+        "client": "SEJALBEN RAKESHKUMAR RATHOD",
+        "side": "BUY",
+        "qty": 7687,
+        "price": 155.12,
+        "valueCr": 0.12
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
+        "client": "MATALIA STOCK BROKING PRIVATE LIMITED",
+        "side": "BUY",
+        "qty": 833357,
+        "price": 155.28,
+        "valueCr": 12.94
+      },
+      {
+        "date": "21-DEC-2026",
         "symbol": "SHALPAINTS",
         "security": "Shalimar Paints Ltd",
         "client": "HRTI PRIVATE LIMITED",
         "side": "BUY",
-        "qty": 217323,
-        "price": 150.61,
-        "valueCr": 3.27
+        "qty": 1966723,
+        "price": 155.64,
+        "valueCr": 30.61
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "SIGACHI",
-        "security": "Sigachi Industries Ltd",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 5001019,
-        "price": 30.13,
-        "valueCr": 15.07
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SPMLINFRA",
-        "security": "SPML Infra Limited",
-        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 502181,
-        "price": 152.52,
-        "valueCr": 7.66
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SPMLINFRA",
-        "security": "SPML Infra Limited",
-        "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 458453,
-        "price": 152.63,
-        "valueCr": 7
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SPMLINFRA",
-        "security": "SPML Infra Limited",
-        "client": "ALGOCORE TRADING LLP",
-        "side": "BUY",
-        "qty": 755833,
-        "price": 153.11,
-        "valueCr": 11.57
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SPMLINFRA",
-        "security": "SPML Infra Limited",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 1032967,
-        "price": 153.6,
-        "valueCr": 15.87
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SPMLINFRA",
-        "security": "SPML Infra Limited",
-        "client": "J4S FINANCIAL SOLUTIONS LLP",
-        "side": "BUY",
-        "qty": 530682,
-        "price": 152.12,
-        "valueCr": 8.07
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "UNICHEMLAB",
-        "security": "Unichem Laboratories Ltd.",
-        "client": "ALGOCORE TRADING LLP",
-        "side": "BUY",
-        "qty": 468243,
-        "price": 591.11,
-        "valueCr": 27.68
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "UNICHEMLAB",
-        "security": "Unichem Laboratories Ltd.",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 634799,
-        "price": 590.08,
-        "valueCr": 37.46
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "UNICHEMLAB",
-        "security": "Unichem Laboratories Ltd.",
-        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 396812,
-        "price": 590.51,
-        "valueCr": 23.43
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "UNICHEMLAB",
-        "security": "Unichem Laboratories Ltd.",
-        "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
-        "side": "BUY",
-        "qty": 418715,
-        "price": 589.26,
-        "valueCr": 24.67
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "UNICHEMLAB",
-        "security": "Unichem Laboratories Ltd.",
-        "client": "PLUTUS WEALTH MANAGEMENT LLP",
-        "side": "BUY",
-        "qty": 474118,
-        "price": 589.55,
-        "valueCr": 27.95
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "WCART-RE",
-        "security": "Womancart Ltd",
-        "client": "RAVINDRA JAISWAL",
-        "side": "BUY",
-        "qty": 5016,
-        "price": 0.15,
-        "valueCr": 0
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "ACOL",
-        "security": "Aditya Creative Ornamnt L",
-        "client": "NIRAJ RAJNIKANT SHAH",
-        "side": "SELL",
-        "qty": 91200,
-        "price": 101.79,
-        "valueCr": 0.93
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "ATOMBERG",
-        "security": "Atomberg Technologies Ltd",
-        "client": "PLUTUS WEALTH MANAGEMENT LLP",
-        "side": "SELL",
-        "qty": 6043248,
-        "price": 179.01,
-        "valueCr": 108.18
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "ATOMBERG",
-        "security": "Atomberg Technologies Ltd",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 5072022,
-        "price": 178.7,
-        "valueCr": 90.64
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "BAJAJHCARE",
-        "security": "Bajaj Healthcare Limited",
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
         "client": "QE SECURITIES LLP",
-        "side": "SELL",
-        "qty": 218212,
-        "price": 477.77,
-        "valueCr": 10.43
+        "side": "BUY",
+        "qty": 808388,
+        "price": 155.7,
+        "valueCr": 12.59
       },
       {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
+        "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+        "side": "BUY",
+        "qty": 680000,
+        "price": 154.61,
+        "valueCr": 10.51
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "SRTL",
+        "security": "Shree Ram Twistex Limited",
+        "client": "ORION STOCKS LTD",
+        "side": "BUY",
+        "qty": 63838,
+        "price": 39.11,
+        "valueCr": 0.25
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "TANAA",
+        "security": "Taneja Aerospace & Avia L",
+        "client": "MICROCURVES TRADING PRIVATE LIMITED",
+        "side": "BUY",
+        "qty": 221403,
+        "price": 285.2,
+        "valueCr": 6.31
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "VALUE360",
+        "security": "Value 360 Communication L",
+        "client": "KHUSHBOO NAHAR",
+        "side": "BUY",
+        "qty": 123600,
+        "price": 98.82,
+        "valueCr": 1.22
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "ADANIENT",
+        "security": "Adani Enterprises Limited",
+        "client": "GQG PARTNERS EMERGING MARKETS EQUITY FUND",
+        "side": "SELL",
+        "qty": 8539255,
+        "price": 2183.57,
+        "valueCr": 1864.61
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "ADANIENT",
+        "security": "Adani Enterprises Limited",
+        "client": "GOLDMAN SACHS TRUST II GOLDMAN SACHS GQG PARTNERS INTL OPPORTUNITIES FUND",
+        "side": "SELL",
+        "qty": 22154316,
+        "price": 2183.57,
+        "valueCr": 4837.55
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "AGIIL",
+        "security": "Agi Infra Limited",
+        "client": "ARIHANT CAPITAL MARKETS LIMITED",
+        "side": "SELL",
+        "qty": 1042525,
+        "price": 379.45,
+        "valueCr": 39.56
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "ANURAS",
+        "security": "Anupam Rasayan India Ltd",
+        "client": "JAINAM BROKING LIMITED",
+        "side": "SELL",
+        "qty": 633563,
+        "price": 1441.31,
+        "valueCr": 91.32
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "AQYLON",
+        "security": "Aqylon Nexus Limited",
+        "client": "KURJIBHAI PREMJIBHAI RUPARELIYA",
+        "side": "SELL",
+        "qty": 3879214,
+        "price": 9.94,
+        "valueCr": 3.86
+      },
+      {
+        "date": "21-DEC-2026",
         "symbol": "CHAVDA",
         "security": "Chavda Infra Limited",
         "client": "APURVA JAIN",
         "side": "SELL",
-        "qty": 1006000,
+        "qty": 944000,
         "price": 50,
-        "valueCr": 5.03
+        "valueCr": 4.72
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "DSKULKARNI",
-        "security": "DS Kulkarni Developers L",
-        "client": "STATSOL RESEARCH LLP",
+        "date": "21-DEC-2026",
+        "symbol": "COMSYN",
+        "security": "Commercial Syn Bags Ltd",
+        "client": "ARIHANT CAPITAL MARKETS LIMITED",
         "side": "SELL",
-        "qty": 72222,
-        "price": 68.87,
-        "valueCr": 0.5
+        "qty": 365455,
+        "price": 245.93,
+        "valueCr": 8.99
       },
       {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
+        "symbol": "CROMPTON",
+        "security": "Crompt Grea Con Elec Ltd",
+        "client": "GRAVITON RESEARCH CAPITAL LLP",
+        "side": "SELL",
+        "qty": 3968962,
+        "price": 222.9,
+        "valueCr": 88.47
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "DHARAN",
+        "security": "DHARAN INFRA-EPC LIMITED",
+        "client": "TARA CAPITAL PARTNERS INDIA PRIVATE LIMITED",
+        "side": "SELL",
+        "qty": 3222268,
+        "price": 0.08,
+        "valueCr": 0.03
+      },
+      {
+        "date": "21-DEC-2026",
         "symbol": "GUJVICTORY",
         "security": "Gujarat Victory Forging L",
-        "client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+        "client": "HRTI PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 400000,
-        "price": 163.51,
-        "valueCr": 6.54
+        "qty": 396678,
+        "price": 168.77,
+        "valueCr": 6.69
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "GUJVICTORY",
-        "security": "Gujarat Victory Forging L",
-        "client": "A AND S TRADELINK",
-        "side": "SELL",
-        "qty": 470013,
-        "price": 167.97,
-        "valueCr": 7.89
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 1577673,
-        "price": 80.33,
-        "valueCr": 12.67
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "J4S FINANCIAL SOLUTIONS LLP",
-        "side": "SELL",
-        "qty": 488169,
-        "price": 80.46,
-        "valueCr": 3.93
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 543588,
-        "price": 80.4,
-        "valueCr": 4.37
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "ALGOCORE TRADING LLP",
-        "side": "SELL",
-        "qty": 860303,
-        "price": 80.41,
-        "valueCr": 6.92
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "HTEL",
-        "security": "Hy-Tech Engineers Limited",
-        "client": "QE SECURITIES LLP",
-        "side": "SELL",
-        "qty": 735054,
-        "price": 79.86,
-        "valueCr": 5.87
-      },
-      {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "HUBTOWN",
         "security": "Ackruti City Limited",
         "client": "ARIHANT CAPITAL MARKETS LIMITED",
         "side": "SELL",
-        "qty": 2807517,
-        "price": 279.63,
-        "valueCr": 78.51
+        "qty": 1572363,
+        "price": 278.54,
+        "valueCr": 43.8
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "HUBTOWN",
+        "security": "Ackruti City Limited",
+        "client": "DEALMONEY COMMODITIES PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 618686,
-        "price": 429.75,
-        "valueCr": 26.59
+        "qty": 185237,
+        "price": 277.24,
+        "valueCr": 5.14
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "MARWADI SHARES AND FINANCE LTD.",
-        "side": "SELL",
-        "qty": 212268,
-        "price": 430.53,
-        "valueCr": 9.14
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 107813,
-        "price": 437.65,
-        "valueCr": 4.72
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
         "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 286247,
-        "price": 430.37,
-        "valueCr": 12.32
+        "qty": 728979,
+        "price": 319.12,
+        "valueCr": 23.26
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 228831,
-        "price": 430.35,
-        "valueCr": 9.85
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "IRAGE BROKING SERVICES LLP",
-        "side": "SELL",
-        "qty": 239858,
-        "price": 434.07,
-        "valueCr": 10.41
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "JARO",
-        "security": "Jaro Ins of Tec Mg N Re L",
-        "client": "J4S FINANCIAL SOLUTIONS LLP",
-        "side": "SELL",
-        "qty": 226993,
-        "price": 428.17,
-        "valueCr": 9.72
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 602683,
-        "price": 581.03,
-        "valueCr": 35.02
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "BLITZQUANT RESEARCH LLP",
-        "side": "SELL",
-        "qty": 168213,
-        "price": 579.71,
-        "valueCr": 9.75
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 164735,
-        "price": 584.87,
-        "valueCr": 9.63
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "MARWADI SHARES AND FINANCE LTD.",
-        "side": "SELL",
-        "qty": 171645,
-        "price": 578.89,
-        "valueCr": 9.94
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 175138,
-        "price": 585.7,
-        "valueCr": 10.26
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 286786,
-        "price": 581.36,
-        "valueCr": 16.67
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "HDFC LIFE INSURANCE COMPANY LIMITED",
-        "side": "SELL",
-        "qty": 184477,
-        "price": 570.37,
-        "valueCr": 10.52
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
-        "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 308349,
-        "price": 582.2,
-        "valueCr": 17.95
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
         "client": "ALGOCORE TRADING LLP",
         "side": "SELL",
-        "qty": 340687,
-        "price": 578.92,
-        "valueCr": 19.72
+        "qty": 541606,
+        "price": 320.7,
+        "valueCr": 17.37
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
         "client": "QE SECURITIES LLP",
         "side": "SELL",
-        "qty": 198942,
-        "price": 580.35,
-        "valueCr": 11.55
+        "qty": 893389,
+        "price": 317.48,
+        "valueCr": 28.36
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "KRSNAA",
-        "security": "Krsnaa Diagnostics Ltd",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
+        "client": "HRTI PRIVATE LIMITED",
+        "side": "SELL",
+        "qty": 488388,
+        "price": 316.27,
+        "valueCr": 15.45
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
         "client": "J4S FINANCIAL SOLUTIONS LLP",
         "side": "SELL",
-        "qty": 189268,
-        "price": 577.78,
-        "valueCr": 10.94
+        "qty": 574423,
+        "price": 320.34,
+        "valueCr": 18.4
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "STEADVIEW CAPITAL MAURITIUS LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "IVALUE",
+        "security": "Ivalue Infosolutions Ltd",
+        "client": "MICROCURVES TRADING PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 11520222,
-        "price": 710,
-        "valueCr": 817.94
+        "qty": 558576,
+        "price": 320.51,
+        "valueCr": 17.9
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MADHURKNIT",
-        "security": "Madhur Knit Crafts Ltd",
-        "client": "TRADE PULSE BROKING PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "JSIPL",
+        "security": "Jindal Supreme (India) L",
+        "client": "CRAFT EMERGING MARKET FUND PCC-CITADEL CAPITAL FUND",
         "side": "SELL",
-        "qty": 152400,
-        "price": 78,
-        "valueCr": 1.19
+        "qty": 500000,
+        "price": 155,
+        "valueCr": 7.75
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MANAKSIA",
-        "security": "Manaksia Limited",
-        "client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "KALAMANDIR",
+        "security": "Sai Silks (Kalamandir) L",
+        "client": "ALGOCORE TRADING LLP",
         "side": "SELL",
-        "qty": 482149,
-        "price": 86.32,
-        "valueCr": 4.16
+        "qty": 1750030,
+        "price": 95.74,
+        "valueCr": 16.75
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MANOMAY",
-        "security": "Manomay Tex India Ltd",
-        "client": "PAWAN KUMAR MITTAL",
+        "date": "21-DEC-2026",
+        "symbol": "KALAMANDIR",
+        "security": "Sai Silks (Kalamandir) L",
+        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 127818,
-        "price": 294.54,
-        "valueCr": 3.76
+        "qty": 1259503,
+        "price": 95.64,
+        "valueCr": 12.05
       },
       {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
+        "symbol": "KALAMANDIR",
+        "security": "Sai Silks (Kalamandir) L",
+        "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+        "side": "SELL",
+        "qty": 871587,
+        "price": 96.15,
+        "valueCr": 8.38
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "KALAMANDIR",
+        "security": "Sai Silks (Kalamandir) L",
+        "client": "MICROCURVES TRADING PRIVATE LIMITED",
+        "side": "SELL",
+        "qty": 2373181,
+        "price": 96.33,
+        "valueCr": 22.86
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "KALAMANDIR",
+        "security": "Sai Silks (Kalamandir) L",
+        "client": "J4S FINANCIAL SOLUTIONS LLP",
+        "side": "SELL",
+        "qty": 849516,
+        "price": 95.84,
+        "valueCr": 8.14
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "MARKOLINES",
+        "security": "Markolines Pavement Tec L",
+        "client": "VAIBHAV RAJENDRA DOSHI",
+        "side": "SELL",
+        "qty": 168023,
+        "price": 171.66,
+        "valueCr": 2.88
+      },
+      {
+        "date": "21-DEC-2026",
         "symbol": "MARKOLINES",
         "security": "Markolines Pavement Tec L",
         "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 135000,
-        "price": 166.13,
-        "valueCr": 2.24
+        "qty": 107717,
+        "price": 171.47,
+        "valueCr": 1.85
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MARKOLINES",
-        "security": "Markolines Pavement Tec L",
-        "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 120215,
-        "price": 166.25,
-        "valueCr": 2
-      },
-      {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "MBLINFRA",
         "security": "MBL Infrastructure Ltd",
         "client": "MBL A CAPITAL LIMITED",
         "side": "SELL",
-        "qty": 1000000,
-        "price": 23.22,
-        "valueCr": 2.32
+        "qty": 2017757,
+        "price": 23.09,
+        "valueCr": 4.66
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MIIL",
-        "security": "Meghna Infracon Infra L",
-        "client": "PIYUSH SECURITIES PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "MEHTAHITEC",
+        "security": "Mehta Hitech Industries L",
+        "client": "SUNRISE INVESTMENT OPPORTUNITIES FUND",
         "side": "SELL",
-        "qty": 196000,
-        "price": 780.12,
-        "valueCr": 15.29
+        "qty": 293047,
+        "price": 230.75,
+        "valueCr": 6.76
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MOS",
-        "security": "Mos Utility Limited",
-        "client": "SB OPPORTUNITIES FUND I",
+        "date": "21-DEC-2026",
+        "symbol": "MVELECTRO",
+        "security": "MV Electrosystems Limited",
+        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 2040000,
-        "price": 7.65,
-        "valueCr": 1.56
+        "qty": 172638,
+        "price": 728.29,
+        "valueCr": 12.57
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "MOS",
-        "security": "Mos Utility Limited",
-        "client": "MEGHA AGRAWAL",
-        "side": "SELL",
-        "qty": 2476000,
-        "price": 7.93,
-        "valueCr": 1.96
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "MOS",
-        "security": "Mos Utility Limited",
-        "client": "SHRI BAJRANG COMMODITY",
-        "side": "SELL",
-        "qty": 1700000,
-        "price": 7.92,
-        "valueCr": 1.35
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
+        "date": "21-DEC-2026",
+        "symbol": "MVELECTRO",
+        "security": "MV Electrosystems Limited",
         "client": "MICROCURVES TRADING PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 450082,
-        "price": 9.36,
-        "valueCr": 0.42
+        "qty": 172078,
+        "price": 730.49,
+        "valueCr": 12.57
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "PIYUSH SECURITIES PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "MVELECTRO",
+        "security": "MV Electrosystems Limited",
+        "client": "DEVARAJULU SATHYAMOORTHI",
         "side": "SELL",
-        "qty": 848480,
-        "price": 9.31,
-        "valueCr": 0.79
+        "qty": 150000,
+        "price": 739.51,
+        "valueCr": 11.09
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 926456,
-        "price": 9.25,
-        "valueCr": 0.86
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "ACME CAPITAL MARKET LIMITED",
-        "side": "SELL",
-        "qty": 3595020,
-        "price": 9.39,
-        "valueCr": 3.38
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "BASS TRADING PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 103593,
-        "price": 9.5,
-        "valueCr": 0.1
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
+        "date": "21-DEC-2026",
+        "symbol": "MVELECTRO",
+        "security": "MV Electrosystems Limited",
         "client": "QE SECURITIES LLP",
         "side": "SELL",
-        "qty": 384754,
-        "price": 9.36,
-        "valueCr": 0.36
+        "qty": 225656,
+        "price": 723.24,
+        "valueCr": 16.32
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "PAWAN KUMAR MITTAL",
+        "date": "21-DEC-2026",
+        "symbol": "MVELECTRO",
+        "security": "MV Electrosystems Limited",
+        "client": "ALGOCORE TRADING LLP",
         "side": "SELL",
-        "qty": 1810557,
-        "price": 9.49,
-        "valueCr": 1.72
+        "qty": 233219,
+        "price": 732.89,
+        "valueCr": 17.09
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NARMADA",
-        "security": "Narmada Agrobase Limited",
-        "client": "NIVESH CONSULTANCY PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "MVKAGRO",
+        "security": "M.V.K. Agro Food Prod Ltd",
+        "client": "ABHISHEK ASHVINBHAI KAMDAR HUF",
         "side": "SELL",
-        "qty": 1000000,
-        "price": 9.72,
-        "valueCr": 0.97
+        "qty": 999000,
+        "price": 171.85,
+        "valueCr": 17.17
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NECCLTD",
-        "security": "North East Carry Corp Ltd",
-        "client": "N E C C AUTOMOBILES PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "NAZARA",
+        "security": "Nazara Technologies Ltd",
+        "client": "THAKKAR NILESHKUMAR FARSHURAM HUF",
         "side": "SELL",
-        "qty": 1150000,
-        "price": 25.79,
-        "valueCr": 2.97
+        "qty": 2170000,
+        "price": 376.24,
+        "valueCr": 81.64
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NECCLTD",
-        "security": "North East Carry Corp Ltd",
-        "client": "RATHOD MANOJ CHHAGANLAL HUF",
+        "date": "21-DEC-2026",
+        "symbol": "ONEPOINT",
+        "security": "One Point One Sol Ltd",
+        "client": "RENU GOYAL",
         "side": "SELL",
-        "qty": 238592,
-        "price": 26.11,
-        "valueCr": 0.62
+        "qty": 1387305,
+        "price": 95.72,
+        "valueCr": 13.28
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "NFL",
-        "security": "National Fertilizers Limi",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "ONIXSOLAR",
+        "security": "Onix Solar Energy Ltd.",
+        "client": "ABHISHEK ASHVINBHAI KAMDAR",
         "side": "SELL",
-        "qty": 3055850,
-        "price": 67.17,
-        "valueCr": 20.53
+        "qty": 815516,
+        "price": 315.35,
+        "valueCr": 25.72
       },
       {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
+        "symbol": "ONIXSOLAR",
+        "security": "Onix Solar Energy Ltd.",
+        "client": "ABHISHEK ASHVINBHAI KAMDAR HUF",
+        "side": "SELL",
+        "qty": 701854,
+        "price": 313.6,
+        "valueCr": 22.01
+      },
+      {
+        "date": "21-DEC-2026",
         "symbol": "PAPADMALJI",
         "security": "Papadmalji Agro Foods Ltd",
         "client": "TRADE PULSE BROKING PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 217600,
-        "price": 41.17,
-        "valueCr": 0.9
+        "qty": 809600,
+        "price": 45.2,
+        "valueCr": 3.66
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "PARAGMILK",
-        "security": "Parag Milk Foods Ltd.",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 662650,
-        "price": 390.67,
-        "valueCr": 25.89
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "PREMIERENE",
-        "security": "Premier Energies Limited",
-        "client": "GRAVITON RESEARCH CAPITAL LLP",
-        "side": "SELL",
-        "qty": 3113487,
-        "price": 715.34,
-        "valueCr": 222.72
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "PRIORITY",
-        "security": "Priority Jewels Limited",
-        "client": "WHITEOAK CAPITAL EQUITY FUND",
-        "side": "SELL",
-        "qty": 155845,
-        "price": 233.54,
-        "valueCr": 3.64
-      },
-      {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "QUICKHEAL",
         "security": "Quick Heal Tech Ltd",
         "client": "D3 STOCK VISION LLP",
         "side": "SELL",
-        "qty": 194860,
-        "price": 302.67,
-        "valueCr": 5.9
+        "qty": 278584,
+        "price": 287.08,
+        "valueCr": 8
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "QUICKHEAL",
-        "security": "Quick Heal Tech Ltd",
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
+        "client": "SEJALBEN RAKESHKUMAR RATHOD",
+        "side": "SELL",
+        "qty": 1507687,
+        "price": 155.34,
+        "valueCr": 23.42
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
         "client": "HRTI PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 282700,
-        "price": 318.43,
-        "valueCr": 9
+        "qty": 677769,
+        "price": 155.71,
+        "valueCr": 10.55
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "QUICKHEAL",
-        "security": "Quick Heal Tech Ltd",
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
         "client": "QE SECURITIES LLP",
         "side": "SELL",
-        "qty": 257064,
-        "price": 317.99,
-        "valueCr": 8.17
+        "qty": 795857,
+        "price": 155.09,
+        "valueCr": 12.34
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "RATNAVEER",
-        "security": "Ratnaveer Precision Eng L",
-        "client": "JAINAM BROKING LIMITED",
-        "side": "SELL",
-        "qty": 300000,
-        "price": 515.26,
-        "valueCr": 15.46
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "RATNAVEER",
-        "security": "Ratnaveer Precision Eng L",
-        "client": "ARIHANT CAPITAL MARKETS LIMITED",
-        "side": "SELL",
-        "qty": 602886,
-        "price": 515.4,
-        "valueCr": 31.07
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SAMBHV",
-        "security": "Sambhv Steel Tubes Ltd",
-        "client": "ARCHANA GOYAL",
-        "side": "SELL",
-        "qty": 1500000,
-        "price": 184,
-        "valueCr": 27.6
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SANGANI",
-        "security": "Sangani Hospitals Limited",
-        "client": "JAGGARAJU SATYAVENKATA GURAJAPU",
-        "side": "SELL",
-        "qty": 97500,
-        "price": 57.5,
-        "valueCr": 0.56
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SANGANI",
-        "security": "Sangani Hospitals Limited",
-        "client": "GURAJAPU S  V JAGGARAJU",
-        "side": "SELL",
-        "qty": 97500,
-        "price": 57.5,
-        "valueCr": 0.56
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SHALPAINTS",
-        "security": "Shalimar Paints Ltd",
-        "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 690000,
-        "price": 150.76,
-        "valueCr": 10.4
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SHALPAINTS",
-        "security": "Shalimar Paints Ltd",
-        "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 1315755,
-        "price": 150.79,
-        "valueCr": 19.84
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SHALPAINTS",
-        "security": "Shalimar Paints Ltd",
-        "client": "HRTI PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 871872,
-        "price": 150.91,
-        "valueCr": 13.16
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SHALPAINTS",
-        "security": "Shalimar Paints Ltd",
-        "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 690500,
-        "price": 150.66,
-        "valueCr": 10.4
-      },
-      {
-        "date": "18-DEC-2026",
+        "date": "21-DEC-2026",
         "symbol": "SHALPAINTS",
         "security": "Shalimar Paints Ltd",
         "client": "HJS SECURITIES PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 797619,
-        "price": 150.79,
-        "valueCr": 12.03
+        "qty": 794248,
+        "price": 154.74,
+        "valueCr": 12.29
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "SIGACHI",
-        "security": "Sigachi Industries Ltd",
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
+        "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+        "side": "SELL",
+        "qty": 680000,
+        "price": 154.43,
+        "valueCr": 10.5
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
+        "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+        "side": "SELL",
+        "qty": 3473633,
+        "price": 155.63,
+        "valueCr": 54.06
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
+        "client": "MATALIA STOCK BROKING PRIVATE LIMITED",
+        "side": "SELL",
+        "qty": 833357,
+        "price": 155.51,
+        "valueCr": 12.96
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "SHALPAINTS",
+        "security": "Shalimar Paints Ltd",
+        "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
+        "side": "SELL",
+        "qty": 760000,
+        "price": 154.7,
+        "valueCr": 11.76
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "SRTL",
+        "security": "Shree Ram Twistex Limited",
+        "client": "ORION STOCKS LTD",
+        "side": "SELL",
+        "qty": 228502,
+        "price": 39.01,
+        "valueCr": 0.89
+      },
+      {
+        "date": "21-DEC-2026",
+        "symbol": "TANAA",
+        "security": "Taneja Aerospace & Avia L",
         "client": "MICROCURVES TRADING PRIVATE LIMITED",
         "side": "SELL",
-        "qty": 5001019,
-        "price": 30.12,
-        "valueCr": 15.06
+        "qty": 221403,
+        "price": 285.57,
+        "valueCr": 6.32
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "SPMLINFRA",
-        "security": "SPML Infra Limited",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
+        "date": "21-DEC-2026",
+        "symbol": "UNIINFO",
+        "security": "Uniinfo Telecom Servi Ltd",
+        "client": "SUMAN CHEPURI",
         "side": "SELL",
-        "qty": 1032967,
-        "price": 153.67,
-        "valueCr": 15.87
+        "qty": 98353,
+        "price": 13.47,
+        "valueCr": 0.13
       },
       {
-        "date": "18-DEC-2026",
-        "symbol": "SPMLINFRA",
-        "security": "SPML Infra Limited",
-        "client": "ALGOCORE TRADING LLP",
+        "date": "21-DEC-2026",
+        "symbol": "VINEETLAB",
+        "security": "Vineet Laboratories Ltd",
+        "client": "JAYANT VIJAY",
         "side": "SELL",
-        "qty": 755833,
-        "price": 153.09,
-        "valueCr": 11.57
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SPMLINFRA",
-        "security": "SPML Infra Limited",
-        "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 458453,
-        "price": 152.79,
-        "valueCr": 7
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SPMLINFRA",
-        "security": "SPML Infra Limited",
-        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 506814,
-        "price": 152.58,
-        "valueCr": 7.73
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SPMLINFRA",
-        "security": "SPML Infra Limited",
-        "client": "J4S FINANCIAL SOLUTIONS LLP",
-        "side": "SELL",
-        "qty": 530682,
-        "price": 152.23,
-        "valueCr": 8.08
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "STEELCITY",
-        "security": "Steel City Securities Lim",
-        "client": "STEEL CITY FINANCIAL SERVICES PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 200000,
-        "price": 81.05,
-        "valueCr": 1.62
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "UNICHEMLAB",
-        "security": "Unichem Laboratories Ltd.",
-        "client": "PLUTUS WEALTH MANAGEMENT LLP",
-        "side": "SELL",
-        "qty": 474118,
-        "price": 589.62,
-        "valueCr": 27.95
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "UNICHEMLAB",
-        "security": "Unichem Laboratories Ltd.",
-        "client": "MICROCURVES TRADING PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 634799,
-        "price": 590.49,
-        "valueCr": 37.48
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "UNICHEMLAB",
-        "security": "Unichem Laboratories Ltd.",
-        "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 399320,
-        "price": 592.79,
-        "valueCr": 23.67
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "UNICHEMLAB",
-        "security": "Unichem Laboratories Ltd.",
-        "client": "ALGOCORE TRADING LLP",
-        "side": "SELL",
-        "qty": 468243,
-        "price": 591.22,
-        "valueCr": 27.68
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "UNICHEMLAB",
-        "security": "Unichem Laboratories Ltd.",
-        "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-        "side": "SELL",
-        "qty": 393009,
-        "price": 590.61,
-        "valueCr": 23.21
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "WCART-RE",
-        "security": "Womancart Ltd",
-        "client": "ANSHUL AGGARWAL",
-        "side": "SELL",
-        "qty": 7600,
-        "price": 0.15,
-        "valueCr": 0
+        "qty": 96745,
+        "price": 39.95,
+        "valueCr": 0.39
       }
     ],
-    "blockDeals": [
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "ADITYA BIRLA SUN LIFE MUTUAL FUND",
-        "side": "BUY",
-        "qty": 210023,
-        "price": 710,
-        "valueCr": 14.91
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "UTI MUTUAL FUND",
-        "side": "BUY",
-        "qty": 381824,
-        "price": 710,
-        "valueCr": 27.11
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "UTI MUTUAL FUND",
-        "side": "BUY",
-        "qty": 318176,
-        "price": 710,
-        "valueCr": 22.59
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "SOCIETE GENERALE",
-        "side": "BUY",
-        "qty": 2000000,
-        "price": 710,
-        "valueCr": 142
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "ADITYA BIRLA SUN LIFE MUTUAL FUND",
-        "side": "BUY",
-        "qty": 489977,
-        "price": 710,
-        "valueCr": 34.79
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "AXIS MUTUAL FUND",
-        "side": "BUY",
-        "qty": 1300000,
-        "price": 710,
-        "valueCr": 92.3
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
-        "side": "BUY",
-        "qty": 800000,
-        "price": 710,
-        "valueCr": 56.8
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "EDELWEISS MUTUAL FUND",
-        "side": "BUY",
-        "qty": 660000,
-        "price": 710,
-        "valueCr": 46.86
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "GOLDMAN SACHS BANK EUROPE SE",
-        "side": "BUY",
-        "qty": 500000,
-        "price": 710,
-        "valueCr": 35.5
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "HDFC MUTUAL FUND",
-        "side": "BUY",
-        "qty": 700000,
-        "price": 710,
-        "valueCr": 49.7
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "KOTAK MAHINDRA MUTUAL FUND",
-        "side": "BUY",
-        "qty": 950000,
-        "price": 710,
-        "valueCr": 67.45
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "MAX LIFE INSURANCE COMPANY LIMITED",
-        "side": "BUY",
-        "qty": 1300000,
-        "price": 710,
-        "valueCr": 92.3
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "MORGAN STANLEY ASIA SINGAPORE PTE",
-        "side": "BUY",
-        "qty": 1100000,
-        "price": 710,
-        "valueCr": 78.1
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "MORGAN STANLEY ASIA SINGAPORE PTE",
-        "side": "BUY",
-        "qty": 1147702,
-        "price": 710,
-        "valueCr": 81.49
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "SBI MUTUAL FUND",
-        "side": "BUY",
-        "qty": 280000,
-        "price": 710,
-        "valueCr": 19.88
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "SBI MUTUAL FUND",
-        "side": "BUY",
-        "qty": 560000,
-        "price": 710,
-        "valueCr": 39.76
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SAMBHV",
-        "security": "Sambhv Steel Tubes Ltd",
-        "client": "MAHINDRA  MANULIFE MUTUAL FUND SMALL CAP FUND",
-        "side": "BUY",
-        "qty": 1500000,
-        "price": 184,
-        "valueCr": 27.6
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "LTR FOCUS FUND",
-        "side": "SELL",
-        "qty": 1177480,
-        "price": 710,
-        "valueCr": 83.6
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "LENSKART",
-        "security": "Lenskart Solutions Ltd",
-        "client": "STEADVIEW CAPITAL MAURITIUS LIMITED",
-        "side": "SELL",
-        "qty": 11520222,
-        "price": 710,
-        "valueCr": 817.94
-      },
-      {
-        "date": "18-DEC-2026",
-        "symbol": "SAMBHV",
-        "security": "Sambhv Steel Tubes Ltd",
-        "client": "ARCHANA GOYAL",
-        "side": "SELL",
-        "qty": 1500000,
-        "price": 184,
-        "valueCr": 27.6
-      }
-    ]
+    "blockDeals": []
   },
   "macroNews": [
     {
@@ -2523,6 +1742,14 @@
       },
       "news": [
         {
+          "title": "Anand Rathi Wealth Limited (ANANDRATHI.NS) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HNHBOdXNuc0FmZTlPaGZTTDFRd1ItQ2FGLUxFMC0xRy0wMHE1eVdWQkhyajMzLW1rcDZqQzF0dTZYaDFtVzFxclFrLXBGWDROYXU0eEdUSDZGYkYzV1E?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797588560000,
+          "sentiment": "neutral"
+        },
+        {
           "title": "ANANDRATHI Option Chain: Live NSE Option Chain Data, OI & Price",
           "source": "Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVWFRa1ZrOWttMzNoNVIyaWw4VUh2c0xFSzJ3bDZOWVUtSUQyWUlxdml4S1RvSDlnOHdDUlItdjhsczlEdjFnUUZXSGJNMkRkTGFIUXBubk9OcUF4R1dhYXdhZklWZ05EWkRMaElKbmxDZTdFenEzeHlqNnBHV3lzSnMtTXZOWlB0SzlQamlrUXFlVjBxVFRj?oc=5",
@@ -2531,11 +1758,11 @@
           "sentiment": "neutral"
         },
         {
-          "title": "ANANDRATHI Share Price Today - Anand Rathi Wealth on NSE/BSE",
-          "source": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TXzRMem50LVotQVNKY3dYQm5uc1JEMnM1VWlnb0pMNXRSTFA5RVNrUElMQVVYYjVWd1dDRHFXUXVTN1M2OTJjSUlnNFVrWmxYVm1oX2VfTW1kQkhyQXFJ?oc=5",
-          "date": "2026-12-17",
-          "ts": 1797502954000,
+          "title": "Trade Spotlight: How should you trade Bharti Airtel, ONGC, Anand Rathi Wealth, JSW Cement, Firstsource...",
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxORHRPMkhoX0JDdnJOeDVuNWVRdHh1OFlBakxaOWpjSWVYLUNUQ3N1Q0s2TjFRM0VfN2ZCb05BcDhLSTYxNEVXTjQwQk5EZ082b0NFOEVTS09Ba1AzYVJjUDZjaWQyejkyMUVubS1oUGJLNG1Td0M0NGIwU0xyTldwejBGTC1QX2dKMUdjVWlRbkxtdHNDZDJoU0ZtZlRHOHY5YlhJV0JHVGVTMnlMNVE1b251TmhjMkU5NmlxYmljdWlncDhxMlhKU0xNWVNmdGlNZnhrYzkxV3hfQWFfSjRJOUpBNFFTMVp6N3NYeVBidE15NDI4XzBWdXpLNGpodElyNTFhZ0FKcGZTNVFNZ3hPREVpTGJiNHFpZDhjQWtGbldGVUXSAagCQVVfeXFMT2hEMVM3M3J5N2FVVUpSMy0tSmRmVUFnbXdtZ2hsOVJwRGV2NUU2dHhyMDZMQXRQRW96VWNlWHVEZHdFOGczcWlqelpFSWYzd19CNllfendsZENmTXBQQ0RoaDJLTFB2Q1liZWtPZzBHMDNUejZEbFp5YktqY042RDFVUzU3dWJmYS0yc2xJanpkYUR4dGg0aGZBUlo3TUMtd05xM18zNHZLRjJFOUNwZHAzdlNma1RvYUROZE5wbUp3bkxvMk93RG5HY01wbF9HT0xCZWNzM2Zya28wVnlMTDllQWFHRkhYWkMxRzFTcHF4LVgwVmNSR3psazh4NG5oWFJ3S0ZNTkRvTThUV0NzZ3NxWmJGdXlqNWNpYkk2cVBWOHA1aXNyR2c?oc=5",
+          "date": "2026-10-26",
+          "ts": 1792998000000,
           "sentiment": "neutral"
         },
         {
@@ -2545,14 +1772,6 @@
           "date": "2026-10-09",
           "ts": 1791529200000,
           "sentiment": "positive"
-        },
-        {
-          "title": "Anand Rathi Wealth Share Price Falls Nearly 5% Ahead of Q2 Results",
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY2FPQ3hrcnRFb3VfdXR1OGl6VzRKaVdNZEZfd3NmeVlDeDJYOTl0OU05Y1BqWXBCenFFMUdWNTZUaUhxSXUwbk1kUXJBejBIdzZNVjdyM3NudFY2dGNUZzEyN2kyVVdpUVVnS25jZTk1blNmOC1xb2RtOHd3dC05amVETFBBSENZcDFlWFRLTUVXU296cnFXaEgwUTlTeW95THJzYUhQYXo1QU15LUHSAbYBQVVfeXFMT1JKM2Qyc2dUZTBVUHNvOUtEWkM2RnFMT2YySEdpOWYwS1JmWllXbUljcEFOVXpKcUFwTWI0dU9mQjUyYUZVcmhpTk9ZaXhWUDgzdWkxMVAzRU4tMDZPQUcxb2FPMEx1TU5GdFUybEtPVXd6ZVNudXZBeWx3YlhSNXdIdlFiaE9lTjBJUGs0QjJ0VVlZdUJJRjRxZ1dLTGNXSnhqLTB2SzNOMmZidGdXVEF4UVh2SlE?oc=5",
-          "date": "2026-10-09",
-          "ts": 1791529200000,
-          "sentiment": "neutral"
         },
         {
           "title": "Anand Rathi Wealth Q2 Preview: Can Profit Beat Rs 163 Crore After a Strong June Quarter?",
@@ -2572,6 +1791,193 @@
         "screener": "https://www.screener.in/company/ANANDRATHI/consolidated/",
         "nse": "https://www.nseindia.com/get-quotes/equity?symbol=ANANDRATHI",
         "trendlynePledge": "https://trendlyne.com/equity/share-holding/ANANDRATHI/"
+      }
+    },
+    {
+      "symbol": "TRENT",
+      "companyName": "Trent Ltd.",
+      "industry": "Consumer Services",
+      "triggerDate": "2026-12-11",
+      "triggerClose": 3225,
+      "latestClose": 3195.9,
+      "retPct": -0.9,
+      "peakPct": 1.9,
+      "readinessScore": 71.64,
+      "delPct": 46.31,
+      "latestDelPct": 89.42,
+      "hasGoldenConfluence": true,
+      "annualZone": "Below Ann S3",
+      "rrRatio": 2.43,
+      "s3": 3208.52,
+      "s4": 3108.03,
+      "r3": 3409.48,
+      "rsi": 48.89,
+      "rsVsNifty": -1.8,
+      "sectorRank": 3,
+      "status": "Below S3",
+      "scope": "monthly",
+      "inFoBan": false,
+      "deals": [],
+      "fundamentals": {
+        "basis": "consolidated",
+        "url": "https://www.screener.in/company/TRENT/consolidated/",
+        "marketCapCr": 170416,
+        "pe": 89,
+        "bookValue": 146,
+        "divYield": 0.13,
+        "roce": 28.3,
+        "roe": 27.7,
+        "high52": 3488,
+        "low52": 2184,
+        "latestQuarter": "Sep 2026",
+        "quarterLabels": [
+          "Sep 2025",
+          "Dec 2025",
+          "Mar 2026",
+          "Jun 2026",
+          "Sep 2026"
+        ],
+        "sales": {
+          "latest": 5873,
+          "qoqPct": 2.05,
+          "yoyPct": 21.9,
+          "trend5": [
+            4818,
+            5345,
+            5028,
+            5755,
+            5873
+          ]
+        },
+        "netProfit": {
+          "latest": 468,
+          "qoqPct": -9.65,
+          "yoyPct": 25.47,
+          "trend5": [
+            373,
+            510,
+            413,
+            518,
+            468
+          ]
+        },
+        "opm": {
+          "latest": 18,
+          "qoqPct": -5.26,
+          "yoyPct": 5.88,
+          "trend5": [
+            17,
+            20,
+            18,
+            19,
+            18
+          ]
+        },
+        "eps": {
+          "latest": 8.7,
+          "qoqPct": -10.59,
+          "yoyPct": 23.06,
+          "trend5": [
+            7.07,
+            9.62,
+            7.51,
+            9.73,
+            8.7
+          ]
+        },
+        "shareholdingQ": {
+          "periods": [
+            "Dec 2025",
+            "Mar 2026",
+            "Jun 2026",
+            "Sep 2026"
+          ],
+          "latestPeriod": "Sep 2026",
+          "promoter": 37.01,
+          "promoterChg": 0,
+          "fii": 15.28,
+          "fiiChg": 0.14,
+          "dii": 23.34,
+          "diiChg": 0.27,
+          "public": 24.39,
+          "publicChg": -0.18,
+          "fiiYoY": -1.53,
+          "diiYoY": 3.5,
+          "promoterYoY": 0
+        },
+        "shareholdingY": {
+          "periods": [
+            "Mar 2024",
+            "Mar 2025",
+            "Mar 2026",
+            "Sep 2026"
+          ],
+          "latestPeriod": "Sep 2026",
+          "promoter": 37.01,
+          "promoterChg": 0,
+          "fii": 15.28,
+          "fiiChg": -0.31,
+          "dii": 23.34,
+          "diiChg": 1.15,
+          "public": 24.39,
+          "publicChg": -0.64,
+          "fiiYoY": -9.15,
+          "diiYoY": 7.24,
+          "promoterYoY": 0
+        },
+        "pledgePct": null
+      },
+      "news": [
+        {
+          "title": "Trent Share Price",
+          "source": "Upstox",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rMko0cG80WFpzNFh4clB2SXR6Zzh0QVpxdGlVdnh1QXo3aG9EVjh2d1EzUW1YZldSWDZCeGtySXZ1ZmJrbnNyZV9Gb2RtbzFtYWhKalVrRWpOMWJf?oc=5",
+          "date": "2026-12-19",
+          "ts": 1797654983000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Trent Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yVllBUmVFWk9TZ1hSSENZWE5BaWJjZ1VCUzlzMS11MmcyZ2F5SG5jYUF1emNuTTExUUFhOHowYWUxU3N3NnpiMEdiNllacVpRaEY1XzktUU8yT3V0cmhaQWVUbktLcmg5VXRLR3dn?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797580800000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Trent (NSEI:TRENT) - Stock Analysis",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZXFSWWpaSGJlTFBzbEU2LV80WTlaX3lnU3JmVl9ET0d3V3owdEY0RF91UU1VR1poQWhaWVNfekIzTjBJR0NtMTRJeFpSVXhqdFh0TzN5WHFWZ1RXNF92elF1dG5EVno4UWJuTUJ3?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797580800000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Trent Share Price Surges Over 4% to Hit a Fresh 52-Week High; What Is Driving the Tata Group Stock?",
+          "source": "Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMmlQX1pOekU2cnlKVlgxZVdER09qczI1VmtvQzA0SE9TanVzWFRFS0FfR2tzTFVCTW5CdGFLZzVTcFQ5YlQ1X1FEQUxzR2R6ZTQybDRzaW1BRExncWdGTGpQdVE4bF8wb2NOTW9yOVZFdGpLVXVTMFBCNmlDYTdwTDVtMUVNRy1Wamtxa3ZlU2pEcGY0dWpTQ2xtZEZqSVJycTk4b1Fka3Z3MUFZbGRkckl2Z3VrRFNNZDJ5S25B?oc=5",
+          "date": "2026-12-02",
+          "ts": 1796198400000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Trent shares jump over 6% on strong Q2 nos; brokerages stay bullish",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLTBiUWNCM1hScVR1UDhhVWw1cXZ0NFd2SklDSmh3d2JjVE82NzgxRFZZUTdaTWtCTms1MVV1NnlSVlI1Z3QtbkFwbDdXdnAyWUllai05RmkzQW5adEx6d0JLTkd2VmQyZVU3WjNJd0c1OUZGcTlWVUFrQVlzcnVsUVBlZEltcDVRREwtQWVudDJmZC1ESXA2MXpEcElUWnNvYmtZZjRvWmhFZUh0XzdqaE5kak5wWjVZWE1lU3FkaFE3a053djVxZnpjSUTSAdIBQVVfeXFMTW1vRVp2WjdQNFlQSXVwcHN0Mm1xRlI0dTN4di1Hd2lCMF9xZElWa3pXeUtPNk81WHpUUFdTdnp5c2tRNDdGVWJ6MXU5WC1MTHpvc2FBVE9VbFZBVDRTSnZWVlJUZ3JyVXFvUVREODlkMDFBZTNieGUwWUhSMmhQdUR2MGpXT3dqWTZOeHNFbXpJVHlQQjItZFN4X0trWWNhNi10MTQxejFWOVI3UkJxR1lxQk9pWmVSYUtTZ3IyZHZMSC1Mem4wRzB0T3FZaHB0eEJn?oc=5",
+          "date": "2026-10-30",
+          "ts": 1793343600000,
+          "sentiment": "positive"
+        }
+      ],
+      "newsSentiment": {
+        "pos": 1,
+        "neg": 0,
+        "neu": 4
+      },
+      "links": {
+        "screener": "https://www.screener.in/company/TRENT/consolidated/",
+        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=TRENT",
+        "trendlynePledge": "https://trendlyne.com/equity/share-holding/TRENT/"
       }
     },
     {
@@ -2710,11 +2116,11 @@
       },
       "news": [
         {
-          "title": "United Spirits Limited (NSE:UNITDSPR) Completes Sale of Royal Challengers Sports Stake",
-          "source": "Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUGlJUHVCNUNIV2djN1JwU1JCZjRBRVBseTJKODB4RFEtUWxubkhBUGx3cUhmbFh6ZEFhRkxDc0VFbVFPVmFJRFlEY3I5TzA1TWNiNXNBZ1JIaktjNEJUWWtXMDZhVTlwZ0FUa0tGSDJDSURxLVF0UmtCWmJEc3NqRl9lMkNPNER3QnlfWDhZZWV3U21ONkRRT2FhTWRPUzQ3U3pFaWNOOUNzT3pDZHo0UzJkMVVuaWhIZHpQa2swdmtHaTdEajFlSTVhMmg5cXJ3cHdzdzBBWDV1bEJzR1hKODZXcWcwQQ?oc=5",
+          "title": "UNITDSPR Option Chain: Live NSE Option Chain Data, OI & Price",
+          "source": "Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFZJdElWTGprVW91a0ZXaHFUdjI5akhEZXpDNTVQVzNJMi1VNVJHTW5ieE5QRnBQREtRbmhJYmVsa1VpUDZ5TEhrU0VpYnNkOXhuVkd6RXhLMm9XMmo1WTdYNTViQTJUNFhOWW1uR1hSS2RESG03Qk5TcUI0Sm13ZjZfVENWVU1VZ0J6eV9VcVpPQQ?oc=5",
           "date": "2026-12-18",
-          "ts": 1797578340000,
+          "ts": 1797580800000,
           "sentiment": "neutral"
         },
         {
@@ -2759,193 +2165,6 @@
         "screener": "https://www.screener.in/company/UNITDSPR/consolidated/",
         "nse": "https://www.nseindia.com/get-quotes/equity?symbol=UNITDSPR",
         "trendlynePledge": "https://trendlyne.com/equity/share-holding/UNITDSPR/"
-      }
-    },
-    {
-      "symbol": "TRENT",
-      "companyName": "Trent Ltd.",
-      "industry": "Consumer Services",
-      "triggerDate": "2026-12-11",
-      "triggerClose": 3225,
-      "latestClose": 3195.9,
-      "retPct": -0.9,
-      "peakPct": 1.9,
-      "readinessScore": 61.64,
-      "delPct": 46.31,
-      "latestDelPct": 89.42,
-      "hasGoldenConfluence": false,
-      "annualZone": "Below Ann S3",
-      "rrRatio": 2.43,
-      "s3": 3208.52,
-      "s4": 3108.03,
-      "r3": 3409.48,
-      "rsi": 48.89,
-      "rsVsNifty": -1.8,
-      "sectorRank": 3,
-      "status": "Below S3",
-      "scope": "monthly",
-      "inFoBan": false,
-      "deals": [],
-      "fundamentals": {
-        "basis": "consolidated",
-        "url": "https://www.screener.in/company/TRENT/consolidated/",
-        "marketCapCr": 170416,
-        "pe": 89,
-        "bookValue": 146,
-        "divYield": 0.13,
-        "roce": 28.3,
-        "roe": 27.7,
-        "high52": 3488,
-        "low52": 2184,
-        "latestQuarter": "Sep 2026",
-        "quarterLabels": [
-          "Sep 2025",
-          "Dec 2025",
-          "Mar 2026",
-          "Jun 2026",
-          "Sep 2026"
-        ],
-        "sales": {
-          "latest": 5873,
-          "qoqPct": 2.05,
-          "yoyPct": 21.9,
-          "trend5": [
-            4818,
-            5345,
-            5028,
-            5755,
-            5873
-          ]
-        },
-        "netProfit": {
-          "latest": 468,
-          "qoqPct": -9.65,
-          "yoyPct": 25.47,
-          "trend5": [
-            373,
-            510,
-            413,
-            518,
-            468
-          ]
-        },
-        "opm": {
-          "latest": 18,
-          "qoqPct": -5.26,
-          "yoyPct": 5.88,
-          "trend5": [
-            17,
-            20,
-            18,
-            19,
-            18
-          ]
-        },
-        "eps": {
-          "latest": 8.7,
-          "qoqPct": -10.59,
-          "yoyPct": 23.06,
-          "trend5": [
-            7.07,
-            9.62,
-            7.51,
-            9.73,
-            8.7
-          ]
-        },
-        "shareholdingQ": {
-          "periods": [
-            "Dec 2025",
-            "Mar 2026",
-            "Jun 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 37.01,
-          "promoterChg": 0,
-          "fii": 15.28,
-          "fiiChg": 0.14,
-          "dii": 23.34,
-          "diiChg": 0.27,
-          "public": 24.39,
-          "publicChg": -0.18,
-          "fiiYoY": -1.53,
-          "diiYoY": 3.5,
-          "promoterYoY": 0
-        },
-        "shareholdingY": {
-          "periods": [
-            "Mar 2024",
-            "Mar 2025",
-            "Mar 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 37.01,
-          "promoterChg": 0,
-          "fii": 15.28,
-          "fiiChg": -0.31,
-          "dii": 23.34,
-          "diiChg": 1.15,
-          "public": 24.39,
-          "publicChg": -0.64,
-          "fiiYoY": -9.15,
-          "diiYoY": 7.24,
-          "promoterYoY": 0
-        },
-        "pledgePct": null
-      },
-      "news": [
-        {
-          "title": "Trent Limited (TRENT.NS) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EVVRLTEp6TUt2YWlod01KV0hyWUpTTFpCX2lJemFxSmd0V28yWDhNLTlDdDZFYkJ3S01zQ2RZejVpdEFWR25BTDg4SXI5djF2OTYzUW9MMA?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797588560000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Trent Share Price",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rMko0cG80WFpzNFh4clB2SXR6Zzh0QVpxdGlVdnh1QXo3aG9EVjh2d1EzUW1YZldSWDZCeGtySXZ1ZmJrbnNyZV9Gb2RtbzFtYWhKalVrRWpOMWJf?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Trent Ltd Share Price Today,, TRENT Share Price NSE, BSE",
-          "source": "Business Today",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15V0V1TVMyUXY2ZkNnVjVEWHRZVHQwODlFUlhfSkdyVERlTUFwY3RtZkZwQ3pwYmJkSmZFQkMycXJrYWFTRVlBenBJMm9FSUFUWVMtQjJOczFMTHpMUFNZYTB4XzZfcThEQ1g1ZVhQYTMwdnJWQVlpcEVn?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Trent (NSEI:TRENT) - Stock Analysis",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZXFSWWpaSGJlTFBzbEU2LV80WTlaX3lnU3JmVl9ET0d3V3owdEY0RF91UU1VR1poQWhaWVNfekIzTjBJR0NtMTRJeFpSVXhqdFh0TzN5WHFWZ1RXNF92elF1dG5EVno4UWJuTUJ3?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Trent Share Price Surges Over 4% to Hit a Fresh 52-Week High; What Is Driving the Tata Group Stock?",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMmlQX1pOekU2cnlKVlgxZVdER09qczI1VmtvQzA0SE9TanVzWFRFS0FfR2tzTFVCTW5CdGFLZzVTcFQ5YlQ1X1FEQUxzR2R6ZTQybDRzaW1BRExncWdGTGpQdVE4bF8wb2NOTW9yOVZFdGpLVXVTMFBCNmlDYTdwTDVtMUVNRy1Wamtxa3ZlU2pEcGY0dWpTQ2xtZEZqSVJycTk4b1Fka3Z3MUFZbGRkckl2Z3VrRFNNZDJ5S25B?oc=5",
-          "date": "2026-12-02",
-          "ts": 1796198400000,
-          "sentiment": "neutral"
-        }
-      ],
-      "newsSentiment": {
-        "pos": 0,
-        "neg": 0,
-        "neu": 5
-      },
-      "links": {
-        "screener": "https://www.screener.in/company/TRENT/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=TRENT",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/TRENT/"
       }
     },
     {
@@ -3101,10 +2320,10 @@
         },
         {
           "title": "Should You Be Adding Usha Martin (NSE:USHAMART) To Your Watchlist Today?",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOajRQclRXMlhTTFlkMEFhMzM4dFRZRTk4Z1drZVdKeDJ4aF9kMk8wUkdCSmJ2azdsbFJNNWJEV1ZGZXZzaFVlVDh4cFFRSlcxRTdKdmYzNmhiNlUzQ010SnMtQVBoX0JvcHVKQ3VMNWJrMmVWOHo3ZmY5X3ZOZU9iY0kwUXo2c1V3Uzl1ZjNTU1pVUjRkNGI5U0NFcHM3dmEyOE5wTjE2RGJ3NDFEd0RxLVY1VmJUV05RZkJpYzV0bWxsTFRlVUdueHJXLUUtWU9zZVRKZDl30gHbAUFVX3lxTFB2YS1LQUMxTXJCU1FkeWFXOE1XSVlVSjZmRnBnX3oxTDdDT1hkdjVEMU5EMlM5SzNkS0ZVWWhPaXZZTTNybW1yTzBEcU9WU3VBT1FVbHM0dlVtbjNTUFhLdGlVX3o2QmZ0N2xwM283WXlMNF9sY29UblFwM0ZfLVhkWEI1TWZWLUhvd0VHMWk3RGRvd0JkUjQwODVULVNMYnpFVUVYZXpXNWhpQnF3bXVCdTlJZ0J4aUVLbzZsN2F0aDd2eWxiN2hnUHphRkRDZlgwVGlCcXhkMXJjRQ?oc=5",
-          "date": "2026-11-22",
-          "ts": 1795334400000,
+          "source": "Webull",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tbjJiNm5aQko4bzI2T0d3aHU0VzBubHMwVHdnNzJFTFphR2lTM2Z1VE9oX1lwaEFRa3NDVkNPVXZfWXdVYnVmcE11aS1DYWtEaThTY2lpeVc?oc=5",
+          "date": "2026-11-21",
+          "ts": 1795248000000,
           "sentiment": "neutral"
         },
         {
@@ -3116,18 +2335,18 @@
           "sentiment": "neutral"
         },
         {
-          "title": "Usha Martin Share Price, Stock Price Today - NSE/BSE Live",
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KQ3BpY0xTV091Y1RNVlhLRkpxa3YwYlRiZXczWlpXQWtrZ0I1Z1J0ZTAyclFGbHpQQTl3UTBhMU9LbURzRmdNRUxPMWNZckR5TGVzb1d0MU1KM1pvd3VCRjZrWm9KVzA5TE5LYzM4c1JqVnpkT2tQTDl3?oc=5",
-          "date": "2026-05-20",
-          "ts": 1779298664000,
-          "sentiment": "neutral"
+          "title": "Usha Martin, Jai Balaji Industries shares jump up to 12% on heavy volumes",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUjRvbGxlbzhsejQxaktCSDdZa0liaUxyWFhVblowekJPWWJiVks5OWVTaTN3SEdmMHNSbWtEYU1RMGpJUWZZM2huajJ2ZkgzN1RmYzZEcnFYbG54bUZpR0lWdGU2by1OWDhFaDJBTWg2RFd1c0plRWNZVkNFRGlvNkJvT25jN2U1aUZPeF84T3RSNk5TMnIzVkZkRU1nWUhURXZFOXU2clNuUElZOV9ZbDlwal9XelVuUUtMT3pZYTRjaGVSd3ExekQ5SDFJN1JaMG1id9IB2gFBVV95cUxQSU5xZXFYak9kX1JYVWtRT0xReUtjUUQ0bU44SUl1OU5TYkM0X0RYTWJwZWEwVl92bnFmRWNmbDNBb0h2R2FqQUJCdU56Zzk2MjJGaTlGWUJyRUg5SzFiOERGcnJuNVYwVmRPYVhsNEJRcG1EQzRUV3h1eFgyTDVwVngxc2dRM2tuOEVvLVFyTk5CWjF0Nms3STBPNG5QYkFNTnFyUTE2Yk9Zb2pkVEE2TEp3eFFYbVZsSzZ1MGpWQVdFY2FSdGxOeTFpMFd1aGdDNGsyQm9MTWJjZw?oc=5",
+          "date": "2026-02-25",
+          "ts": 1772006400000,
+          "sentiment": "positive"
         }
       ],
       "newsSentiment": {
-        "pos": 0,
+        "pos": 1,
         "neg": 0,
-        "neu": 5
+        "neu": 4
       },
       "links": {
         "screener": "https://www.screener.in/company/USHAMART/consolidated/",
@@ -3274,8 +2493,16 @@
           "title": "SPR Auto Technologies Share Price, Stock Price Today - NSE/BSE Live",
           "source": "NDTV Profit",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNTU4NWpsNUlSdHg2RXpLbVZ3ZTVyVU9CbHJHbG56Y09sYmFsZmhvbjYweUM0cllaWURuQXA2YnM4aDBGcklLZEdjQ1pJLVdER2d5TF8zYWZ4QUVYemstQmNIR0xiWk1wenZoS3BEVGY1bWRxcDh1TjJGWGRYVDRyTlNaWm0?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
+          "date": "2026-12-21",
+          "ts": 1797857951000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "SPR Auto Technologies (NSE:SHRIPISTON): Why Did It Reopen the Special Window for Physical Share Transfers?",
+          "source": "Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWl83eVhQOTdVQk1odlJxOGl1Q1R6dkZPNjRCVkk0djEydFdSbU85a2RzMzlKNEQ5Y0d6eFZMQUZnd3hlWHNXYzh6WG5sem1Penh3RlRkM0hnSEtIZ3VjLUNGWkEzeFV5dzROUWVBTTVOYkZCaldiZXp3dmlmLUo3aXlkVkdITjlaOWRycFhTeUpPYVA5a3g1bUhKd3VKa2lQQ081VFBabHZJT01pS04xYW1SVWxxX0lYTExxUkVNemw4ZUE0ajJnZEM3STVrcmFoQnhVUm11V1czMmR1bWlhaVd2TQ?oc=5",
+          "date": "2026-12-09",
+          "ts": 1796797260000,
           "sentiment": "neutral"
         },
         {
@@ -3283,16 +2510,8 @@
           "source": "scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWFZZGh6Q09YTDVrZ1E3SGxHSHZkVWFEN0tPWHhHMDRrdGNsbmMwTVlWR1VHVlk1UEZmZFNtSmhhbnJ3VVlsLUxTd21Ga1BOV2ZrbEl6M043X2JwNlVfNWRqbl9ZbXpydWFWcjk3dkc0Rm02eDdFR3V5LVdEYU9wU1R2ZmEwRGJGQllwa21TZnBDYVdET2lidmFoZk9YWWNQRVNGQ1FMUUs0cG9Vc3EwWDBKZ1o4QkkzeHZGTERnUkdpZw?oc=5",
           "date": "2026-12-08",
-          "ts": 1796711616000,
+          "ts": 1796711258000,
           "sentiment": "positive"
-        },
-        {
-          "title": "SPR Auto Technologies (NSEI:SHRIPISTON) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORWJPQjNmQzhTSWdiZGsxV2RBSDExZVYyMXI0VDg5VDd2OVNwZ2ZRRFNwVHVOeWpUbWRseEh6eUw3WFZHaUNiUVVRS0FzNTRObVpqZkRlckNxQjVyMjBUWG5VYnpQN1Yzdk5lS0JVZm5hVW9qUENEM21wUWVfNVBzaElnZjdrWmRaS2lMRmZTVzF3b3RPTUhpSG5R?oc=5",
-          "date": "2026-11-30",
-          "ts": 1796025600000,
-          "sentiment": "neutral"
         },
         {
           "title": "SPR Auto Technologies Ltd Stock Price: Shriram Pistons Share Price Today",
@@ -3458,6 +2677,14 @@
       },
       "news": [
         {
+          "title": "PTC Industries Receives HAL Order for Aerospace-Grade Titanium Alloy Materials; Shares Fall 0.45%",
+          "source": "HDFC Sky",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaW83YjhWc3FnaVdTaFJOSjBnUW1TanVNWlJSZ0lCMFRNMHJxREhGVC1XR2Rlekw3Y3pIeFNzbmJCellkQzBxUGZxdWxZSG5Wc0dGenlsdHVSaHBoeG9VMjBHeDRCMlVjRm1xMDhuTWozV1dpUmM1RWk2TzYzNU9fZG1ZVFMtMjZFbzNTWS1wVEFvdkVaUVlUYW5uWk1wT1JkOWtQTmZn?oc=5",
+          "date": "2026-12-21",
+          "ts": 1797833526000,
+          "sentiment": "negative"
+        },
+        {
           "title": "PTCIL Share Price Today - PTC Industries on NSE/BSE",
           "source": "scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Rb295VUpVLXVVSmZsS1JrZnpBSWJVM2xqeVJrZThUVFFiS1dabUlYdFE3SEhTcUU5X0pwR0tub2dFcThtcUp5Q1VtVlRZNUt6RGRmRHh3SnVyUQ?oc=5",
@@ -3482,14 +2709,6 @@
           "sentiment": "positive"
         },
         {
-          "title": "PTC Industries rebounds, up 3% from day's low on major defence order win",
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZUpVWE52TlhTY09BQlpzbGcxbnBDTDNMTk96WENwbDdwV3NLbXY0bTd1aFpMYTJSSXBNQkdDU1FMLUEyOHpzdlBUNTZWQ3JlaG9saW5xWTVRWTlZcnp2ZnRsZU11VEI5bENjLWp0M1JZQllGSzdwZWVEV1Vtc2g4enZ6eGZVQklZWF9SWS1qY3VKVERUaVVvWXozSm9FaFBrNWxRbjNCb2dEdkltWUZVM1REQ1RBWVVMOVgtVXlLLUlyNC1nSnZNOGtmaXBRY1MxYncw0gHYAUFVX3lxTE0tRVgwbnNWeTU4Q2JJWmZodWdlT2JhMDI0NjVxQ0pkbzhtZlhfU19ybE1MdjRneThQLWhlVTBDcHJNX0ZVcXBZLXFHVks0XzF0OHhHbTk2alJQeFluOHdJWVBKSEJldnNGenZEbk8zai1KbXVaemFmdDFBRERUR0lIOUR4UDM1bFNoemptWmhVUWxxd2FuT0FYaDJXeW42SHlXcFRHdkE4bEpRaHlRci02Sm9nOW1hbjRTSTQ1UTNXaXlySE1HUzdCMExjQmtlSEcxOWl2UklWYQ?oc=5",
-          "date": "2026-11-23",
-          "ts": 1795420800000,
-          "sentiment": "positive"
-        },
-        {
           "title": "PTC Industries Q2 FY27 Results: Consolidated Revenue Jumps 80% To ₹224.32 Crore And Net Profit Rises 83.5%",
           "source": "Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOGk5RmNScF8zX3dBZzB3cUl6eFNSdEp1VnN6MWhTYVlnX1F1V3RnSjkxSUtZR1dtdDBpYXpZbkRWOU85a1RndXVBZlAxQ3hpTC1FVF9YTWJWa0drY0w1aHo3OU5jVXlhRkoyQnRzVGFWUmtNb001U2tZdUx3S0JrS0hneVlTR056R2luT3I4OVUyTTV4OExaRQ?oc=5",
@@ -3499,8 +2718,8 @@
         }
       ],
       "newsSentiment": {
-        "pos": 3,
-        "neg": 0,
+        "pos": 2,
+        "neg": 1,
         "neu": 2
       },
       "links": {
@@ -3645,19 +2864,19 @@
       },
       "news": [
         {
-          "title": "Larsen & Toubro Ltd. Share Price Today - Larsen & Toubro Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5Ni01ZG1wdDlYdVpHWnpTNmFfaGRJd0NIZ1pmdWswR1I4ZlV6NzdKOC1LeFVoZHBQQ1JkeGFXTG5iZ2Q5WGMzbzdFS0c4UFF4TjhQZHBYU1VKUkNWNzBtV04tcjUtdXU2RzM3VmJaVnZWWmFlajR1NkZtOHQ?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797589740000,
-          "sentiment": "neutral"
+          "title": "Larsen & Toubro (NSE:LT) Announces NCLT-Ordered Amalgamation Notice for Wholly Owned Subsidiary",
+          "source": "Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUU9Ga2xNX2tjWnJyQnpiNkRjak1OSXpqbGdRQ0E0X25WOUg1NlJEbmg0V3hQX3lPdjV5VW51MXpadWh4VURMQkNESVVFSHEwbG5KR2RzeXY1MjI4R1NldVFlcjVrTFNHZzlkZVNuR0VsNkZzUWFjd0N4V1hXMXJ3S1kzTEJhZVExTmI4OGh5MzB0YmlyMEYwUGY5WkcxbXhPSXpic29odTNBTjd3ZVdyakljdElWbS1jWm5tR0ZqTTVja3dLMFJiclptT0Z5bUZ0a0Yw?oc=5",
+          "date": "2026-12-21",
+          "ts": 1797844140000,
+          "sentiment": "negative"
         },
         {
-          "title": "Larsen & Toubro Share Price - Live NSE: LT Stock Price & Chart",
+          "title": "TCS Share Price",
           "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kVmU3ankyakd3LWZkTXJmN2xacmxRYlhfdjZlWmpWUzRKYjFZS1IzZ1RuOUxaSHVhS05NWHNGUVRKNTZ4VWEzc3V4RjdoMlJsWUNDSW5fY0hLZGR2bDN0TDM2Q1hYV2M?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xa3lkaFFielNzaEh0c3oxTzdzMzV1MDk5TzFMYnoweVkwWG02cVBRTHZSUmM2Q1JpYVpsN2l2VmZwMFpwUzI5cm5WOUFHSGE1c2ZsRjRTWWl3MmlNOGdQUmdkSlZLUUxqRUctcGVsdDA?oc=5",
+          "date": "2026-12-20",
+          "ts": 1797799101000,
           "sentiment": "neutral"
         },
         {
@@ -3687,8 +2906,8 @@
       ],
       "newsSentiment": {
         "pos": 0,
-        "neg": 0,
-        "neu": 5
+        "neg": 1,
+        "neu": 4
       },
       "links": {
         "screener": "https://www.screener.in/company/LT/consolidated/",
@@ -3830,11 +3049,52 @@
         },
         "pledgePct": null
       },
-      "news": [],
+      "news": [
+        {
+          "title": "SBI Life Insurance Company Ltd. Share Price Live Today",
+          "source": "CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUkxR0l5SG5HdXJpQnVNcFV0dkZQTWVkUDMxX3gtT0ExclpERXMwYm9NdG1UZDM2MFNPbzZWeHhEXzZCbTdubDlHazZDYnZkYkNFeU9oUElfb1NBX1p6OW4zTDRxWXFEelZ4TkwzSUtaTDdQSzhlb3poTUpyandLeXhQTE16cUZwVmZ0eXJDejh3QQ?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797588540000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "SBI Life Insurance Company Limited (SBILIFE.NS) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ac1lIZkNIc0tKckdfSVlYRUY4eExORU13ZUloT3lzemQtNkxfSmVCVUFWSGhlcTAzdm9zV3JpNXVubUlJLWo1cUIxNkFTckdQT2o1MGFxSHhQUQ?oc=5",
+          "date": "2026-12-16",
+          "ts": 1797393220000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "SBI Life Insurance GST Demand Order FY23 | NSE:SBILIFE",
+          "source": "Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS05hcFFyQlF1QUgtNXp3Z05VZmw0WWNoeXlBeldVN1g2RkF0RmFzMnRLeFVNVWRuMXpILU1jVVY5OUJmb09Rc2hGdWpWbVphcTdXbmNlZmd3Q0g1VnA4VDFtSGpNSmhqdTQ3c3luTUF4QnE4SUZfc2VTRzU1b1MxeVBVSkhXU0ROSzlNaTcxMk52MXppSDdjZ2pFRFE4aGFLYy1ud2lTTGc5WlN4Y2NFall5NkFxYmMyang4UllIU191eVVs?oc=5",
+          "date": "2026-12-15",
+          "ts": 1797354960000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "SBILIFE Forecast — Price Target — Prediction for 2027",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rSFZCYktlYVB4Qm1NR3NGTzNLUGpCNDRvVVRXRTU4Zjd1c3MwQkQ3Nzg5dlJzbmU3WGE1X1B0eGVFX3BMTmwtZ1J4RERhVEVBMWdWdzAwTl9najFPcUNCaTV0c2tRWmx6V1RiUnFYdTQ2cmw0RVJrVlNB?oc=5",
+          "date": "2026-06-25",
+          "ts": 1782393560000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "SBI Life Insurance Company Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXy0zQWVJX28yMnQtNUhBcFFjUFc3SkM3RkhQRlRpS2piUWtrNlJTXzQ1a0t4WjFkUW04MXZoWG5SamFrMHhBYjhxV3RTcnFCWk9IdU9CQnJxcXFkdnpuSW9ZWEZPaDF3UE1NMWxuZy05dGdUa1pxZXBKbFpldU9McjdacUQzTmxiSlNDdA?oc=5",
+          "date": "2026-05-20",
+          "ts": 1779297799000,
+          "sentiment": "neutral"
+        }
+      ],
       "newsSentiment": {
         "pos": 0,
         "neg": 0,
-        "neu": 0
+        "neu": 5
       },
       "links": {
         "screener": "https://www.screener.in/company/SBILIFE/consolidated/",
@@ -3978,14 +3238,6 @@
       },
       "news": [
         {
-          "title": "Endurance Technologies ENDURANCE Share Price Movement Dec 2026",
-          "source": "Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNODBKX1h3TlNaVDFFWUNuVGRnQS1uMHhlSldsZmJhZ0pZcFI0cVFpVGQwR21zY0pEYS1GUHlTU1VyczVSaGp0M1piNWF0ampxeXZncHpLVzRFbkRBdEMyTzBOSXZ2MGdhdmJRWDlvbHpiZWdIZ1VrbW1uUXpiZ2pWY1B1RFJsZ1QzYWJDUnQzS2RUX1JlaURMeHNuV0xSZTlfdHhhZTNRZGFnTS14T2puSVhwcUYzMXZuSmdGWTNjWjZ1Sy1EMXd4UXZjcjI?oc=5",
-          "date": "2026-12-14",
-          "ts": 1797257580000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "Endurance Technologies (NSEI:ENDURANCE) Stock Forecast & Analyst Predictions",
           "source": "Simply Wall St",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXk2QVpMQUUtQ19iMVZSd0c3NHZvS0tMRFFfOFRIZS01aEtmcm5VUVBWWWhxTU5GaU9LY09ERDdwVTlnUWhDa256Ri05eWIyNXo5VVlmLWZWcGJzWDZoaHQ4dFFrb3h6Z19fQjViSnVmWDRjQlZjbmN0Qi1KRkRIMTBNOXBiOFp1UVZMSzQta0c2Zng0UUt3anJn?oc=5",
@@ -4002,12 +3254,20 @@
           "sentiment": "positive"
         },
         {
-          "title": "Govt proposes new two-wheeler safety norms: Hero Moto, TVS Motor shares fall up to 6%; Endurance Tech,...",
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcnNTWXpCeTF1czdiQXhxRkpnQXY5aVNKa1RHLUpBZDFTUXU3QUw4MVdveF8wdnVVTUNHOUJMYlgydXRPSnI1LXRLVjZzUXhTRDZHYXl0UDV2dThMV0NUT2RYdGd5aXNxZG5pNTJRaWNXN1ZrQzZ0NVpmVnF3WWwyOVZTekdReTMzRmpOOW1QSGFPUmpoYXFxZXd0X0p3Z0Y5eXBUYWZtZmd4MzhHNDJUWmZXdkZJcGpxWEVnSDhJOWRfUlJQc2NqbHVxSDR5RExXQUVVd3lRRDN5anRaQ1NieEQtc2ljTFFzNVBsaGFpWGhJTFJCS2xtWnB6V3AzNzhrMTZTUDJfYkp6c3hFV0ViYXJn0gGXAkFVX3lxTE9jV0V3WHNycXA2Q2hCaUsxdW5xalQtVnFmTEplZjdQYTJUUG1UMEYwN0hMaTlia0F2THMzWEtYR0dNN1VPVGdwZWotUmVFX1Q1N0xUOVBOQWl6QmZyRDlMZDRiNnZnb1lCZnlmcFZhMEJGUVVHSTAtcVZQbXI3Xzd4YWZVSEtmUno0WjlXYk1hLWh2OU0xdWpocFRhdl9pckZtMC1KMnlaUzNSU3JBZXRIT2tsUFl6anJEbmNua24ydVJjUmdGcjhQLWtyRF9FVXhRMVFPTTh4TXpEbFg0NWZQQ3EyOWhobF96V3JmbWtralNKRDZCdlROeTAzaVBnUGV3VGFBTHNvdHRIR0Y5MjVUNXdmNnY3WQ?oc=5",
+          "title": "Endurance Technologies Shares Jump 11% After Promoter Anurang Jain Proposes Gift of 4 Lakh Shares to Family",
+          "source": "Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbDBPeUJCNFNFSC1UQjdCZnc3UzYwTEhybk0zQjhWaGpEdV9mT3VwOWZTZU1iNFExcmlQNE5pU2xaYU5LbWxTOXF1bEhjSjYxVnhtSGFaOUpwZFpTRUtycHEyMmJNRW04dk1ybmNnT0dkSXM4Z2FhRmhBV2YzZnpNYnBJV3hJVVpLMkxCTHZOYzNHU3pSdHhWQ3MxSHlJbHFGSXY1Ry1IbXJJSmJHblJscEdiUTlMWURuZHJqNDhxbzJWVmJCY2dDOWNMdEJhMGpReW5tOXlPMmQxTGxaOXcxUnZQS0tVSFk?oc=5",
           "date": "2026-12-14",
-          "ts": 1797228949000,
-          "sentiment": "negative"
+          "ts": 1797229820000,
+          "sentiment": "positive"
+        },
+        {
+          "title": "Trade Spotlight: How should you trade Hero MotoCorp, InterGlobe Aviation, Eternal, Belrise Industries,...",
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQZF9LbVRYcWkwd0xvWmxoUnpwelJtc3BWcm9yemlCUUtOdHNIZVgtbnJoZTJPWlNDSm9QT3FkWlZxeFFGWmZxNHRfblpvdjhkZjlSWU04NmxYWUVhSmVjR0xIMTVmUm5KcE5palJXaFJBbThGM3loaEo1VXJSV2kyejJ4M0NiNVpIRWRfMmVFNTQ0am04bzZtNDlYWDFXQTJJQ1JQa2FPVlBzVVRFaENENzFvS1VmUTUxOU5qcTNHdmFMMUpRd3lJQnpIVnJCQVhiUGhLTnRWc2RXRzk0c3ZJdHJNY01iNEFnU2JEQmRneFFJcm16aGswOUw4RzdNQlpEbGpTVjk1U2RSdDM1YWtLaTBOd3pCcjVhbU1lWlJQeS02VWNwZ2NVZkxTMHhOdUFvMEJvX0d30gG7AkFVX3lxTE1RTUtOOHBDM2hhaTZrUUhZME5hV1ZzQWJ4Q3A3ODRFMDVxSEJFMGMySFE0TEtBSFRfdVI5dEZfcFJvNl9LTmNfYVhEelVVdEY2MlUxenBWYk9kQjVFb2tPTmJDenBJUUJrd0FOREEzU2pQV28yOG14c3dkY0w3Q192eTU0dWFrdjBkdWlQM1JKd2NsaEI2Rk13eFYzSkkzMU4xcGhJeWdWa3NBdFFDTnUwOVNudHNxY3ZzbFZIb3lYWnpTN0dJMkRwdlI3Vk5COEoxU0c5ZktDRm1rUzhuQ2wwYnFUcmdwNlpTY0lYeEVENWFTcjJqT0R6Tm56ZlE0SHZaT1lfR2VPckUzVVlBa2YxY1VwbEFEczRkRzFnbFptSFM2M0hxOXRuYzA0TUc3WmJNV2V2X1cyZjM2SQ?oc=5",
+          "date": "2026-11-26",
+          "ts": 1795680000000,
+          "sentiment": "neutral"
         },
         {
           "title": "ENDURANCE Forecast — Price Target — Prediction for 2027",
@@ -4019,8 +3279,8 @@
         }
       ],
       "newsSentiment": {
-        "pos": 1,
-        "neg": 1,
+        "pos": 2,
+        "neg": 0,
         "neu": 3
       },
       "links": {
@@ -4158,22 +3418,6 @@
       },
       "news": [
         {
-          "title": "IDFC First Bank Share Price - Live NSE: IDFCFIRSTB Stock Price & Chart",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TY2xoOFhmaXRGMk92QlRZRkNPSkR4R01IaVozSmJsaHBkd0Z2ZHo5MHVYTkdKejZGWVJJRjhhU0dfZVhEUEtjdU0zaG1CS1BrR0h5X1JMNHljUFNXNnhPUzFvTkNzeUhDZ29tc0JEZw?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "IDFC First Bank Ltd Share Price Today,, IDFCFIRSTB Share Price NSE, BSE",
-          "source": "Business Today",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0g0SVR3bG1lZXNSVk1udUpLSEstNVFJalNJMHZjelpwdlllRmE4VDFyZ2FsOXJicmF6aXFma0JXTzFaZnViZDVXN3h6bFQzWWtfVlEzVVFwWUpkajFPdUZrcnRCTnJYLWRNei1faklTNmtPM3lYR0J4WVZnV3MzSktKeEpwOHlCcTFyZnpR?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "8 stocks in focus after Q2 earnings: IDFC First Bank, NSE, IndusInd Bank & 5 More",
           "source": "The Financial Express",
           "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNeWcwZThjTUE1N0hkeXpwMFlrVUljVEFxZUZoRjltSHVGUFNQQ3RTelZsZldzNzk2TlkyTXd6ZU9xVGNMSTB4SnpkYjFQTEVrSkpVZktyS0I1RW1Qc1ZMWnFFR3NDdS1GaDBwam1IYk84SUcxNFNHOTF5SmI3Rk4zWmdxU1REUzMzOUZuUTBSeHIzRDZGTTFQc3pFNXJjYTk4clBXeWVMWEpqUmRmcHZxSHlUUVIwckhMNDF3dDNwaXdUWXVQWU10T2s3U2JqT2FWTHVBYWRKb2JRYjgzWlR6UjdvVnl0TUkzU2djbTdITC1kcmIwaWN1dUJQR1lrNHQxeVJrZ2JFMHVsN3lmRktJcUhR0gGYAkFVX3lxTE81RTl1T2k5MkJOc0hoTHkxVHFRU1l3bVpJenhnaldrVktCX08tVU9rYmdsLXZMRkh4N0tFWEh2M3V0RWJYU1piVUJuVXlkNjNoanFWdDdzOVFmZHVvd2RXNnQ4U0hxbll2dDd3ajVGcTZpRlRMNmFzUEZVM0lZTDRSQ0kwY3h0LXZBOEtNSEtUOTk3dE9JLXBoNXhsRDEyTXExajhVVTZTcGZmeHJvbDhIWGpRbDVfSW5fUmdpZXA1VUUwRFpyMEpQUm1zNEFfSlh0S0paSWcxUl9leFpUSV9RcWNQMnhrWmt4eEZqM0F0SUtQdS0zWVZjSWlnNFBiZnJ6ZDRsRVZmM21KdlhGNFc3Uzc1UDByMXI?oc=5",
@@ -4182,11 +3426,27 @@
           "sentiment": "neutral"
         },
         {
+          "title": "IDFC FIRST Bank Limited Announces Key Business Updates for Q2-FY27",
+          "source": "EquityBulls",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVdkRy1XbHRjQVlSQjBnOXBlZFlsWHVDZDdNZnByMFgySjhRTkJOQmZNckpqQTNNNHFUUzNUT2lJUmN4bTliRVpYS094S1loVGxqa0x2eXlVa3dzbWZvT01kSnota3VFYzBoNXJycjJwazlkU3dnZ196X2owYkFUd2s3dHUtMmtxeVl0VkZhYURVbHg4Vjc2eVd3U2NGRzg3eXZMTlRqd1ZYUQ?oc=5",
+          "date": "2026-10-05",
+          "ts": 1791183600000,
+          "sentiment": "neutral"
+        },
+        {
           "title": "IDFCFIRSTB Forecast — Price Target — Prediction for 2027",
           "source": "TradingView",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yeXVwRE1ydFl0SHl2VTd5ejRfdFNPSTNoWERmVVg4TFJaRzZROWlvRjFNTFhJUFo1YkVZbm96SlVfUS1hMVNnVEJPdThOMGxoYkk3cHZKVjBURXY3MkJHRGR3S2t2OXNxZndBenhsNXZIYm8ydFBadjU1bjVhUQ?oc=5",
           "date": "2026-06-25",
           "ts": 1782396504000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "IDFC First Bank Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT0JxWUdwTjdfeDQ2VzROT3dTUW51b2xwOUhIRWhjYU0zRXpDZjhOT1htRmxGN3VmNnA3UkxPRUluYzJKSHA2bXhJRWMxWVFlVUlldGFwdFVIV01Fb29WZVgxQ3Z3NlY0TUYxRllNQmJYX3hPZlktc2pNNEw4Zkx0TEZn?oc=5",
+          "date": "2026-05-27",
+          "ts": 1779873286000,
           "sentiment": "neutral"
         },
         {
@@ -4345,14 +3605,6 @@
       },
       "news": [
         {
-          "title": "ITD Cementation India Share Price - Live NSE: CEMPRO Stock Price & Chart",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZR1pub3BrSmFEMG92Tl9rUmNsSm1oc3pjY2FzVjA1UjMzQWZNUzhCbUl1QVQzVzZXRGI5dHBRZDdELTBwNnpKbUtta1pHRXhJX0dJQnNiU0w1c0FwYXQyY3NHRGkxdldDcVRfWUVCeTRLdw?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "Cemindia Projects Ltd. Share Price Today - Cemindia Projects Ltd. Stock Price Live NSE/BSE",
           "source": "CNBC TV18",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdGFRWEx6WW4zdzE1VlUyaHFNMnd0bzV3S3BaYXRQYUlBTmI2MFEyNGVTanZyMFJNR1gwSTZqMmFuSlp1WXZUQ2dJT0I3MFd5VTh4eDk4bXdVQU1BRDlta2ZaeUdKVVRIaENOVEpxTzRCNTRFeDBlSXVtWVc2QkhNSHU3TWNUTlk?oc=5",
@@ -4382,6 +3634,14 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcU56TDNST2Q4ai1OTUZIVnlSWU8zeWpvelh1NlVVd0gxNGFuQW9JT2kyaHhRNVY2ZjE0cFJoeGgzSzhZYVZYeUV5QmhEMThkNkpfWUxxY3hNV3gwU1hkaWxKUGJIRUFKSWFlSXNWOXRTdURWdDA5a0ctbUNWT2dZaDhvVVE?oc=5",
           "date": "2026-05-27",
           "ts": 1779872153000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "ITD Cementation India Share Price - Live NSE: CEMPRO Stock Price & Chart",
+          "source": "Upstox",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZR1pub3BrSmFEMG92Tl9rUmNsSm1oc3pjY2FzVjA1UjMzQWZNUzhCbUl1QVQzVzZXRGI5dHBRZDdELTBwNnpKbUtta1pHRXhJX0dJQnNiU0w1c0FwYXQyY3NHRGkxdldDcVRfWUVCeTRLdw?oc=5",
+          "date": "2026-05-05",
+          "ts": 1777981089000,
           "sentiment": "neutral"
         }
       ],
@@ -4540,6 +3800,22 @@
           "sentiment": "neutral"
         },
         {
+          "title": "FSN E-Commerce Ventures (NSEI:NYKAA) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUhwOTYwZ3U3MFlOS25EOUN0UUtsV0d2Q1RVa3A5YUxiQUdxdE9zT1RTa01NdUVwbWFvRUJZdHJGWi1yZWdJX0MweGV1Ui12UTh4UGdyNGpNUS11T0ZiTHI3RXhOa3Nod080VnJEN2J4enhEQnJxc0wxRER1elMtTFFxeklmWmY5czY2MEF1aw?oc=5",
+          "date": "2026-12-17",
+          "ts": 1797494400000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Nykaa Q2 Results: EBITDA Grows 65% To ₹263 Crore As Beauty And Fashion Businesses Drive Stronger Performance",
+          "source": "Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeE1FdFB6ejlRb0JCRUliU093WWloZXkyMzh1Z2FiN2VxTS1PbENZZHZfYWgxVE1HQVFHNXhDbXBlcDhrVHl1eHJXNHM5bExRNTdGaGpqOHdBRGtnbkk5ZEtOTUZfMm56TEhKSzZ6RlJHQkNmbFV6T3JjQ1dSNDZxRA?oc=5",
+          "date": "2026-11-04",
+          "ts": 1793779200000,
+          "sentiment": "neutral"
+        },
+        {
           "title": "Top stocks to watch today: BSE, Nykaa, NSE, SBI, IEX shares in focus on Wednesday, 4 Nov | Full list",
           "source": "Livemint",
           "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaU1sTTg0TG12czVRUmt6MmN5c2lKVmxSTmZSVkpHLU9SRy0tNjA3clVlR3dtRDUyQ1NTUlRhRThmMDZsWEhMaTYxNnhYOGJlcWNIdWtFM185VEJ2SWF5QlVBWWFYMk96aFp3dWJEaHNpZ1pMVm1KUF9mRXFTdUxyWVIteW9ObnpmZm5nNXlqRXV6dUpsM21fSDJBWkNVaTZ4Qi02TXdKSEhoRExvdlhSdDl4LUYzS1VJV2Y2NzVDSVMyc2lvc3pTeE5FUHRsazU3QXNkZnFaUHJ2QjBfb2s4emZ0blhNQmgwOGtDZlZjb2I4NE9s0gH6AUFVX3lxTE1UNkRhVElwdDg0RkpHeGtabVJrdDFXcXRtMk91QmdUM0FORlA0RHdPVW5NT2dPTndCWXk0ZHlvSlkzVTFvMWpQVXVNb082d1RIaFQ4aGpXc2dpSlEwLWZVOTBvdkJNMVdoTG1WU3BGZlVncUFtUVFuSm9yekhDam82X1VFNmNrTzFjNTdqX0hvVnNfRVlHSl9tU3k1RkNIUHc5TUZ5eTdqc01QT1p2U29tR2lrdzNaSnRpLVdYYTQ3Tlp3bHZydThxRFl2RUJDMFlyNGxxTWxmeVd2TFhNVzRlSXhfVXVVMVphMWw3SmZScVZVb0dqRjk5bkE?oc=5",
@@ -4553,22 +3829,6 @@
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV2cxT1hiaEpBTWVNX0dmWVJtbWZuQmxZR3g0aWFGdHhpVTIyTDlNLXhtQ0tod2hVT19IREN1V2dJS01nb2gwM1d4bzE3M3pQdzNuNHRDQ1FzTF9icVRfYXEtSmc3dndLaU12VXBOWHFwYmMzcGl6Q2dZVFZERGU5OWRGSFVNcXRjNVFnLWN2amtmU1M4ZEI4WFF1WTdoRTI4S2htTXB5WjIxODRtTEhXeW5OVEdQSHp3NTlpMmo5ZzRtdGFGZFl1ZWN6UWZNUdIB0wFBVV95cUxQUHpiV3RJTkpFdk80MG1OMWtJNHlpNjlYMUQtTWpUaHdzZ0VJbmZMTXNoME5hRjJmMzd6eENVejE5bUxVQXEyYks5RGN5eURXRzNHa0ViS3RXVGJMY2JQZTNiUThrdzFYUUdkemlocmowdzhkb2MyVGU4aXpHUEVfN0d4Vm9jdndtZVM5Y2phTWQwVzQ4VXF4NThXenIwV1dXUGZiNTVhc0hLM3liMWpJcllsMi1jRTZKT0U1eE9HbWhBQkprYXF2MGo4bTRlT3BnMU13?oc=5",
           "date": "2026-11-04",
           "ts": 1793779200000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Q2 results this week: LIC, ITC, ONGC, Airtel, Nykaa, NSE, Lenskart, SBI and more to declare earnings",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObEdqTmJLd0dOeDJMcmc3OTBadGY3RGlkUFN4R0l3NnRlX0FIdmxONmtKRnpvbGZsaThTeUUtb1dZX2Y3QkNZMmlsVTNPNzR2ZGRPdzlSSXc2Nl9VaDByZE1pZE9OTXFPOFNKUXBqWlAtRWg2YXNGbUVkZEtORU9tdHRuSmhMR2VpNzA2TDRDeDhOdDl1bGJCQ2RENHNWRVV4azNlejhpNTNCZWplRml3ZUJyb1Vfb2ZJT0UzVHNLWWtWLWJKaVphRXp6Y0kwTmp2Ty1US3Fuc3lGRUFxRzJ6X0RVOFpFTVFv?oc=5",
-          "date": "2026-11-01",
-          "ts": 1793516400000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "FSN E-Commerce Ventures (NSEI:NYKAA) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUhwOTYwZ3U3MFlOS25EOUN0UUtsV0d2Q1RVa3A5YUxiQUdxdE9zT1RTa01NdUVwbWFvRUJZdHJGWi1yZWdJX0MweGV1Ui12UTh4UGdyNGpNUS11T0ZiTHI3RXhOa3Nod080VnJEN2J4enhEQnJxc0wxRER1elMtTFFxeklmWmY5czY2MEF1aw?oc=5",
-          "date": "1970-01-01",
-          "ts": 0,
           "sentiment": "neutral"
         }
       ],
@@ -4719,14 +3979,6 @@
       },
       "news": [
         {
-          "title": "KPR Mill Ltd. Share Price Today - KPR Mill Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16RVRlYy1qOXpFV001dkNBTXF5R0xjSzVXWE94RjdCRVBQNFoyTHdtUjJJY0tHSFRsbDZMRnM5M1NORDJwWHVxaTZySUJMN09tYk9tNUpJT1RtMExacDlCdE5hQ2RKa0JMRi1NN2V2QklrWEtHd2xB?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797589440000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "K.P.R. Mill (NSEI:KPRMILL) Stock Forecast & Analyst Predictions",
           "source": "Simply Wall St",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmRHbkd2aGNSWXdRZkl3aDZUd0h1OTRfZENvZWVjcWhRSzZGQjNyUjljMlpaN1p4NHIydjNfcENiaUdhZFNMeU5PT3JmemtsejRBTmRfWm9SaGQ2NEFKT24tcXJYdHNDVWtFLWpMSHVnSHlHTjhLN1FsVktKMk8yVkh4Y3NfWVRpNHpHNw?oc=5",
@@ -4748,6 +4000,14 @@
           "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcnZHVzJrWlotVGtoUDlPWUlSVlgyNEZmWllicUp2cmtmMHAwWmp4d29jSFVmcEpzWmV0MldSdGxrdWhtZ2ZyblpkVGF6ZUpDcmtQRHA2WGFzTnlCMlRTUWd5UmJVMkdzNVNyTlBxTHFTMy1DOW5ONFBhcVVJMXpqSHRTOXhaeFV6VEFHN09uMjZWR0tpN2Npa0FBYWRjclRJQmxWRzdXZUNGaDhiYThsTDFyb21uMlYtNHVmS25DTHR0Wl9nUjg2WEx3SnZnTmhrR1lpZV90c0NMUkFUcEtXNmxCT00yeTlWbnBMZWFyWlJpbW1ERmRTVDlBaE5NNk1ycW50ZkRnQndhZU9mOXRhWNIBmAJBVV95cUxNdGZ4S3phcXlvMnRKY2VUWGRlMVkzNTVMSEZTbG5mNVBOeU9LZy04NTc1X2pOUzJjdEpoVi1FUHh2YjlTT0hERnhOa2RPd3FEekM4UzdYRmpkLWhEem1Na2txQkpOSGZwVVQxOGZhVnRuV2xqRGxWTVAxLUxZY2VtRTZsLUxqQ196STV5alFXbHJYSUVwQ0ZTSHBvUmw4bDZkUnpUWS1zUmF0ZHpPZjhxeWowaDZUTEVHOVlZZFhGRW9TTXdsWUpldG5RUVRzY3JrSWVYaDZNMXlBS3BKRmpKYWVYaU9seEtsaE9XUkZlaVM5MXUtcWJQbXZxTWtneVM0eFA1c0luMElLMXBzbFhKM3F6OWVhazhq?oc=5",
           "date": "2026-11-30",
           "ts": 1796025600000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Trade Spotlight: How should you trade General Insurance Corp, Aditya Birla Real Estate, Godrej Consumer,...",
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPdjBtVThBR2UyWjJTMml2aDVTZm55eFprTVI1TFRfU0U4RDZ6RzNLTmd5cW5sMnFWZlJacWM2MGd2SVN5b0NENVQ2bjF2NlJMajM2Ujc4WEx2ZGh5Szd0NmdvcER5a1VRT1pfekgzWjlsMnVnU1ZVVlZMQnFuN25iOEd2VjhHaUdRVUh6ank4V2MxUV9EQy1SYUJucW00UFFhU3U2OFYtY1VTTXpsZ1pLU1hpZFY1cFYtZWY3Z0xmajlwdExreUx0TWtaREh5WXBDbGpPLW9JTF9YR0d3aUlqU2RmUmFqdjltRER0V2g4S0JUYjV0Yk1YV2ZOY0Fkc1JQTGF0ZHltSndWdmxudTI5V0tLXzVoV1lDVTJPXzdLMWVKdjZSNTk2VXpqZTNNbWcxS0htOVg3TnR3MW5Qajg40gHEAkFVX3lxTE1aWHBqM0hsM2dmaDV2dnBkREhzU3pYeDROQlNPdTItX0JQWlA1LUNJTUx5UlIybFZfU29KbXF1bkpsR0pxU1REWWFhS0FVVU1jZVpZcjdldW1Iak95XzRFRFRpa3hUY0JRWDYyd29xUVBZb29nUEFNaXM2YkRrMEt5Qjg1RmM0N1FjbDUzTDhLTTVTazZkVDdqS2RnNDFmNzRrRUZuT3J6MUY2X1d1d0ZUd2pLLVZaTnV2MW9JZTQyaENpTDNZMFp1UEw1YkZac05OUkVPQUl3UzlPelJUaXpOT1p5TXVTS1JRNUdvNjhSM3hDNHkwMFZabHVTS1JTdE9DX0pFdzEwenNhSHBFN2xzN2hzczNhc3YzWmo5Y29ZR05kR0U0ZHJ4RlBRc2Q0X0VQV0RUb1FKTU9iem13SEtxRUtMTQ?oc=5",
+          "date": "2026-11-17",
+          "ts": 1794902400000,
           "sentiment": "neutral"
         },
         {
@@ -4906,19 +4166,19 @@
       },
       "news": [
         {
-          "title": "Aster DM Health Share Price Today, Aster DM Health Stock Price Live NSE/BSE Updates",
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNHhFc1ZudGpQM3ZCZWo1azBvSGQ4aXpoMk1JOWZTZ2FqaWRtZ29NUW55V3JkeDBpME9hTDZvMXU3eHVZbFRMY3htLTFLY3pyOER6d2pIRjU1OU9aWnQ4ZWpzU3AwelQtcHgxWGpvVmcxVi1OWE9OQm8wSDRNWXNWRy02V242UXJWM0JSTTE1X0JNcU0?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "Aster DM Quality Care shares soar 8% as Q2 PAT grows 34% YoY, patient volume surges 12% to 2.2 million",
           "source": "Upstox",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLW1ENmF1cGV6SENvcXhBc3BjRTFYUU1ERGI4Q1FfUTZFUkJ2WmJYQm5zY0Vnc0RMUkVFcGV3cGt6SFRDakJOWDZmdXFkLVB3UlRPMkpHT2pXMUVNRXJoMDBrUUZHc2cyUVNTbEJ3cm1HOVpYYXJZTzVYUkV1N0tTbTZmY3BNdmRQSGNMMU9hSlNKcDF4UDRzTW9UandSNmJzUjhuRE90aEtqZmdGcHlxVUFLcDVLWUFlS3VMNUZ6Ym1DdXRZMndmbEZndmlib095RWV1bUUwSHBLajVJa1VGYTA3S1djamJJNExPb0lEZw?oc=5",
           "date": "2026-11-08",
           "ts": 1794124800000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Aster DM Quality Care Share Price Tanks Nearly 4% In Trade. Here's Why",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjRMNFE0enhIcS1uTUprSXhCLVR3bUNTbDREcHI0RXdkQlRhOXAtWEs0M3p2dXFYOU9FbFVnaUFfUHlrVUpPUVFmcG54cVd3WTNrWm16eW1MOTFIeUVSb09yQndUbXVhd2ZZQ3NRWHhzYjdIU3Y1ckpqeEZwdWp3ZUxPZE11RkdzUG9YclZuS1JmUWJBdll0OW9XZ0Z2S2pZOElISzhBRXB0cmhtdTJwTdIBuAFBVV95cUxPR051NEtCSGd2TWVWd1BTOEh2VE9IeGhxWWxva0RyOG14Tjg3amNNaV9zQnpULVVvRGxmRnJGZFpiWDFOYWVCUVJmT3ptUTZvYU1sbEdkVVVpQ1ZKSy1jYWJsbWo2Y2RoWVd2emJmYUUyeEhaVTctY3JsczZZdWdLWjNGRnRWRXpCaXdrOWNwMkdiRVQ4R2JqdVFlbFhidV80cmZOZXdCQ2dOZmtWSGRxeU5QUTFWclBu?oc=5",
+          "date": "2026-08-20",
+          "ts": 1787209200000,
           "sentiment": "neutral"
         },
         {
@@ -5093,11 +4353,11 @@
       },
       "news": [
         {
-          "title": "Eternal Limited (ETERNAL.NS) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ENWJRUmdzN0pub2ZyMWVhN05QMUlhUmdsTTd0S3BGdlVlVWktQ1BCendvSlIyN1hlQUdrcTRNcm9NaVpLOG9zWUVGLV90cE9FcVFESmFLdlQzQQ?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797588560000,
+          "title": "Eternal stock up 1%; target price raised on easing quick commerce competition, profitability focus for...",
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQb3JrOHkta1hTUjdIV3VSdHphUEltc1gtZ3lzWWs4QUh6WWxQQU5vd1VPd2FVV0praWRpQlpEME1wTUhPTkJMLTZMaUJSMHE5TjROUFNfWE0xY01kZnBpbVltQ0Nrb2dGUjBxcU5wSEdVV0NUZ0VxUzh4aEt2UTc1bzgwNk4zMnVSNDctWjVhRUFILVNYNTNYVEg2REFfYlJkRGJldk0xdmk5SDQ5VG03Y2owd01JV3BYaEtmdkNrbjhIOGlFOXBvLUNmSXhEalFxRWJvTUgydUh2Ykg5YWgxdFNxOE5EUEtfeUZSMUtrSGtaSlpQNlcyVHlsNlB6MFFBQVd2edIBigJBVV95cUxQcWx1MmRRT1NaUGVaclBuQURpbDlFVWVJWEVWOU0xSU1KMFNGTnJ3aTRSWi1zNTNSLTlzX1dSeDNsNGZ1NEVKejNGcklBSmFiNnJaRzlTcmVnY01zRVZJS0xTZ3c2S0J4MmhpNnZYTlhBLWFGbG14Z0VRczctZ2RveWZyTU56UW9TaFlLR1RFaVQyOHNtQTNXZllkZTlLNm9COHZIellON04yeU1RYXN0ek9GRnpBYVhUbFBjdjRGQ3AzT1lTNlNyaktGRGZBUjlGNWFTWFNmelNGT0s2Rm5paUlJVTExX2pFUnI5QTRoMGF2WU9qY2lOWk9TdHpycnZZNUFpbHk0elJ1dw?oc=5",
+          "date": "2026-12-16",
+          "ts": 1797390576000,
           "sentiment": "neutral"
         },
         {
@@ -5280,12 +4540,12 @@
       },
       "news": [
         {
-          "title": "Info Edge (India) (NSEI:NAUKRI) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGxCOV9vdG9CNUZRdzBvMzFydExMSnBEdzZkR0tyaGxCSlVNWEl4Z0xYTXNKM1NZM0RVczlVMTVLZ1NWZFd2U0Q4eFY0bk1LNlFLVXFWUjFCQVhxbDhwSEFhZkhfUmdONkg2QjNvbnpjQnRCdkpRS0FoZEh0QkRVWmN3c3Q?oc=5",
-          "date": "2026-11-11",
-          "ts": 1794384000000,
-          "sentiment": "neutral"
+          "title": "Should Income Investors Look At Info Edge (India) Limited (NSE:NAUKRI) Before Its Ex-Dividend?",
+          "source": "Webull",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XTTQ4ZGNXX1VOWVBYM2g0T011WTVad28zY1pFTUlVbEdwaVMxTVVqTnRvcHVVN3Nrc1RseGxtcXZaVG4wRENlbElVX1VxN3RCS3ZvQWt6bzc?oc=5",
+          "date": "2026-11-01",
+          "ts": 1793516400000,
+          "sentiment": "positive"
         },
         {
           "title": "Naukri shares pare early gains after reporting steady growth in Q2 billings growth",
@@ -5321,9 +4581,9 @@
         }
       ],
       "newsSentiment": {
-        "pos": 1,
+        "pos": 2,
         "neg": 0,
-        "neu": 4
+        "neu": 3
       },
       "links": {
         "screener": "https://www.screener.in/company/NAUKRI/consolidated/",
@@ -5467,19 +4727,19 @@
       },
       "news": [
         {
+          "title": "Laurus Labs Limited (LAURUSLABS.NS) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxLUpXOHh3Z1BMOHZRamlZR1BuVGdaOVZLUmJSdkNiQ2dBLVZIWnhMbi1WMUpzUktaQm5pazNKdGFKMjZHNUdGRHcwWWd3U1Rac1c5M1RjOF9qQjVxY1E?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797588560000,
+          "sentiment": "neutral"
+        },
+        {
           "title": "Laurus Labs Share Price - Live NSE: LAURUSLABS Stock Price & Chart",
           "source": "Upstox",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwUkgyOV9sYnJhNVFYV2RkNkd2TmRHamNNMmV6NF83ajlvdU5QMmViUjI2d3RIbW5QZ01MQ2JMcF96ZnNNVEJhcms2ZHRFWWFPTDd4MnM3WUVFU29SX0lmMUNBTHZ4b0xLMWc?oc=5",
           "date": "2026-12-18",
           "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Laurus Labs (NSEI:LAURUSLABS) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1BfME10RGxDZjFaWkZoT1dfVE9nSWVyY2V2TTliUUpXT3ZGb1JhdzFqZ25hbkhIMXVOeUFZZDR0SnRSOGtXMy1iQkZEbEJMOW04ODJHNElmVl93UmFZRmgzamZkYjNMRnpwS2c5NDZrWHNHRGpycnh3WjUyRk1Xb1NhRkxscTRIY2M3TXZnZy1rMVBrZVg0MFBNTno?oc=5",
-          "date": "2026-12-15",
-          "ts": 1797321600000,
           "sentiment": "neutral"
         },
         {

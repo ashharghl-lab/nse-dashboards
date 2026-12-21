@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-21T14:38:17.394Z",
-  "dataAsOf": "2026-12-21",
+  "generatedAt": "2026-12-21T18:35:27.479Z",
+  "dataAsOf": "2026-12-18",
   "counts": {
     "total": 735,
-    "withFundamentals": 49,
-    "primeBuy": 27,
-    "annBuy": 25,
-    "monPullback": 69,
-    "watchS3": 107,
-    "trending": 121,
-    "extended": 68,
-    "avoid": 318,
+    "withFundamentals": 100,
+    "primeBuy": 25,
+    "annBuy": 27,
+    "monPullback": 73,
+    "watchS3": 102,
+    "trending": 115,
+    "extended": 86,
+    "avoid": 307,
     "midcap": 150,
     "smallcap": 243,
     "microcap": 243,
     "largecap": 99,
-    "strongMb": 24
+    "strongMb": 43
   }
 }
