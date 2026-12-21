@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3Y Momentum Leaders &amp; Pullback Entry Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">MP</div>
+        <div>
+          <h1>Momentum Pullback Tracker (≤3Y)</h1>
+          <div class="brand-sub">
+            <span class="pill-tag cyan">3Y ≥ +80% · 2Y ≥ +55% · 1Y ≥ +35% · 6M ≥ +25%</span>
+            <span class="pill-tag emerald">Buy Quality Leaders on Dip · No R3 Cap</span>
+            <span id="asOfBadge" class="as-of">Loading…</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a class="btn btn-link hub" href="../index.html">Hub ⌂</a>
+        <a class="btn btn-link amber" href="../daily-top5-picks/index.html">Top-5 Picks ↗</a>
+        <a class="btn btn-link emerald" href="../multibagger-camarilla-dashboard/index.html">Multibagger ↗</a>
+        <a class="btn btn-link violet" href="../camarilla-annual-screener/index.html">Annual S3 ↗</a>
+        <a class="btn btn-link orange" href="../camarilla-s3-screener/index.html">Monthly S3 ↗</a>
+        <a class="btn btn-link teal" href="../market-intel-dashboard/index.html">Intel ↗</a>
+        <button id="exportBtn" class="btn btn-secondary" type="button">Export CSV</button>
+        <button id="guideBtn" class="btn btn-secondary" type="button">Guide</button>
+        <button id="themeBtn" class="btn btn-icon" type="button" title="Toggle theme">☀</button>
+      </div>
+    </header>
+
+    <nav class="nav-tabs">
+      <button class="nav-tab active" data-tab="enter" type="button">1. When to Enter Now <span class="tab-count" id="cntEnter">0</span></button>
+      <button class="nav-tab" data-tab="all" type="button">2. All Momentum Leaders <span class="tab-count" id="cntAll">0</span></button>
+      <button class="nav-tab" data-tab="map" type="button">3. Support Distance Map <span class="tab-count" id="cntMap">0</span></button>
+      <button class="nav-tab" data-tab="watch" type="button">4. My Watchlist &amp; Journal <span class="tab-count" id="cntWatch">0</span></button>
+    </nav>
+
+    <section class="kpi-strip">
+      <div class="kpi"><span class="k">Qualified Leaders</span><strong id="kTotal">—</strong><span class="sub" id="kScanSub">— scanned</span></div>
+      <div class="kpi accent-emerald"><span class="k">🟢 Prime Entry</span><strong class="emerald" id="kPrime">—</strong><span class="sub">2+ supports + bounce</span></div>
+      <div class="kpi accent-cyan"><span class="k">🔵 Buy Zone</span><strong class="cyan" id="kBuy">—</strong><span class="sub">At 50/200 DMA or S3</span></div>
+      <div class="kpi accent-amber"><span class="k">🟡 Pulling Back (Wait)</span><strong class="amber" id="kWait">—</strong><span class="sub">No bounce candle yet</span></div>
+      <div class="kpi"><span class="k">⚪ Near Highs</span><strong id="kExt">—</strong><span class="sub">Don't chase</span></div>
+      <div class="kpi"><span class="k">🔴 Broken Trend</span><strong class="rose" id="kBrk">—</strong><span class="sub">&lt; falling 200 DMA</span></div>
+    </section>
+
+    <section class="filters-bar" id="filterBar">
+      <div class="filter-group">
+        <div class="pill-group" id="horizonFilter">
+          <button class="pill active" data-val="all" type="button">All ≤3Y</button>
+          <button class="pill" data-val="3Y" type="button">3Y Leader</button>
+          <button class="pill" data-val="2Y" type="button">2Y Leader</button>
+          <button class="pill" data-val="1Y" type="button">1Y Leader</button>
+          <button class="pill" data-val="6M" type="button">6M / New</button>
+        </div>
+
+        <div class="pill-group" id="stageFilter">
+          <button class="pill active" data-val="all" type="button">All Stages</button>
+          <button class="pill" data-val="PRIME_ENTRY" type="button">🟢 Prime</button>
+          <button class="pill" data-val="BUY_ZONE" type="button">🔵 Buy Zone</button>
+          <button class="pill" data-val="WATCH_WAIT" type="button">🟡 Wait</button>
+          <button class="pill" data-val="EXTENDED" type="button">⚪ Highs</button>
+          <button class="pill" data-val="BROKEN" type="button">🔴 Broken</button>
+        </div>
+
+        <div class="pill-group compact" id="tierFilter">
+          <button class="pill active" data-val="all" type="button">All Caps</button>
+          <button class="pill" data-val="Smallcap 250" type="button">Small</button>
+          <button class="pill" data-val="Microcap 250" type="button">Micro</button>
+          <button class="pill" data-val="Midcap 150" type="button">Mid</button>
+          <button class="pill" data-val="Largecap 100" type="button">Large</button>
+        </div>
+      </div>
+
+      <div class="filter-right">
+        <select id="industrySelect" class="select-input compact"><option value="all">All Industries</option></select>
+        <label class="toggle-chip"><input type="checkbox" id="chkAbove200" /><span>&gt;200 DMA</span></label>
+        <label class="toggle-chip"><input type="checkbox" id="chkRsiReset" /><span>RSI 33–58</span></label>
+        <select id="sortSelect" class="select-input compact">
+          <option value="entryScore">Sort: Entry Readiness</option>
+          <option value="momScore">Sort: Momentum Score</option>
+          <option value="ret3y">Sort: 3Y Return %</option>
+          <option value="ret2y">Sort: 2Y Return %</option>
+          <option value="ret1y">Sort: 1Y Return %</option>
+          <option value="ret6m">Sort: 6M Return %</option>
+          <option value="dd52h">Sort: Pullback % (52WH)</option>
+          <option value="rsi">Sort: RSI (Lowest First)</option>
+        </select>
+        <input id="searchInput" class="search-input" type="search" placeholder="Search symbol / sector…" />
+      </div>
+    </section>
+
+    <main id="viewContainer"></main>
+
+    <footer class="footer">
+      <div class="disclaimer">
+        <strong>Disclaimer:</strong> Automated technical &amp; momentum research tracker for educational use only — not investment advice. Tapetide is not a SEBI-registered research analyst or investment adviser. Always verify fundamentals, pledges, RPTs, and auditor notes before investing.
+      </div>
+    </footer>
+  </div>
+
+  <!-- Slide-Over Detail Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
+  <aside id="drawer" class="drawer hidden">
+    <div id="drawerContent"></div>
+  </aside>
+
+  <!-- Guide Modal -->
+  <div id="guideBackdrop" class="modal-backdrop hidden">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="drawer-head">
+        <h2>How Momentum Pullback Entry Timing Works</h2>
+        <button id="closeGuideBtn" class="btn btn-icon" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="info-box">
+          <h3>1. Qualification (Strong Momentum ≤ 3 Years)</h3>
+          <p class="small muted">ADTV ≥ ₹2 Cr/day + ≥ 6 months listing + <b>ANY</b> of: <code>3Y ≥ +80%</code>, <code>2Y ≥ +55%</code>, <code>1Y ≥ +35%</code>, or <code>6M ≥ +25%</code> (catches fresh breakouts &amp; newer listings).</p>
+        </div>
+        <div class="info-box">
+          <h3>2. Separate "When to Enter Now" Section</h3>
+          <ul>
+            <li><b>🟢 Prime Entry:</b> Pulled back <code>-7% to -35%</code> off 52W high, sitting on <b>2+ supports</b> (50/100/200 DMA, Mon S3, Ann S3), <code>RSI 33–58</code>, and printed a <b>green bounce/reversal candle</b>.</li>
+            <li><b>🔵 Buy Zone:</b> Resting on 1 key support above/near 200 DMA — staggered 30–50% entry.</li>
+            <li><b>🟡 Wait:</b> Pulling back without bounce confirmation yet — shows the exact price trigger to wait for.</li>
+            <li><b>Exit Rule:</b> <b>No R3 cap.</b> Hold winners &gt; 365 days (12.5% LTCG); exit on decisive close below 200 DMA or <code>-25%</code> trailing stop.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var src = location.protocol.startsWith("http")
+        ? "data/momentum_data.js?v=" + Math.floor(Date.now() / 60000)
+        : "data/momentum_data.js";
+      document.write('<script src="' + src + '"><\/script>');
+    })();
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

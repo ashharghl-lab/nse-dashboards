@@ -49,10 +49,15 @@ jobs:
         continue-on-error: true
         run: node multibagger-camarilla-dashboard/fetch_multibagger.mjs
 
-      - name: 5/5 Generate & Track Daily Top-5 Picks
+      - name: 5/6 Generate & Track Daily Top-5 Picks
         id: top5
         continue-on-error: true
         run: node daily-top5-picks/generate_top5.mjs
+
+      - name: 6/6 Refresh 3Y Momentum Pullback Tracker
+        id: mompb
+        continue-on-error: true
+        run: node momentum-pullback-tracker/fetch_momentum_pullback.mjs
 
       - name: Print run summary
         run: |
@@ -61,12 +66,13 @@ jobs:
           echo "MarketIntel: ${{ steps.intel.outcome }}"
           echo "Multibagger: ${{ steps.multibagger.outcome }}"
           echo "DailyTop5:   ${{ steps.top5.outcome }}"
+          echo "MomPullback: ${{ steps.mompb.outcome }}"
 
       - name: Commit & push updated dashboard data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add camarilla-annual-screener/data camarilla-s3-screener/data market-intel-dashboard/data multibagger-camarilla-dashboard/data daily-top5-picks/data
+          git add camarilla-annual-screener/data camarilla-s3-screener/data market-intel-dashboard/data multibagger-camarilla-dashboard/data daily-top5-picks/data momentum-pullback-tracker/data
           if git diff --cached --quiet; then
             echo "No data changes to commit."
           else
