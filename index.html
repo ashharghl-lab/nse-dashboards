@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NSE Dashboards Suite — Camarilla, Intel &amp; Multibagger</title>
+  <style>
+    :root {
+      --bg: #060911; --surface: #0d1422; --surface-2: #131c2e; --border: #23314d;
+      --text: #edf2fb; --muted: #94a6c6; --dim: #617496;
+      --emerald: #10b981; --cyan: #22d3ee; --violet: #a78bfa; --amber: #f59e0b; --teal: #14b8a6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; background: radial-gradient(circle at 20% 0%, #101b33, var(--bg) 55%);
+      color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      padding: 28px 18px 40px;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: flex-end; gap: 14px; flex-wrap: wrap; margin-bottom: 24px; }
+    h1 { margin: 0; font-size: 26px; letter-spacing: -0.03em; }
+    .sub { color: var(--muted); font-size: 13.5px; margin-top: 6px; }
+    .sched {
+      font-size: 11.5px; font-weight: 700; color: var(--emerald);
+      background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.3);
+      padding: 6px 11px; border-radius: 999px; white-space: nowrap;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    a.card {
+      text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 10px;
+      transition: transform 0.14s, border-color 0.14s, background 0.14s;
+    }
+    a.card:hover { transform: translateY(-3px); background: var(--surface-2); border-color: var(--accent, var(--cyan)); }
+    .mark {
+      width: 42px; height: 42px; border-radius: 11px; display: grid; place-items: center;
+      font-weight: 900; font-size: 14px; color: #060911; background: var(--accent);
+    }
+    .card h2 { margin: 0; font-size: 16.5px; letter-spacing: -0.01em; }
+    .card p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.45; flex: 1; }
+    .meta {
+      display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--dim);
+      border-top: 1px solid rgba(255,255,255,0.06); padding-top: 10px; font-variant-numeric: tabular-nums;
+    }
+    .open { font-weight: 700; color: var(--accent); }
+    footer { margin-top: 28px; text-align: center; font-size: 11.5px; color: var(--dim); line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>NSE Dashboards Suite</h1>
+        <div class="sub">All 4 cross-linked Indian equity research dashboards — accessible from any device.</div>
+      </div>
+      <div class="sched">Auto-updates Mon–Fri · 8:30 AM &amp; 6:30 PM IST</div>
+    </header>
+
+    <main class="grid">
+      <a class="card" style="--accent: linear-gradient(135deg,#10b981,#22d3ee)" href="multibagger-camarilla-dashboard/index.html">
+        <div class="mark">MB</div>
+        <h2>Multibagger + Dual Camarilla</h2>
+        <p>Mid/Small/Micro/Nifty 500 screener with dual-track fundamentals, Annual &amp; Monthly S3 ladders, and LTCG journal.</p>
+        <div class="meta"><span id="m-mb">Loading…</span><span class="open" style="color:var(--emerald)">Open ↗</span></div>
+      </a>
+
+      <a class="card" style="--accent: linear-gradient(135deg,#a78bfa,#22d3ee)" href="camarilla-annual-screener/index.html">
+        <div class="mark">YR</div>
+        <h2>Annual Camarilla S3</h2>
+        <p>Nifty 500 yearly Camarilla S3 reversal matrix (Jan–Dec), readiness checklist, approaching alerts, and archive.</p>
+        <div class="meta"><span id="m-ann">Loading…</span><span class="open" style="color:var(--violet)">Open ↗</span></div>
+      </a>
+
+      <a class="card" style="--accent: linear-gradient(135deg,#f59e0b,#fb923c)" href="camarilla-s3-screener/index.html">
+        <div class="mark">S3</div>
+        <h2>Monthly Camarilla S3</h2>
+        <p>Nifty 500 monthly S3 reversal screener with official NSE Bhavcopy delivery % and Annual Golden Confluence.</p>
+        <div class="meta"><span id="m-mon">Loading…</span><span class="open" style="color:var(--amber)">Open ↗</span></div>
+      </a>
+
+      <a class="card" style="--accent: linear-gradient(135deg,#14b8a6,#22d3ee)" href="market-intel-dashboard/index.html">
+        <div class="mark">MI</div>
+        <h2>Market Intel &amp; News</h2>
+        <p>Global macro cues, Nifty 50 Camarilla matrix, NSE flows, fundamentals, and filtered stock news synced to your lists.</p>
+        <div class="meta"><span id="m-int">Loading…</span><span class="open" style="color:var(--teal)">Open ↗</span></div>
+      </a>
+    </main>
+
+    <footer>
+      Research and educational tracking only — not investment advice. Tapetide is not a SEBI-registered research analyst or investment adviser.<br />
+      Journal &amp; CSV imports are stored privately in each device's browser <code>localStorage</code>.
+    </footer>
+  </div>
+
+  <script>
+    async function loadMeta(elId, url, pick) {
+      try {
+        const r = await fetch(url, { cache: "no-store" });
+        if (!r.ok) throw 0;
+        const j = await r.json();
+        document.getElementById(elId).textContent = pick(j);
+      } catch {
+        document.getElementById(elId).textContent = "Ready";
+      }
+    }
+    loadMeta("m-mb", "multibagger-camarilla-dashboard/data/manifest.json", (j) => `As of ${j.dataAsOf || "—"} · ${j.counts?.total || ""} stocks`);
+    loadMeta("m-ann", "camarilla-annual-screener/data/manifest.json", (j) => `CY ${j.activeYear || "—"} · ${j.universeValid || ""} stocks`);
+    loadMeta("m-mon", "camarilla-s3-screener/data/manifest.json", (j) => `${j.activeMonth || "—"} · ${j.universeValid || ""} stocks`);
+    loadMeta("m-int", "market-intel-dashboard/data/manifest.json", (j) => `As of ${j.dataAsOf || j.generatedAt?.slice(0, 10) || "—"}`);
+  </script>
+</body>
+</html>

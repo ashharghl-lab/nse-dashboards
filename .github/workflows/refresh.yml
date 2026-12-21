@@ -1,0 +1,71 @@
+name: Refresh All 4 NSE Dashboards
+
+on:
+  schedule:
+    # Mon-Fri 03:00 UTC = 08:30 AM IST (Pre-market / global cues)
+    - cron: "0 3 * * 1-5"
+    # Mon-Fri 13:00 UTC = 06:30 PM IST (Post-close + NSE Bhavcopy Delivery %)
+    - cron: "0 13 * * 1-5"
+  workflow_dispatch: # Manual "Run workflow" button anytime
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # Dependency order matters: Annual exports annual_zones.json -> Monthly uses it -> Market Intel reads both
+      - name: 1/4 Refresh Annual Camarilla S3 Screener
+        id: annual
+        continue-on-error: true
+        run: node camarilla-annual-screener/fetch_annual_data.mjs
+
+      - name: 2/4 Refresh Monthly Camarilla S3 Screener
+        id: monthly
+        continue-on-error: true
+        run: node camarilla-s3-screener/fetch_data.mjs
+
+      - name: 3/4 Refresh Market Intel & Fundamentals
+        id: intel
+        continue-on-error: true
+        run: node market-intel-dashboard/fetch_intel.mjs
+
+      - name: 4/4 Refresh Multibagger + Dual Camarilla Cockpit
+        id: multibagger
+        continue-on-error: true
+        run: node multibagger-camarilla-dashboard/fetch_multibagger.mjs
+
+      - name: Print run summary
+        run: |
+          echo "Annual:      ${{ steps.annual.outcome }}"
+          echo "Monthly:     ${{ steps.monthly.outcome }}"
+          echo "MarketIntel: ${{ steps.intel.outcome }}"
+          echo "Multibagger: ${{ steps.multibagger.outcome }}"
+
+      - name: Commit & push updated dashboard data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add camarilla-annual-screener/data camarilla-s3-screener/data market-intel-dashboard/data multibagger-camarilla-dashboard/data
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            STAMP=$(TZ=Asia/Kolkata date +"%Y-%m-%d %H:%M IST")
+            git commit -m "chore: auto-refresh dashboards (${STAMP})"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi

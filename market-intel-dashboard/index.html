@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Market Intel — Fundamentals, Flows, Macro &amp; News</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">MI</div>
+        <div>
+          <h1>Market Intel &amp; Fundamentals</h1>
+          <div class="brand-sub">
+            <span class="pill-tag emerald">100% Free Public Sources</span>
+            <span class="pill-tag teal">Synced to Your Filtered Monthly &amp; Annual Stocks</span>
+            <span id="asOfBadge" class="as-of">Loading…</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a class="btn btn-nav-m" href="../camarilla-s3-screener/index.html">Monthly S3 ↗</a>
+        <a class="btn btn-nav-a" href="../camarilla-annual-screener/index.html">Annual S3 ↗</a>
+        <a class="btn btn-secondary" style="background:rgba(16,185,129,0.15);color:#10b981;border-color:rgba(16,185,129,0.35)" href="../multibagger-camarilla-dashboard/index.html">Multibagger ↗</a>
+        <button id="exportBtn" class="btn btn-secondary" type="button">Export CSV</button>
+        <button id="infoBtn" class="btn btn-secondary" type="button">Sources</button>
+        <button id="themeBtn" class="btn btn-icon" type="button" title="Toggle theme">☀</button>
+      </div>
+    </header>
+
+    <!-- Top Section: Nifty 50 Camarilla Pivots Matrix (Monthly & Yearly Columns) -->
+    <section id="niftyMatrixCard" class="section-card nifty-card">
+      <div class="nifty-head">
+        <div>
+          <h2 class="nifty-title">Nifty 50 — Camarilla Pivots Matrix (S3 · S4 · R3 · R4) <span id="niftyPriceBadge" class="nifty-price">—</span></h2>
+          <div id="niftyLevelsStrip" class="nifty-levels-strip"></div>
+        </div>
+        <div class="nifty-controls">
+          <div class="period-box">
+            <label for="niftyYearSelect">Monthly Year</label>
+            <select id="niftyYearSelect" class="select-input compact"></select>
+          </div>
+          <div class="pill-group" id="niftyViewGroup">
+            <button class="pill active" data-val="both" type="button">Monthly + Yearly</button>
+            <button class="pill" data-val="monthly" type="button">Monthly Only</button>
+            <button class="pill" data-val="yearly" type="button">Yearly Only</button>
+          </div>
+          <button id="toggleNiftyBtn" class="btn btn-secondary" type="button">Hide</button>
+        </div>
+      </div>
+      <div id="niftyMatrixBody" class="nm-body"></div>
+    </section>
+
+    <!-- Primary Navigation Tabs -->
+    <nav class="nav-tabs" aria-label="Intel views">
+      <button class="nav-tab active" data-tab="macro" type="button">
+        1. Macro &amp; FII/DII
+      </button>
+      <button class="nav-tab" data-tab="monthly" type="button">
+        2. Monthly Picks (MoM) <span class="tab-count" id="cntMonthly">0</span>
+      </button>
+      <button class="nav-tab" data-tab="annual" type="button">
+        3. Annual Picks (YoY) <span class="tab-count" id="cntAnnual">0</span>
+      </button>
+      <button class="nav-tab" data-tab="news" type="button">
+        4. Filtered News Feed <span class="tab-count" id="cntNews">0</span>
+      </button>
+      <button class="nav-tab" data-tab="deals" type="button">
+        5. Deals &amp; F&amp;O Ban <span class="tab-count" id="cntDeals">0</span>
+      </button>
+    </nav>
+
+    <!-- Context Bar (Period Selector + Search/Filters per tab) -->
+    <section class="controls-bar">
+      <div class="filter-group">
+        <div class="period-box" id="monthPeriodBox">
+          <label for="monthSelect">Month (MoM)</label>
+          <select id="monthSelect" class="select-input compact"></select>
+        </div>
+        <div class="period-box" id="yearPeriodBox">
+          <label for="yearSelect">Year (YoY)</label>
+          <select id="yearSelect" class="select-input compact"></select>
+        </div>
+        <div class="pill-group hidden" id="newsScopeGroup">
+          <button class="pill active" data-val="all" type="button">All</button>
+          <button class="pill" data-val="monthly" type="button">Monthly Picks</button>
+          <button class="pill" data-val="annual" type="button">Annual Picks</button>
+          <button class="pill" data-val="macro" type="button">Macro</button>
+        </div>
+        <div class="pill-group hidden" id="newsSentGroup">
+          <button class="pill active" data-val="all" type="button">All Sentiment</button>
+          <button class="pill" data-val="positive" type="button">Positive</button>
+          <button class="pill" data-val="negative" type="button">Negative</button>
+          <button class="pill" data-val="neutral" type="button">Neutral</button>
+        </div>
+      </div>
+
+      <div class="filter-right">
+        <span id="summaryHint" class="as-of"></span>
+        <input id="searchInput" type="search" class="search-input" placeholder="Search symbol, headline, client…" />
+      </div>
+    </section>
+
+    <!-- Main Dynamic View -->
+    <main id="viewContainer" class="view-container"></main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-meta">
+        <span>Free sources: Yahoo Finance (Macro/FX/Commodities/VIX) · Official NSE Archives (Index P/E, FII/DII OI, F&amp;O Ban, Bulk/Block Deals) · Screener.in public pages (Fundamentals &amp; Shareholding) · Google News RSS (Headlines).</span>
+        <span>Promoter Pledge % is not exposed on unauthenticated free HTML — every stock links directly to official NSE/Trendlyne shareholding pages.</span>
+      </div>
+      <div class="disclaimer">
+        <strong>Disclaimer:</strong> This is not financial advice. I am not a SEBI-registered research analyst or investment advisor. Auto-sentiment tags are simple keyword matches on headlines, not verified ratings. Please consult a qualified financial advisor before making any investment decisions.
+      </div>
+    </footer>
+  </div>
+
+  <!-- Stock Detail Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
+  <aside id="drawer" class="drawer hidden" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-title">
+          <h2 id="dSymbol">—</h2>
+          <span id="dScope" class="pill-tag teal"></span>
+        </div>
+        <div id="dSub" class="muted">—</div>
+      </div>
+      <button id="closeDrawerBtn" class="btn btn-icon" type="button">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- Sources Modal -->
+  <div id="infoBackdrop" class="modal-backdrop hidden">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="drawer-head">
+        <h2>Free Data Sources &amp; Coverage Notes</h2>
+        <button id="closeInfoBtn" class="btn btn-icon" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="info-box">
+          <h3>Active Free Sources (₹0/month)</h3>
+          <ul>
+            <li><strong>Macro, Commodities, FX &amp; VIX:</strong> Yahoo Finance public chart API (2y monthly OHLC → <strong>MoM % &amp; YoY %</strong>).</li>
+            <li><strong>Nifty / Sector Valuations, FII/DII F&amp;O OI, F&amp;O Ban, Bulk &amp; Block Deals:</strong> Official NSE archive CSVs (<code>nsearchives.nseindia.com</code>).</li>
+            <li><strong>Fundamentals &amp; Ownership:</strong> Public Screener.in pages (P/E, P/B, ROCE, ROE, Div Yield, Quarterly Sales/OPM/PAT/EPS YoY &amp; QoQ, Quarterly &amp; Annual Promoter/FII/DII/Public shareholding).</li>
+            <li><strong>News Headlines:</strong> Google News RSS (strictly fetched for your filtered Monthly &amp; Annual stocks + India macro).</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h3>Honest Limitations of Free Sources</h3>
+          <ul>
+            <li><strong>Promoter Pledge %:</strong> Not exposed in unauthenticated Screener HTML — direct 1-click NSE &amp; Trendlyne links are included inside every stock row/drawer.</li>
+            <li><strong>FII/DII Cash Net (₹ Cr):</strong> NSE's cash endpoint is cookie-gated; this dashboard uses NSE's official <strong>F&amp;O Participant-wise OI CSV</strong> (reliable free archive) for FII/DII/Pro/Client positioning.</li>
+            <li><strong>Sentiment tags:</strong> Simple headline keyword matching (positive/negative/neutral).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nifty Pivot Cell Tooltip -->
+  <div id="nmTooltip" class="nm-tooltip hidden"></div>
+
+  <script src="data/intel_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

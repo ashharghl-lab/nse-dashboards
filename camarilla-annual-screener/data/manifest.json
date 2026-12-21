@@ -1,0 +1,56 @@
+{
+  "activeYear": "2026",
+  "generatedAt": "2026-12-21T02:50:03.136Z",
+  "universeTotal": 500,
+  "universeValid": 491,
+  "manifest": [
+    {
+      "year": "2026",
+      "label": "CY 2026",
+      "archived": false,
+      "sourceYear": "2025",
+      "dataAsOf": "2026-12-18",
+      "totalTracked": 309,
+      "touchCount": 150,
+      "crossCount": 159,
+      "s4SpringBonusCount": 74,
+      "greenCount": 92,
+      "trapCount": 230,
+      "approachingCount": 6,
+      "holdingS3": 197,
+      "holdingPct": 63.75,
+      "winRatePct": 53.07,
+      "hitR3Count": 148,
+      "hitR4Count": 92,
+      "avgRetPct": 9.4,
+      "topPerformer": {
+        "symbol": "CUPID",
+        "retPct": 450.81
+      }
+    },
+    {
+      "year": "2025",
+      "label": "CY 2025",
+      "archived": true,
+      "sourceYear": "2024",
+      "dataAsOf": "2025-12",
+      "totalTracked": 312,
+      "touchCount": 167,
+      "crossCount": 145,
+      "s4SpringBonusCount": 96,
+      "greenCount": 103,
+      "trapCount": 209,
+      "approachingCount": 3,
+      "holdingS3": 219,
+      "holdingPct": 70.19,
+      "winRatePct": 59.29,
+      "hitR3Count": 152,
+      "hitR4Count": 91,
+      "avgRetPct": 10.74,
+      "topPerformer": {
+        "symbol": "HINDCOPPER",
+        "retPct": 134.75
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "activeMonth": "2026-12",
+  "generatedAt": "2026-12-21T00:34:46.477Z",
+  "universeTotal": 500,
+  "universeValid": 499,
+  "enrichedCount": 228,
+  "deliverySource": "Official NSE Bhavcopy",
+  "manifest": [
+    {
+      "monthKey": "2026-12",
+      "label": "December 2026",
+      "archived": false,
+      "dataAsOf": "2026-12-18",
+      "totalTracked": 229,
+      "touchCount": 163,
+      "crossCount": 66,
+      "s4SpringBonusCount": 20,
+      "confluenceCount": 82,
+      "greenCount": 48,
+      "trapCount": 185,
+      "approachingCount": 49,
+      "holdingS3": 123,
+      "holdingPct": 53.71,
+      "winRatePct": 41.05,
+      "hitR3Count": 43,
+      "avgRetPct": -0.19,
+      "topPerformer": {
+        "symbol": "CGCL",
+        "retPct": 19.5
+      }
+    },
+    {
+      "monthKey": "2026-11",
+      "label": "November 2026",
+      "archived": true,
+      "dataAsOf": "2026-11-30",
+      "totalTracked": 92,
+      "touchCount": 59,
+      "crossCount": 33,
+      "s4SpringBonusCount": 10,
+      "confluenceCount": 28,
+      "greenCount": 13,
+      "trapCount": 65,
+      "approachingCount": 20,
+      "holdingS3": 68,
+      "holdingPct": 73.91,
+      "winRatePct": 59.78,
+      "hitR3Count": 32,
+      "avgRetPct": 2.09,
+      "topPerformer": {
+        "symbol": "NAVINFLUOR",
+        "retPct": 23.61
+      }
+    }
+  ]
+}

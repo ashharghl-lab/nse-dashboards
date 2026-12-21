@@ -1,0 +1,5255 @@
+{
+  "updatedAt": "2026-12-21T14:36:12.540Z",
+  "stocks": [
+    {
+      "symbol": "360ONE",
+      "companyName": "360 ONE WAM Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AIAENG",
+      "companyName": "AIA Engineering Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "companyName": "APL Apollo Tubes Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AUBANK",
+      "companyName": "AU Small Finance Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ABBOTINDIA",
+      "companyName": "Abbott India Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ATGL",
+      "companyName": "Adani Total Gas Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "companyName": "Aditya Birla Capital Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "companyName": "Ajanta Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ALKEM",
+      "companyName": "Alkem Laboratories Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ANTHEM",
+      "companyName": "Anthem Biosciences Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "APARINDS",
+      "companyName": "Apar Industries Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "companyName": "Ashok Leyland Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ASTERDM",
+      "companyName": "Aster DM Quality Care Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ASTRAL",
+      "companyName": "Astral Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "companyName": "Aurobindo Pharma Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AIIL",
+      "companyName": "Authum Investment & Infrastructure Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BAJAJHFL",
+      "companyName": "Bajaj Housing Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BALKRISIND",
+      "companyName": "Balkrishna Industries Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BANKINDIA",
+      "companyName": "Bank of India",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MAHABANK",
+      "companyName": "Bank of Maharashtra",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BERGEPAINT",
+      "companyName": "Berger Paints India Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BDL",
+      "companyName": "Bharat Dynamics Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BHARATFORG",
+      "companyName": "Bharat Forge Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BHEL",
+      "companyName": "Bharat Heavy Electricals Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BHARTIHEXA",
+      "companyName": "Bharti Hexacom Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GROWW",
+      "companyName": "Billionbrains Garage Ventures Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BIOCON",
+      "companyName": "Biocon Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "companyName": "Blue Star Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CRISIL",
+      "companyName": "CRISIL Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "companyName": "Cochin Shipyard Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "COFORGE",
+      "companyName": "Coforge Ltd.",
+      "industry": "Information Technology",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "COLPAL",
+      "companyName": "Colgate Palmolive (India) Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CONCOR",
+      "companyName": "Container Corporation of India Ltd.",
+      "industry": "Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "COROMANDEL",
+      "companyName": "Coromandel International Ltd.",
+      "industry": "Chemicals",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DABUR",
+      "companyName": "Dabur India Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DALBHARAT",
+      "companyName": "Dalmia Bharat Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DIXON",
+      "companyName": "Dixon Technologies (India) Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "EMBASSY",
+      "companyName": "EMBASSY OFFICE PARKS REIT",
+      "industry": "Realty",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ENDURANCE",
+      "companyName": "Endurance Technologies Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ESCORTS",
+      "companyName": "Escorts Kubota Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "EXIDEIND",
+      "companyName": "Exide Industries Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NYKAA",
+      "companyName": "FSN E-Commerce Ventures Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "companyName": "Federal Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "FACT",
+      "companyName": "Fertilisers and Chemicals Travancore Ltd.",
+      "industry": "Chemicals",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "FORTIS",
+      "companyName": "Fortis Healthcare Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GVT&D",
+      "companyName": "GE Vernova T&D India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "companyName": "GMR Airports Ltd.",
+      "industry": "Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GICRE",
+      "companyName": "General Insurance Corporation of India",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GLAXO",
+      "companyName": "Glaxosmithkline Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GLENMARK",
+      "companyName": "Glenmark Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MEDANTA",
+      "companyName": "Global Health Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "companyName": "Godfrey Phillips India Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GODREJIND",
+      "companyName": "Godrej Industries Ltd.",
+      "industry": "Diversified",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GODREJPROP",
+      "companyName": "Godrej Properties Ltd.",
+      "industry": "Realty",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "FLUOROCHEM",
+      "companyName": "Gujarat Fluorochemicals Ltd.",
+      "industry": "Chemicals",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HDBFS",
+      "companyName": "HDB Financial Services Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HAVELLS",
+      "companyName": "Havells India Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "companyName": "Hero MotoCorp Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HEXT",
+      "companyName": "Hexaware Technologies Ltd.",
+      "industry": "Information Technology",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HINDCOPPER",
+      "companyName": "Hindustan Copper Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HINDPETRO",
+      "companyName": "Hindustan Petroleum Corporation Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HUDCO",
+      "companyName": "Housing & Urban Development Corporation Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ICICILIFE",
+      "companyName": "ICICI Life Insurance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ICICIGI",
+      "companyName": "ICICI Lombard General Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ICICIAMC",
+      "companyName": "ICICI Prudential Asset Management Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "companyName": "IDFC First Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "companyName": "ITC Hotels Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INDIANB",
+      "companyName": "Indian Bank",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INDHOTEL",
+      "companyName": "Indian Hotels Co. Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IOB",
+      "companyName": "Indian Overseas Bank",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IRCTC",
+      "companyName": "Indian Railway Catering And Tourism Corporation Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IREDA",
+      "companyName": "Indian Renewable Energy Development Agency Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "companyName": "Indus Towers Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "companyName": "IndusInd Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NAUKRI",
+      "companyName": "Info Edge (India) Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IPCALAB",
+      "companyName": "Ipca Laboratories Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JKCEMENT",
+      "companyName": "J.K. Cement Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JSWENERGY",
+      "companyName": "JSW Energy Ltd.",
+      "industry": "Power",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JSWINFRA",
+      "companyName": "JSW Infrastructure Ltd.",
+      "industry": "Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JSL",
+      "companyName": "Jindal Stainless Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "companyName": "Jubilant Foodworks Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KPRMILL",
+      "companyName": "K.P.R. Mill Ltd.",
+      "industry": "Textiles",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KEI",
+      "companyName": "KEI Industries Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "companyName": "Kalyan Jewellers India Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LTF",
+      "companyName": "L&T Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LTTS",
+      "companyName": "L&T Technology Services Ltd.",
+      "industry": "Information Technology",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LGEINDIA",
+      "companyName": "LG Electronics India Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "companyName": "LIC Housing Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "companyName": "Laurus Labs Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LENSKART",
+      "companyName": "Lenskart Solutions Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LICI",
+      "companyName": "Life Insurance Corporation of India",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LINDEINDIA",
+      "companyName": "Linde India Ltd.",
+      "industry": "Chemicals",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LLOYDSME",
+      "companyName": "Lloyds Metals And Energy Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LODHA",
+      "companyName": "Lodha Developers Ltd.",
+      "industry": "Realty",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LUPIN",
+      "companyName": "Lupin Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MRF",
+      "companyName": "MRF Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "M&MFIN",
+      "companyName": "Mahindra & Mahindra Financial Services Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MANKIND",
+      "companyName": "Mankind Pharma Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MARICO",
+      "companyName": "Marico Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MFSL",
+      "companyName": "Max Financial Services Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MEESHO",
+      "companyName": "Meesho Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "companyName": "Motilal Oswal Financial Services Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MPHASIS",
+      "companyName": "MphasiS Ltd.",
+      "industry": "Information Technology",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MCX",
+      "companyName": "Multi Commodity Exchange of India Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NHPC",
+      "companyName": "NHPC Ltd.",
+      "industry": "Power",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NLCINDIA",
+      "companyName": "NLC India Ltd.",
+      "industry": "Power",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NMDC",
+      "companyName": "NMDC Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NTPCGREEN",
+      "companyName": "NTPC Green Energy Ltd.",
+      "industry": "Power",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NH",
+      "companyName": "Narayana Hrudayalaya Ltd.",
+      "industry": "Healthcare",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NATIONALUM",
+      "companyName": "National Aluminium Co. Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NAM-INDIA",
+      "companyName": "Nippon Life India Asset Management Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "companyName": "Oberoi Realty Ltd.",
+      "industry": "Realty",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "OIL",
+      "companyName": "Oil India Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PAYTM",
+      "companyName": "One 97 Communications Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "OFSS",
+      "companyName": "Oracle Financial Services Software Ltd.",
+      "industry": "Information Technology",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "POLICYBZR",
+      "companyName": "PB Fintech Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PIIND",
+      "companyName": "PI Industries Ltd.",
+      "industry": "Chemicals",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PAGEIND",
+      "companyName": "Page Industries Ltd.",
+      "industry": "Textiles",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PATANJALI",
+      "companyName": "Patanjali Foods Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PERSISTENT",
+      "companyName": "Persistent Systems Ltd.",
+      "industry": "Information Technology",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PETRONET",
+      "companyName": "Petronet LNG Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "companyName": "Phoenix Mills Ltd.",
+      "industry": "Realty",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PIRAMALFIN",
+      "companyName": "Piramal Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PREMIERENE",
+      "companyName": "Premier Energies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PRESTIGE",
+      "companyName": "Prestige Estates Projects Ltd.",
+      "industry": "Realty",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RECLTD",
+      "companyName": "REC Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RADICO",
+      "companyName": "Radico Khaitan Ltd",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RVNL",
+      "companyName": "Rail Vikas Nigam Ltd.",
+      "industry": "Construction",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SBICARD",
+      "companyName": "SBI Cards and Payment Services Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SRF",
+      "companyName": "SRF Ltd.",
+      "industry": "Chemicals",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SCHAEFFLER",
+      "companyName": "Schaeffler India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SHREECEM",
+      "companyName": "Shree Cement Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SAIL",
+      "companyName": "Steel Authority of India Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SUNDARMFIN",
+      "companyName": "Sundaram Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SUPREMEIND",
+      "companyName": "Supreme Industries Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SUZLON",
+      "companyName": "Suzlon Energy Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SWIGGY",
+      "companyName": "Swiggy Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TATACOMM",
+      "companyName": "Tata Communications Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TATAINVEST",
+      "companyName": "Tata Investment Corporation Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "THERMAX",
+      "companyName": "Thermax Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TORNTPOWER",
+      "companyName": "Torrent Power Ltd.",
+      "industry": "Power",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TIINDIA",
+      "companyName": "Tube Investments of India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "UNOMINDA",
+      "companyName": "UNO Minda Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "UPL",
+      "companyName": "UPL Ltd.",
+      "industry": "Chemicals",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "UBL",
+      "companyName": "United Breweries Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "UNITDSPR",
+      "companyName": "United Spirits Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "VMM",
+      "companyName": "Vishal Mega Mart Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "VOLTAS",
+      "companyName": "Voltas Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "WAAREEENER",
+      "companyName": "Waaree Energies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "YESBANK",
+      "companyName": "Yes Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Midcap 150",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ACC",
+      "companyName": "ACC Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ACMESOLAR",
+      "companyName": "ACME Solar Holdings Ltd.",
+      "industry": "Power",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AWL",
+      "companyName": "AWL Agri Business Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AADHARHFC",
+      "companyName": "Aadhar Housing Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AARTIIND",
+      "companyName": "Aarti Industries Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AAVAS",
+      "companyName": "Aavas Financiers Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ACE",
+      "companyName": "Action Construction Equipment Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ACUTAAS",
+      "companyName": "Acutaas Chemicals Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ABREL",
+      "companyName": "Aditya Birla Real Estate Ltd.",
+      "industry": "Realty",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ABSLAMC",
+      "companyName": "Aditya Birla Sun Life AMC Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CPPLUS",
+      "companyName": "Aditya Infotech Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AEGISLOG",
+      "companyName": "Aegis Logistics Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AEGISVOPAK",
+      "companyName": "Aegis Vopak Terminals Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AETHER",
+      "companyName": "Aether Industries Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AFCONS",
+      "companyName": "Afcons Infrastructure Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AFFLE",
+      "companyName": "Affle 3i Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ABDL",
+      "companyName": "Allied Blenders and Distillers Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ARE&M",
+      "companyName": "Amara Raja Energy & Mobility Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AMBER",
+      "companyName": "Amber Enterprises India Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "companyName": "Anand Rathi Wealth Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ANANTRAJ",
+      "companyName": "Anant Raj Ltd.",
+      "industry": "Realty",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ANGELONE",
+      "companyName": "Angel One Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ANURAS",
+      "companyName": "Anupam Rasayan India Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "APOLLOTYRE",
+      "companyName": "Apollo Tyres Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "APTUS",
+      "companyName": "Aptus Value Housing Finance India Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ASAHIINDIA",
+      "companyName": "Asahi India Glass Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ATHERENERG",
+      "companyName": "Ather Energy Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ATUL",
+      "companyName": "Atul Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AVANTIFEED",
+      "companyName": "Avanti Feeds Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AZAD",
+      "companyName": "Azad Engineering Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BEML",
+      "companyName": "BEML Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BLS",
+      "companyName": "BLS International Services Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BAGMANE",
+      "companyName": "Bagmane Prime Office REIT",
+      "industry": "Realty",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BALRAMCHIN",
+      "companyName": "Balrampur Chini Mills Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "companyName": "Bandhan Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BATAINDIA",
+      "companyName": "Bata India Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BELRISE",
+      "companyName": "Belrise Industries Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BHARATCOAL",
+      "companyName": "Bharat Coking Coal Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BSOFT",
+      "companyName": "Birlasoft Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BBOX",
+      "companyName": "Black Box Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "FIRSTCRY",
+      "companyName": "Brainbees Solutions Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BRIGADE",
+      "companyName": "Brigade Enterprises Ltd.",
+      "industry": "Realty",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BIRET",
+      "companyName": "Brookfield India Real Estate Trust",
+      "industry": "Realty",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CCL",
+      "companyName": "CCL Products (I) Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CESC",
+      "companyName": "CESC Ltd.",
+      "industry": "Power",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CIEINDIA",
+      "companyName": "CIE Automotive India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CANFINHOME",
+      "companyName": "Can Fin Homes Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CANHLIFE",
+      "companyName": "Canara HSBC Life Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CAPLIPOINT",
+      "companyName": "Caplin Point Laboratories Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CGCL",
+      "companyName": "Capri Global Capital Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CARBORUNIV",
+      "companyName": "Carborundum Universal Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CARTRADE",
+      "companyName": "Cartrade Tech Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CASTROLIND",
+      "companyName": "Castrol India Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CEATLTD",
+      "companyName": "Ceat Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CEMPRO",
+      "companyName": "Cemindia Projects Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CENTRALBK",
+      "companyName": "Central Bank of India",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CDSL",
+      "companyName": "Central Depository Services (India) Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CMPDI",
+      "companyName": "Central Mine Planning & Design Institute Ltd.",
+      "industry": "Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CHAMBLFERT",
+      "companyName": "Chambal Fertilizers & Chemicals Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CHENNPETRO",
+      "companyName": "Chennai Petroleum Corporation Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CHOICEIN",
+      "companyName": "Choice International Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CHOLAHLDNG",
+      "companyName": "Cholamandalam Financial Holdings Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CUB",
+      "companyName": "City Union Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CLEANMAX",
+      "companyName": "Clean Max Enviro Energy Solutions Ltd.",
+      "industry": "Power",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CLEAN",
+      "companyName": "Clean Science and Technology Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "COHANCE",
+      "companyName": "Cohance Lifesciences Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CAMS",
+      "companyName": "Computer Age Management Services Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CONCORDBIO",
+      "companyName": "Concord Biotech Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CRAFTSMAN",
+      "companyName": "Craftsman Automation Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CREDITACC",
+      "companyName": "CreditAccess Grameen Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CROMPTON",
+      "companyName": "Crompton Greaves Consumer Electricals Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CUPID",
+      "companyName": "Cupid Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CYIENT",
+      "companyName": "Cyient Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DOMS",
+      "companyName": "DOMS Industries Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "companyName": "Data Patterns (India) Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DEEPAKFERT",
+      "companyName": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "companyName": "Deepak Nitrite Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DELHIVERY",
+      "companyName": "Delhivery Ltd.",
+      "industry": "Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DEVYANI",
+      "companyName": "Devyani International Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LALPATHLAB",
+      "companyName": "Dr. Lal Path Labs Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "EIDPARRY",
+      "companyName": "E.I.D. Parry (India) Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "EIHOTEL",
+      "companyName": "EIH Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ELECON",
+      "companyName": "Elecon Engineering Co. Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ELGIEQUIP",
+      "companyName": "Elgi Equipments Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "EMAMILTD",
+      "companyName": "Emami Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "EMCURE",
+      "companyName": "Emcure Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "EMMVEE",
+      "companyName": "Emmvee Photovoltaic Power Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "companyName": "Engineers India Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "FINCABLES",
+      "companyName": "Finolex Cables Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "FSL",
+      "companyName": "Firstsource Solutions Ltd.",
+      "industry": "Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "FIVESTAR",
+      "companyName": "Five-Star Business Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "FORCEMOT",
+      "companyName": "Force Motors Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "FRACTAL",
+      "companyName": "Fractal Analytics Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GABRIEL",
+      "companyName": "Gabriel India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GALLANTT",
+      "companyName": "Gallantt Ispat Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GRSE",
+      "companyName": "Garden Reach Shipbuilders & Engineers Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GILLETTE",
+      "companyName": "Gillette India Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GLAND",
+      "companyName": "Gland Pharma Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GPIL",
+      "companyName": "Godawari Power & Ispat Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GRANULES",
+      "companyName": "Granules India Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GRAPHITE",
+      "companyName": "Graphite India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GRAVITA",
+      "companyName": "Gravita India Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GESHIP",
+      "companyName": "Great Eastern Shipping Co. Ltd.",
+      "industry": "Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GMDCLTD",
+      "companyName": "Gujarat Mineral Development Corporation Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HBLENGINE",
+      "companyName": "HBL Engineering Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HEGAM",
+      "companyName": "HEG Advanced Materials Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HFCL",
+      "companyName": "HFCL Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HSCL",
+      "companyName": "Himadri Speciality Chemical Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HOMEFIRST",
+      "companyName": "Home First Finance Company India Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HONASA",
+      "companyName": "Honasa Consumer Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HONAUT",
+      "companyName": "Honeywell Automation India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IDBI",
+      "companyName": "IDBI Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IFCI",
+      "companyName": "IFCI Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IIFL",
+      "companyName": "IIFL Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INOXINDIA",
+      "companyName": "INOX India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IRB",
+      "companyName": "IRB Infrastructure Developers Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IRCON",
+      "companyName": "IRCON International Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ITI",
+      "companyName": "ITI Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INDIACEM",
+      "companyName": "India Cements Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INDIAMART",
+      "companyName": "Indiamart Intermesh Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IEX",
+      "companyName": "Indian Energy Exchange Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IGL",
+      "companyName": "Indraprastha Gas Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INOXWIND",
+      "companyName": "Inox Wind Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INTELLECT",
+      "companyName": "Intellect Design Arena Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IGIL",
+      "companyName": "International Gemological Institute Ltd.",
+      "industry": "Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IKS",
+      "companyName": "Inventurus Knowledge Solutions Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JBMA",
+      "companyName": "JBM Auto Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JKTYRE",
+      "companyName": "JK Tyre & Industries Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JMFINANCIL",
+      "companyName": "JM Financial Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JSWCEMENT",
+      "companyName": "JSW Cement Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JAINREC",
+      "companyName": "Jain Resource Recycling Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JPPOWER",
+      "companyName": "Jaiprakash Power Ventures Ltd.",
+      "industry": "Power",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "J&KBANK",
+      "companyName": "Jammu & Kashmir Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JINDALSAW",
+      "companyName": "Jindal Saw Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JUBLINGREA",
+      "companyName": "Jubilant Ingrevia Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JWL",
+      "companyName": "Jupiter Wagons Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JYOTICNC",
+      "companyName": "Jyoti CNC Automation Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KPITTECH",
+      "companyName": "KPIT Technologies Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KSB",
+      "companyName": "KSB Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KAJARIACER",
+      "companyName": "Kajaria Ceramics Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KPIL",
+      "companyName": "Kalpataru Projects International Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "companyName": "Karur Vysya Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KAYNES",
+      "companyName": "Kaynes Technology India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KEC",
+      "companyName": "Kec International Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KFINTECH",
+      "companyName": "Kfin Technologies Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KIRLOSBROS",
+      "companyName": "Kirloskar Brothers Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KIRLOSENG",
+      "companyName": "Kirloskar Oil Eng Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KIMS",
+      "companyName": "Krishna Institute of Medical Sciences Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LTFOODS",
+      "companyName": "LT Foods Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LEMONTREE",
+      "companyName": "Lemon Tree Hotels Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MMTC",
+      "companyName": "MMTC Ltd.",
+      "industry": "Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MTARTECH",
+      "companyName": "MTAR Technologies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MGL",
+      "companyName": "Mahanagar Gas Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "companyName": "Manappuram Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MRPL",
+      "companyName": "Mangalore Refinery & Petrochemicals Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MINDACORP",
+      "companyName": "Minda Corporation Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MSUMI",
+      "companyName": "Motherson Sumi Wiring India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NATCOPHARM",
+      "companyName": "NATCO Pharma Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NBCC",
+      "companyName": "NBCC (India) Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NCC",
+      "companyName": "NCC Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NSLNISP",
+      "companyName": "NMDC Steel Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NAVA",
+      "companyName": "Nava Ltd.",
+      "industry": "Power",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "companyName": "Navin Fluorine International Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NETWEB",
+      "companyName": "Netweb Technologies India Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NEULANDLAB",
+      "companyName": "Neuland Laboratories Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NUVAMA",
+      "companyName": "Nuvama Wealth Management Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NUVOCO",
+      "companyName": "Nuvoco Vistas Corporation Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "OLAELEC",
+      "companyName": "Ola Electric Mobility Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "OLECTRA",
+      "companyName": "Olectra Greentech Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ONESOURCE",
+      "companyName": "Onesource Specialty Pharma Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PCBL",
+      "companyName": "PCBL Chemical Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PGEL",
+      "companyName": "PG Electroplast Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PNBHOUSING",
+      "companyName": "PNB Housing Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PTCIL",
+      "companyName": "PTC Industries Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PVRINOX",
+      "companyName": "PVR INOX Ltd.",
+      "industry": "Media Entertainment & Publication",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PARADEEP",
+      "companyName": "Paradeep Phosphates Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PWL",
+      "companyName": "Physicswallah Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PINELABS",
+      "companyName": "Pine Labs Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PPLPHARMA",
+      "companyName": "Piramal Pharma Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "POLYMED",
+      "companyName": "Poly Medicure Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "POONAWALLA",
+      "companyName": "Poonawalla Fincorp Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PFOCUS",
+      "companyName": "Prime Focus Ltd.",
+      "industry": "Media Entertainment & Publication",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PRIVISCL",
+      "companyName": "Privi Speciality Chemicals Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RRKABEL",
+      "companyName": "R R Kabel Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RBLBANK",
+      "companyName": "RBL Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RHIM",
+      "companyName": "RHI MAGNESITA INDIA LTD.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RITES",
+      "companyName": "RITES Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RAILTEL",
+      "companyName": "Railtel Corporation Of India Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RAINBOW",
+      "companyName": "Rainbow Childrens Medicare Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RKFORGE",
+      "companyName": "Ramkrishna Forgings Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "REDINGTON",
+      "companyName": "Redington Ltd.",
+      "industry": "Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RPOWER",
+      "companyName": "Reliance Power Ltd.",
+      "industry": "Power",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RUBICON",
+      "companyName": "Rubicon Research Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SJVN",
+      "companyName": "SJVN Ltd.",
+      "industry": "Power",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SHRIPISTON",
+      "companyName": "SPR Auto Technologies Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SAGILITY",
+      "companyName": "Sagility Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SAILIFE",
+      "companyName": "Sai Life Sciences Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SAMMAANCAP",
+      "companyName": "Sammaan Capital Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SANSERA",
+      "companyName": "Sansera Engineering Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SARDAEN",
+      "companyName": "Sarda Energy and Minerals Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SCHNEIDER",
+      "companyName": "Schneider Electric Infrastructure Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SCI",
+      "companyName": "Shipping Corporation of India Ltd.",
+      "industry": "Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SHYAMMETL",
+      "companyName": "Shyam Metalics and Energy Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SIGNATURE",
+      "companyName": "Signatureglobal (India) Ltd.",
+      "industry": "Realty",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SOBHA",
+      "companyName": "Sobha Ltd.",
+      "industry": "Realty",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SONACOMS",
+      "companyName": "Sona BLW Precision Forgings Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "STARHEALTH",
+      "companyName": "Star Health and Allied Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "STLTECH",
+      "companyName": "Sterlite Technologies Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SUMICHEM",
+      "companyName": "Sumitomo Chemical India Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SUNTV",
+      "companyName": "Sun TV Network Ltd.",
+      "industry": "Media Entertainment & Publication",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SWANCORP",
+      "companyName": "Swan Corp Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SYNGENE",
+      "companyName": "Syngene International Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SYRMA",
+      "companyName": "Syrma SGS Technology Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TBOTEK",
+      "companyName": "TBO Tek Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "companyName": "TD Power Systems Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TATACHEM",
+      "companyName": "Tata Chemicals Ltd.",
+      "industry": "Chemicals",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TATAELXSI",
+      "companyName": "Tata Elxsi Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TATATECH",
+      "companyName": "Tata Technologies Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TTML",
+      "companyName": "Tata Teleservices (Maharashtra) Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TECHNOE",
+      "companyName": "Techno Electric & Engineering Company Ltd.",
+      "industry": "Construction",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TEGA",
+      "companyName": "Tega Industries Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TEJASNET",
+      "companyName": "Tejas Networks Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TENNIND",
+      "companyName": "Tenneco Clean Air India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "THANGAMAYL",
+      "companyName": "Thangamayil Jewellery Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NIACL",
+      "companyName": "The New India Assurance Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RAMCOCEM",
+      "companyName": "The Ramco Cements Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TIMKEN",
+      "companyName": "Timken India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TITAGARH",
+      "companyName": "Titagarh Rail Systems Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TARIL",
+      "companyName": "Transformers And Rectifiers (India) Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TRIDENT",
+      "companyName": "Trident Ltd.",
+      "industry": "Textiles",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TRITURBINE",
+      "companyName": "Triveni Turbine Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "UCOBANK",
+      "companyName": "UCO Bank",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "UTIAMC",
+      "companyName": "UTI Asset Management Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "URBANCO",
+      "companyName": "Urban Company Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "USHAMART",
+      "companyName": "Usha Martin Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "VTL",
+      "companyName": "Vardhman Textiles Ltd.",
+      "industry": "Textiles",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "VISL",
+      "companyName": "Vedanta Iron and Steel Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "VOGL",
+      "companyName": "Vedanta Oil and Gas Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "VEDPOWER",
+      "companyName": "Vedanta Power Ltd.",
+      "industry": "Power",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "VIJAYA",
+      "companyName": "Vijaya Diagnostic Centre Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "WELCORP",
+      "companyName": "Welspun Corp Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "WELSPUNLIV",
+      "companyName": "Welspun Living Ltd.",
+      "industry": "Textiles",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "WHIRLPOOL",
+      "companyName": "Whirlpool of India Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "WOCKPHARMA",
+      "companyName": "Wockhardt Ltd.",
+      "industry": "Healthcare",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ZFCVINDIA",
+      "companyName": "ZF Commercial Vehicle Control Systems India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ZEEL",
+      "companyName": "Zee Entertainment Enterprises Ltd.",
+      "industry": "Media Entertainment & Publication",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ZENTEC",
+      "companyName": "Zen Technologies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ZENSARTECH",
+      "companyName": "Zensar Technolgies Ltd.",
+      "industry": "Information Technology",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ZYDUSWELL",
+      "companyName": "Zydus Wellness Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ECLERX",
+      "companyName": "eClerx Services Ltd.",
+      "industry": "Services",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AXISCADES",
+      "companyName": "AXISCADES Technologies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "AARTIPHARM",
+      "companyName": "Aarti Pharmalabs Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ABFRL",
+      "companyName": "Aditya Birla Fashion and Retail Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ABLBL",
+      "companyName": "Aditya Birla Lifestyle Brands Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "AVL",
+      "companyName": "Aditya Vision Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ADVENZYMES",
+      "companyName": "Advanced Enzyme Tech Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "AEQUS",
+      "companyName": "Aequs Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "AEROFLEX",
+      "companyName": "Aeroflex Industries Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "AKUMS",
+      "companyName": "Akums Drugs and Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ALKYLAMINE",
+      "companyName": "Alkyl Amines Chemicals Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "AMAGI",
+      "companyName": "Amagi Media Labs Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "APOLLO",
+      "companyName": "Apollo Micro Systems Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ACI",
+      "companyName": "Archean Chemical Industries Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ARVINDFASN",
+      "companyName": "Arvind Fashions Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ARVIND",
+      "companyName": "Arvind Ltd.",
+      "industry": "Textiles",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ASHAPURMIN",
+      "companyName": "Ashapura Minechem Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ASHOKA",
+      "companyName": "Ashoka Buildcon Ltd.",
+      "industry": "Construction",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ASTRAMICRO",
+      "companyName": "Astra Microwave Products Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ATLANTAELE",
+      "companyName": "Atlanta Electricals Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "AURIONPRO",
+      "companyName": "Aurionpro Solution Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "AVALON",
+      "companyName": "Avalon Technologies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "BAJAJCON",
+      "companyName": "Bajaj Consumer Care Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "BALAMINES",
+      "companyName": "Balaji Amines Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "BALUFORGE",
+      "companyName": "Balu Forge Industries Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "BANCOINDIA",
+      "companyName": "Banco Products (India) Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "BIRLACORPN",
+      "companyName": "Birla Corporation Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "BLACKBUCK",
+      "companyName": "Blackbuck Ltd.",
+      "industry": "Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "BLUEJET",
+      "companyName": "Blue Jet Healthcare Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "BLUESTONE",
+      "companyName": "BlueStone Jewellery and Lifestyle Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "BORORENEW",
+      "companyName": "Borosil Renewables Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MAPMYINDIA",
+      "companyName": "C.E. Info Systems Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CMRGREEN",
+      "companyName": "CMR Green Technologies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CMSINFO",
+      "companyName": "CMS Info Systems Ltd.",
+      "industry": "Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CSBBANK",
+      "companyName": "CSB Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CAMPUS",
+      "companyName": "Campus Activewear Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CRAMC",
+      "companyName": "Canara Robeco Asset Management Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CAPILLARY",
+      "companyName": "Capillary Technologies India Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CEIGALL",
+      "companyName": "Ceigall India Ltd.",
+      "industry": "Construction",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CELLO",
+      "companyName": "Cello World Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CENTUM",
+      "companyName": "Centum Electronics Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CERA",
+      "companyName": "Cera Sanitaryware Ltd",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "CHALET",
+      "companyName": "Chalet Hotels Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "DCBBANK",
+      "companyName": "DCB Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "DATAMATICS",
+      "companyName": "Datamatics Global Services Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "DIACABS",
+      "companyName": "Diamond Power Infrastructure Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "DBL",
+      "companyName": "Dilip Buildcon Ltd.",
+      "industry": "Construction",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "DYNAMATECH",
+      "companyName": "Dynamatic Technologies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "E2E",
+      "companyName": "E2E NETWORKS Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "EPL",
+      "companyName": "EPL Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "EDELWEISS",
+      "companyName": "Edelweiss Financial Services Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "EMIL",
+      "companyName": "Electronics Mart India Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ELECTCAST",
+      "companyName": "Electrosteel Castings Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ELLEN",
+      "companyName": "Ellenbarrie Industrial Gases Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "EMBDL",
+      "companyName": "Embassy Developments Ltd.",
+      "industry": "Realty",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ENTERO",
+      "companyName": "Entero Healthcare Solutions Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "EIEL",
+      "companyName": "Enviro Infra Engineers Ltd.",
+      "industry": "Utilities",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "EQUITASBNK",
+      "companyName": "Equitas Small Finance Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ERIS",
+      "companyName": "Eris Lifesciences Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "FEDFINA",
+      "companyName": "Fedbank Financial Services Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "FIEMIND",
+      "companyName": "Fiem Industries Ltd",
+      "industry": "Automobile and Auto Components",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "FINPIPE",
+      "companyName": "Finolex Industries Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "UTLSOLAR",
+      "companyName": "Fujiyama Power Systems Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GMRP&UI",
+      "companyName": "GMR Power and Urban Infra Ltd.",
+      "industry": "Power",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "EBGNG",
+      "companyName": "GNG Electronics Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GRWRHITECH",
+      "companyName": "Garware Hi-Tech Films Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GENUSPOWER",
+      "companyName": "Genus Power Infrastructures Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GODREJAGRO",
+      "companyName": "Godrej Agrovet Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GOKEX",
+      "companyName": "Gokaldas Exports Ltd.",
+      "industry": "Textiles",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GOKULAGRO",
+      "companyName": "Gokul Agro Resources Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GOLDIAM",
+      "companyName": "Goldiam International Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GREAVESCOT",
+      "companyName": "Greaves Cotton Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GRINDWELL",
+      "companyName": "Grindwell Norton Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GUJALKALI",
+      "companyName": "Gujarat Alkalies & Chemicals Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GAEL",
+      "companyName": "Gujarat Ambuja Exports Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GNFC",
+      "companyName": "Gujarat Narmada Valley Fertilizers and Chemicals Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GPPL",
+      "companyName": "Gujarat Pipavav Port Ltd.",
+      "industry": "Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "GSFC",
+      "companyName": "Gujarat State Fertilizers & Chemicals Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "HGINFRA",
+      "companyName": "H.G. Infra Engineering Ltd.",
+      "industry": "Construction",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "HAPPSTMNDS",
+      "companyName": "Happiest Minds Technologies Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "HAPPYFORGE",
+      "companyName": "Happy Forgings Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "HCG",
+      "companyName": "Healthcare Global Enterprises Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "HERITGFOOD",
+      "companyName": "Heritage Foods Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "HCC",
+      "companyName": "Hindustan Construction Co. Ltd.",
+      "industry": "Construction",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "IFBIND",
+      "companyName": "IFB Industries Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "IIFLCAPS",
+      "companyName": "IIFL Capital Services Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "INDGN",
+      "companyName": "Indegene Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "INDIAGLYCO",
+      "companyName": "India Glycols Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "IMFA",
+      "companyName": "Indian Metals & Ferro Alloys Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "INDIGOPNTS",
+      "companyName": "Indigo Paints Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ICIL",
+      "companyName": "Indo Count Industries Ltd.",
+      "industry": "Textiles",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "IONEXCHANG",
+      "companyName": "Ion Exchange (India) Ltd.",
+      "industry": "Utilities",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "JAIBALAJI",
+      "companyName": "JAI BALAJI INDUSTRIES Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "JKPAPER",
+      "companyName": "JK Paper Ltd.",
+      "industry": "Forest Materials",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "JAMNAAUTO",
+      "companyName": "Jamna Auto Industries Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "JSFB",
+      "companyName": "Jana Small Finance Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "JAYNECOIND",
+      "companyName": "Jayaswal Neco Industries Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "JSLL",
+      "companyName": "Jeena Sikho Lifecare Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "JUBLPHARMA",
+      "companyName": "Jubilant Pharmova Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "JUSTDIAL",
+      "companyName": "Justdial Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "JYOTHYLAB",
+      "companyName": "Jyothy Labs Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KNRCON",
+      "companyName": "KNR Constructions Ltd.",
+      "industry": "Construction",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KPIGREEN",
+      "companyName": "KPI Green Energy Ltd.",
+      "industry": "Power",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KRBL",
+      "companyName": "KRBL Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KRN",
+      "companyName": "KRN HEAT EXCHANGER AND REFRIGERATION Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KANSAINER",
+      "companyName": "Kansai Nerolac Paints Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KTKBANK",
+      "companyName": "Karnataka Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KSCL",
+      "companyName": "Kaveri Seed Company Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KIRLPNU",
+      "companyName": "Kirloskar Pneumatic Company Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KITEX",
+      "companyName": "Kitex Garments Ltd.",
+      "industry": "Textiles",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KMEW",
+      "companyName": "Knowledge Marine & Engineering Works Ltd.",
+      "industry": "Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KWIL",
+      "companyName": "Kwality Wall's (India) Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "LATENTVIEW",
+      "companyName": "Latent View Analytics Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "LXCHEM",
+      "companyName": "Laxmi Organic Industries Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "IXIGO",
+      "companyName": "Le Travenues Technology Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "THELEELA",
+      "companyName": "Leela Palaces Hotels & Resorts Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "LLOYDSENGG",
+      "companyName": "Lloyds Engineering Works Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "LLOYDSENT",
+      "companyName": "Lloyds Enterprises Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "LUMAXTECH",
+      "companyName": "Lumax Auto Technologies Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "LUMAXIND",
+      "companyName": "Lumax Industries Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MOIL",
+      "companyName": "MOIL Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MSTCLTD",
+      "companyName": "MSTC Ltd.",
+      "industry": "Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MBAPL",
+      "companyName": "Madhya Bharat Agro Products Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MANORAMA",
+      "companyName": "Manorama Industries Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MARKSANS",
+      "companyName": "Marksans Pharma Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MASTEK",
+      "companyName": "Mastek Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MEDPLUS",
+      "companyName": "Medplus Health Services Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "METROPOLIS",
+      "companyName": "Metropolis Healthcare Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MIDHANI",
+      "companyName": "Mishra Dhatu Nigam Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "BECTORFOOD",
+      "companyName": "Mrs. Bectors Food Specialities Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "NEOGEN",
+      "companyName": "NEOGEN CHEMICALS LTD.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "NFL",
+      "companyName": "National Fertilizers Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "NAZARA",
+      "companyName": "Nazara Technologies Ltd.",
+      "industry": "Media Entertainment & Publication",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "NEPHROPLUS",
+      "companyName": "Nephrocare Health Services Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "NETWORK18",
+      "companyName": "Network18 Media & Investments Ltd.",
+      "industry": "Media Entertainment & Publication",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "NEWGEN",
+      "companyName": "Newgen Software Technologies Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "NIVABUPA",
+      "companyName": "Niva Bupa Health Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "NORTHARC",
+      "companyName": "Northern Arc Capital Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "OMNI",
+      "companyName": "Omnitech Engineering Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "KISSHT",
+      "companyName": "OnEMI Technology Solutions Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "OSWALPUMPS",
+      "companyName": "Oswal Pumps Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PNGJL",
+      "companyName": "P N Gadgil Jewellers Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PCJEWELLER",
+      "companyName": "PC Jeweller Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PDSL",
+      "companyName": "PDS Ltd.",
+      "industry": "Textiles",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PNCINFRA",
+      "companyName": "PNC Infratech Ltd.",
+      "industry": "Construction",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PTC",
+      "companyName": "PTC India Ltd.",
+      "industry": "Power",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PAISALO",
+      "companyName": "Paisalo Digital Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PARAS",
+      "companyName": "Paras Defence and Space Technologies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PARKHOSPS",
+      "companyName": "Park Medi World Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PGIL",
+      "companyName": "Pearl Global Industries Ltd.",
+      "industry": "Textiles",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PFIZER",
+      "companyName": "Pfizer Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PICCADIL",
+      "companyName": "Piccadily Agro Industries Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "POWERMECH",
+      "companyName": "Power Mech Projects Ltd.",
+      "industry": "Construction",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "POWERICA",
+      "companyName": "Powerica Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PRAJIND",
+      "companyName": "Praj Industries Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PRECWIRE",
+      "companyName": "Precision Wires India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PRICOLLTD",
+      "companyName": "Pricol Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PGHL",
+      "companyName": "Procter & Gamble Health Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "PURVA",
+      "companyName": "Puravankara Ltd.",
+      "industry": "Realty",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "QPOWER",
+      "companyName": "QUALITY POWER ELECTRICAL EQUIPMENTS Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "QUESS",
+      "companyName": "Quess Corp Ltd.",
+      "industry": "Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RAIN",
+      "companyName": "Rain Industries Ltd",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RALLIS",
+      "companyName": "Rallis India Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RCF",
+      "companyName": "Rashtriya Chemicals & Fertilizers Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RATEGAIN",
+      "companyName": "Rategain Travel Technologies Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RATNAMANI",
+      "companyName": "Ratnamani Metals & Tubes Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RTNPOWER",
+      "companyName": "RattanIndia Power Ltd.",
+      "industry": "Power",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RAYMONDLSL",
+      "companyName": "Raymond Lifestyle Ltd.",
+      "industry": "Textiles",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "REFEX",
+      "companyName": "Refex Industries Ltd.",
+      "industry": "Utilities",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RELAXO",
+      "companyName": "Relaxo Footwears Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RELIGARE",
+      "companyName": "Religare Enterprises Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RESPONIND",
+      "companyName": "Responsive Industries Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RBA",
+      "companyName": "Restaurant Brands Asia Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ROUTE",
+      "companyName": "Route Mobile Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SJS",
+      "companyName": "S.J.S. Enterprises Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SBFC",
+      "companyName": "SBFC Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SEDEMAC",
+      "companyName": "SEDEMAC Mechatronics Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SGMART",
+      "companyName": "SG Mart Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SIGMAADV",
+      "companyName": "SIGMA ADVANCED SYSTEMS LTD.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SKYGOLD",
+      "companyName": "SKY GOLD AND DIAMONDS Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SMLMAH",
+      "companyName": "SML Mahindra Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "LOTUSDEV",
+      "companyName": "SRI LOTUS DEVELOPERS AND REALTY Ltd.",
+      "industry": "Realty",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SAFARI",
+      "companyName": "Safari Industries (India) Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SAMHI",
+      "companyName": "Samhi Hotels Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SANDUMA",
+      "companyName": "Sandur Manganese & Iron Ores Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SAPPHIRE",
+      "companyName": "Sapphire Foods India Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SAREGAMA",
+      "companyName": "Saregama India Ltd",
+      "industry": "Media Entertainment & Publication",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SENCO",
+      "companyName": "Senco Gold Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SENORES",
+      "companyName": "Senores Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SHADOWFAX",
+      "companyName": "Shadowfax Technologies Ltd.",
+      "industry": "Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SHAILY",
+      "companyName": "Shaily Engineering Plastics Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SHAKTIPUMP",
+      "companyName": "Shakti Pumps (India) Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SHARDACROP",
+      "companyName": "Sharda Cropchem Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SHAREINDIA",
+      "companyName": "Share India Securities Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SFL",
+      "companyName": "Sheela Foam Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SHILCTECH",
+      "companyName": "Shilchar Technologies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SHILPAMED",
+      "companyName": "Shilpa Medicare Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "RENUKA",
+      "companyName": "Shree Renuka Sugars Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SHREEJISPG",
+      "companyName": "Shreeji Shipping Global Ltd.",
+      "industry": "Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SKIPPER",
+      "companyName": "Skipper Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SONATSOFTW",
+      "companyName": "Sonata Software Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SOUTHBANK",
+      "companyName": "South Indian Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SWSOLAR",
+      "companyName": "Sterling and Wilson Renewable Energy Ltd.",
+      "industry": "Construction",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "STAR",
+      "companyName": "Strides Pharma Science Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "STYLAMIND",
+      "companyName": "Stylam Industries Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SUBROS",
+      "companyName": "Subros Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SUDARSCHEM",
+      "companyName": "Sudarshan Chemical Industries Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SUDEEPPHRM",
+      "companyName": "Sudeep Pharma Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SPARC",
+      "companyName": "Sun Pharma Advanced Research Company Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SUNDRMFAST",
+      "companyName": "Sundram Fasteners Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SUNFLAG",
+      "companyName": "Sunflag Iron & Steel Company Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SUNTECK",
+      "companyName": "Sunteck Realty Ltd.",
+      "industry": "Realty",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SPLPETRO",
+      "companyName": "Supreme Petrochem Ltd.",
+      "industry": "Chemicals",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SUPRIYA",
+      "companyName": "Supriya Lifescience Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SURYAROSNI",
+      "companyName": "Surya Roshni Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "SUVEN",
+      "companyName": "Suven Life Sciences Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TARC",
+      "companyName": "TARC Ltd.",
+      "industry": "Realty",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TTKPRESTIG",
+      "companyName": "TTK Prestige Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TVSSCS",
+      "companyName": "TVS Supply Chain Solutions Ltd.",
+      "industry": "Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TMB",
+      "companyName": "Tamilnad Mercantile Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TANLA",
+      "companyName": "Tanla Platforms Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TEXRAIL",
+      "companyName": "Texmaco Rail & Eng. Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "THOMASCOOK",
+      "companyName": "Thomas Cook (India) Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "THYROCARE",
+      "companyName": "Thyrocare Technologies Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TI",
+      "companyName": "Tilaknagar Industries Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TIMETECHNO",
+      "companyName": "Time Technoplast Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TIMEX",
+      "companyName": "Timex Group India Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TIPSMUSIC",
+      "companyName": "Tips Music Ltd.",
+      "industry": "Media Entertainment & Publication",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "TRANSRAILL",
+      "companyName": "Transrail Lighting Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "companyName": "Ujjivan Small Finance Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "UNIMECH",
+      "companyName": "Unimech Aerospace and Manufacturing Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "VGUARD",
+      "companyName": "V-Guard Industries Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "VMART",
+      "companyName": "V-Mart Retail Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "VIPIND",
+      "companyName": "V.I.P. Industries Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "V2RETAIL",
+      "companyName": "V2 Retail Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "DBREALTY",
+      "companyName": "VALOR ESTATE Ltd.",
+      "industry": "Realty",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "WABAG",
+      "companyName": "Va Tech Wabag Ltd.",
+      "industry": "Utilities",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "VAIBHAVGBL",
+      "companyName": "Vaibhav Global Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MANYAVAR",
+      "companyName": "Vedant Fashions Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "VESUVIUS",
+      "companyName": "Vesuvius India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "VIKRAMSOLR",
+      "companyName": "Vikram Solar Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "VIYASH",
+      "companyName": "Viyash Scientific Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "VOLTAMP",
+      "companyName": "Voltamp Transformers Ltd",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "WAAREERTL",
+      "companyName": "Waaree Renewable Technologies Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "WAKEFIT",
+      "companyName": "Wakefit Innovations Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "WEWORK",
+      "companyName": "WeWork India Management Ltd.",
+      "industry": "Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "WEBELSOLAR",
+      "companyName": "Websol Energy System Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "WELENT",
+      "companyName": "Welspun Enterprises Ltd.",
+      "industry": "Construction",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "WESTLIFE",
+      "companyName": "Westlife Foodworld Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "YATHARTH",
+      "companyName": "Yatharth Hospital & Trauma Care Services Ltd.",
+      "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ZAGGLE",
+      "companyName": "Zaggle Prepaid Ocean Services Ltd.",
+      "industry": "Information Technology",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "ABB",
+      "companyName": "ABB India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "companyName": "Adani Energy Solutions Ltd.",
+      "industry": "Power",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ADANIENT",
+      "companyName": "Adani Enterprises Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "companyName": "Adani Green Energy Ltd.",
+      "industry": "Power",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "companyName": "Adani Ports and Special Economic Zone Ltd.",
+      "industry": "Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "companyName": "Adani Power Ltd.",
+      "industry": "Power",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "companyName": "Ambuja Cements Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "companyName": "Apollo Hospitals Enterprise Ltd.",
+      "industry": "Healthcare",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "companyName": "Asian Paints Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DMART",
+      "companyName": "Avenue Supermarts Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "AXISBANK",
+      "companyName": "Axis Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BSE",
+      "companyName": "BSE Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "companyName": "Bajaj Auto Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "companyName": "Bajaj Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "companyName": "Bajaj Finserv Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "companyName": "Bajaj Holdings & Investment Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BANKBARODA",
+      "companyName": "Bank of Baroda",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BEL",
+      "companyName": "Bharat Electronics Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BPCL",
+      "companyName": "Bharat Petroleum Corporation Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "companyName": "Bharti Airtel Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "companyName": "Bosch Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "BRITANNIA",
+      "companyName": "Britannia Industries Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CGPOWER",
+      "companyName": "CG Power and Industrial Solutions Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CANBK",
+      "companyName": "Canara Bank",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "companyName": "Cholamandalam Investment and Finance Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CIPLA",
+      "companyName": "Cipla Ltd.",
+      "industry": "Healthcare",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "COALINDIA",
+      "companyName": "Coal India Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "companyName": "Cummins India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DLF",
+      "companyName": "DLF Ltd.",
+      "industry": "Realty",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DIVISLAB",
+      "companyName": "Divi's Laboratories Ltd.",
+      "industry": "Healthcare",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "DRREDDY",
+      "companyName": "Dr. Reddy's Laboratories Ltd.",
+      "industry": "Healthcare",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "EICHERMOT",
+      "companyName": "Eicher Motors Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ETERNAL",
+      "companyName": "Eternal Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GAIL",
+      "companyName": "GAIL (India) Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GODREJCP",
+      "companyName": "Godrej Consumer Products Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "GRASIM",
+      "companyName": "Grasim Industries Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HCLTECH",
+      "companyName": "HCL Technologies Ltd.",
+      "industry": "Information Technology",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HDFCAMC",
+      "companyName": "HDFC Asset Management Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HDFCBANK",
+      "companyName": "HDFC Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "companyName": "HDFC Life Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HINDALCO",
+      "companyName": "Hindalco Industries Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HAL",
+      "companyName": "Hindustan Aeronautics Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "companyName": "Hindustan Unilever Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HINDZINC",
+      "companyName": "Hindustan Zinc Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "POWERINDIA",
+      "companyName": "Hitachi Energy India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "HYUNDAI",
+      "companyName": "Hyundai Motor India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ICICIBANK",
+      "companyName": "ICICI Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ITC",
+      "companyName": "ITC Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IOC",
+      "companyName": "Indian Oil Corporation Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IRFC",
+      "companyName": "Indian Railway Finance Corporation Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INFY",
+      "companyName": "Infosys Ltd.",
+      "industry": "Information Technology",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "INDIGO",
+      "companyName": "InterGlobe Aviation Ltd.",
+      "industry": "Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "companyName": "JSW Steel Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "companyName": "Jindal Steel Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "JIOFIN",
+      "companyName": "Jio Financial Services Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "companyName": "Kotak Mahindra Bank Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LTM",
+      "companyName": "LTM Ltd.",
+      "industry": "Information Technology",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "LT",
+      "companyName": "Larsen & Toubro Ltd.",
+      "industry": "Construction",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "M&M",
+      "companyName": "Mahindra & Mahindra Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MARUTI",
+      "companyName": "Maruti Suzuki India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "companyName": "Max Healthcare Institute Ltd.",
+      "industry": "Healthcare",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MAZDOCK",
+      "companyName": "Mazagoan Dock Shipbuilders Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "companyName": "Muthoot Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NTPC",
+      "companyName": "NTPC Ltd.",
+      "industry": "Power",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "NESTLEIND",
+      "companyName": "Nestle India Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ONGC",
+      "companyName": "Oil & Natural Gas Corporation Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PIDILITIND",
+      "companyName": "Pidilite Industries Ltd.",
+      "industry": "Chemicals",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "POLYCAB",
+      "companyName": "Polycab India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PFC",
+      "companyName": "Power Finance Corporation Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "POWERGRID",
+      "companyName": "Power Grid Corporation of India Ltd.",
+      "industry": "Power",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "PNB",
+      "companyName": "Punjab National Bank",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "RELIANCE",
+      "companyName": "Reliance Industries Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SBILIFE",
+      "companyName": "SBI Life Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "MOTHERSON",
+      "companyName": "Samvardhana Motherson International Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "companyName": "Shriram Finance Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ENRIN",
+      "companyName": "Siemens Energy India Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SIEMENS",
+      "companyName": "Siemens Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SOLARINDS",
+      "companyName": "Solar Industries India Ltd.",
+      "industry": "Chemicals",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SBIN",
+      "companyName": "State Bank of India",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "companyName": "Sun Pharmaceutical Industries Ltd.",
+      "industry": "Healthcare",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "companyName": "TVS Motor Company Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TATACAP",
+      "companyName": "Tata Capital Ltd.",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TCS",
+      "companyName": "Tata Consultancy Services Ltd.",
+      "industry": "Information Technology",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TATACONSUM",
+      "companyName": "Tata Consumer Products Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TMCV",
+      "companyName": "Tata Motors Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TMPV",
+      "companyName": "Tata Motors Passenger Vehicles Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TATAPOWER",
+      "companyName": "Tata Power Co. Ltd.",
+      "industry": "Power",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TATASTEEL",
+      "companyName": "Tata Steel Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TECHM",
+      "companyName": "Tech Mahindra Ltd.",
+      "industry": "Information Technology",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TITAN",
+      "companyName": "Titan Company Ltd.",
+      "industry": "Consumer Durables",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "companyName": "Torrent Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "TRENT",
+      "companyName": "Trent Ltd.",
+      "industry": "Consumer Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "companyName": "UltraTech Cement Ltd.",
+      "industry": "Construction Materials",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "UNIONBANK",
+      "companyName": "Union Bank of India",
+      "industry": "Financial Services",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "VBL",
+      "companyName": "Varun Beverages Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "VAML",
+      "companyName": "Vedanta Aluminium Metal Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "VEDL",
+      "companyName": "Vedanta Ltd.",
+      "industry": "Metals & Mining",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "IDEA",
+      "companyName": "Vodafone Idea Ltd.",
+      "industry": "Telecommunication",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "WIPRO",
+      "companyName": "Wipro Ltd.",
+      "industry": "Information Technology",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "companyName": "Zydus Lifesciences Ltd.",
+      "industry": "Healthcare",
+      "tier": "Largecap 100",
+      "inNifty500": true
+    }
+  ]
+}

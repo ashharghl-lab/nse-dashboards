@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monthly Camarilla S3 Investment Screener — Nifty 500</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">S3</div>
+        <div>
+          <h1>Monthly Camarilla S3 Screener</h1>
+          <div class="brand-sub">
+            <span class="pill-tag amber">S3 Reversal Focus · S4 = Stop-Loss Only <button class="i-btn" data-info="s3focus" type="button" aria-label="Info">i</button></span>
+            <span id="asOfBadge" class="as-of">Loading…</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a class="btn btn-link" href="../camarilla-annual-screener/index.html">Annual Dashboard ↗</a>
+        <a class="btn btn-link" style="background:rgba(20,184,166,0.15);color:#14b8a6;border-color:rgba(20,184,166,0.35)" href="../market-intel-dashboard/index.html">Intel &amp; News ↗</a>
+        <a class="btn btn-link" style="background:rgba(16,185,129,0.15);color:#10b981;border-color:rgba(16,185,129,0.35)" href="../multibagger-camarilla-dashboard/index.html">Multibagger ↗</a>
+        <div class="switcher">
+          <select id="monthSelect" class="select-input" aria-label="Select month"></select>
+          <span id="modeBadge" class="mode-badge live">LIVE</span>
+        </div>
+        <button id="archiveBtn" class="btn btn-secondary" type="button">Archive</button>
+        <button id="exportBtn" class="btn btn-secondary" type="button">Export CSV</button>
+        <button id="infoBtn" class="btn btn-secondary" type="button">Guide</button>
+        <button id="themeBtn" class="btn btn-icon" type="button" title="Toggle theme">☀</button>
+      </div>
+    </header>
+
+    <!-- Primary Navigation Tabs -->
+    <nav class="nav-tabs" aria-label="Dashboard views">
+      <button class="nav-tab" data-tab="checklist" type="button">
+        1. Pre-Move Checklist <span class="tab-count" id="cntChecklist">0</span><span class="i-btn" data-info="tabChecklist" role="button" tabindex="0" aria-label="Info">i</span>
+      </button>
+      <button class="nav-tab" data-tab="approaching" type="button">
+        2. Approaching S3 <span class="tab-count" id="cntApproaching">0</span><span class="i-btn" data-info="tabApproaching" role="button" tabindex="0" aria-label="Info">i</span>
+      </button>
+      <button class="nav-tab active" data-tab="matrix" type="button">
+        3. Tracking Matrix (01–31) <span class="tab-count" id="cntMatrix">0</span><span class="i-btn" data-info="tabMatrix" role="button" tabindex="0" aria-label="Info">i</span>
+      </button>
+      <button class="nav-tab" data-tab="journal" type="button">
+        4. My Journal <span class="tab-count" id="cntJournal">0</span><span class="i-btn" data-info="tabJournal" role="button" tabindex="0" aria-label="Info">i</span>
+      </button>
+    </nav>
+
+    <!-- Live Filter Backtest Strip -->
+    <section class="backtest-bar">
+      <div class="bt-stat"><span class="k">Filtered Stocks <button class="i-btn" data-info="btCount" type="button" aria-label="Info">i</button></span><strong id="btCount">—</strong></div>
+      <div class="bt-stat"><span class="k">Green Light <button class="i-btn" data-info="gateGreen" type="button" aria-label="Info">i</button></span><strong class="emerald" id="btGreen">—</strong></div>
+      <div class="bt-stat"><span class="k">Golden Confluence <button class="i-btn" data-info="confluence" type="button" aria-label="Info">i</button></span><strong class="violet" id="btConf">—</strong></div>
+      <div class="bt-stat"><span class="k">Win Rate <button class="i-btn" data-info="btWin" type="button" aria-label="Info">i</button></span><strong id="btWin">—</strong></div>
+      <div class="bt-stat"><span class="k">Avg Return <button class="i-btn" data-info="btAvg" type="button" aria-label="Info">i</button></span><strong id="btAvg">—</strong></div>
+      <div class="bt-stat"><span class="k">Hit R3 Target <button class="i-btn" data-info="btR3" type="button" aria-label="Info">i</button></span><strong class="amber" id="btR3">—</strong></div>
+      <div class="bt-stat new-chip hidden" id="newChip"></div>
+    </section>
+
+    <!-- Archive Panel -->
+    <section id="archivePanel" class="panel hidden">
+      <div class="panel-head">
+        <div>
+          <h2>Monthly Archive Review</h2>
+          <p class="muted">Completed months are frozen on the 1st of each new month for review.</p>
+        </div>
+        <button id="closeArchiveBtn" class="btn btn-ghost" type="button">Close</button>
+      </div>
+      <div class="table-wrap">
+        <table class="simple-table">
+          <thead>
+            <tr>
+              <th>Month</th><th>Status</th><th>As Of</th>
+              <th class="num">S3 Stocks</th><th class="num">Green</th><th class="num">Confluence</th>
+              <th class="num">Win Rate</th><th class="num">Hit R3</th><th class="num">Avg Return</th><th>Top Stock</th><th></th>
+            </tr>
+          </thead>
+          <tbody id="archiveBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Compact Filter Bar -->
+    <section class="filters-bar">
+      <div class="filter-group">
+        <div class="pill-group" id="gateFilter">
+          <button class="pill" data-val="all" type="button">All Gates <span class="i-btn" data-info="gateAll" role="button" tabindex="0" aria-label="Info">i</span></button>
+          <button class="pill active" data-val="GREEN" type="button">🟢 Green <span class="i-btn" data-info="gateGreen" role="button" tabindex="0" aria-label="Info">i</span></button>
+          <button class="pill" data-val="AMBER" type="button">🟡 Amber <span class="i-btn" data-info="gateAmber" role="button" tabindex="0" aria-label="Info">i</span></button>
+          <button class="pill" data-val="RED" type="button">🔴 Red <span class="i-btn" data-info="gateRed" role="button" tabindex="0" aria-label="Info">i</span></button>
+        </div>
+        <div class="pill-group" id="triggerFilter">
+          <button class="pill" data-val="all" type="button">All S3 <span class="i-btn" data-info="trigAll" role="button" tabindex="0" aria-label="Info">i</span></button>
+          <button class="pill" data-val="confluence" type="button">✨ Golden Confluence <span class="i-btn" data-info="confluence" role="button" tabindex="0" aria-label="Info">i</span></button>
+          <button class="pill active" data-val="touch" type="button">Touch &amp; Reclaim <span class="i-btn" data-info="trigTouch" role="button" tabindex="0" aria-label="Info">i</span></button>
+          <button class="pill" data-val="cross" type="button">Strict Cross <span class="i-btn" data-info="trigCross" role="button" tabindex="0" aria-label="Info">i</span></button>
+          <button class="pill" data-val="pivot" type="button">Closed ≥ P <span class="i-btn" data-info="trigPivot" role="button" tabindex="0" aria-label="Info">i</span></button>
+        </div>
+        <label class="toggle-chip">
+          <input type="checkbox" id="hideTrapsChk" checked />
+          <span>Hide Red-Flag Traps</span>
+          <button class="i-btn" data-info="traps" type="button" aria-label="Info">i</button>
+        </label>
+      </div>
+
+      <div class="filter-right">
+        <select id="industrySelect" class="select-input compact" aria-label="Industry filter">
+          <option value="all">All Industries</option>
+        </select>
+        <div class="pill-group compact" id="matrixModeGroup">
+          <button class="pill active" data-val="ret" type="button">% vs S3</button>
+          <button class="pill" data-val="daily" type="button">Daily %</button>
+          <button class="pill" data-val="price" type="button">Close ₹</button>
+          <span class="i-btn" data-info="cellMode" role="button" tabindex="0" aria-label="Info">i</span>
+        </div>
+        <select id="sortSelect" class="select-input compact" aria-label="Sort stocks">
+          <option value="ready">Sort: Readiness Score</option>
+          <option value="rank">Sort: Post-Move Rank</option>
+          <option value="retDesc">Sort: Return % (High→Low)</option>
+          <option value="rrDesc">Sort: Risk:Reward Ratio</option>
+          <option value="delDesc">Sort: Delivery %</option>
+          <option value="trigNew" selected>Sort: Trigger (Newest)</option>
+        </select>
+        <button class="i-btn" data-info="sortInfo" type="button" aria-label="Info">i</button>
+        <input id="searchInput" type="search" class="search-input" placeholder="Search symbol / sector…" />
+      </div>
+    </section>
+
+    <!-- Main View Container -->
+    <main class="card">
+      <div class="table-scroll" id="viewContainer"></div>
+      <div id="emptyState" class="empty-state hidden">No stocks match your current filters.</div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-meta">
+        <span>Universe: Official NSE Nifty 500 (<strong id="universeLabel">—</strong>) · OHLC &amp; Indicators: Yahoo Finance <code>.NS</code> · Delivery %: Official NSE Bhavcopy (<strong id="enrichCount">—</strong> stocks; optional fundamentals via <code>enrich_tapetide.mjs</code>).</span>
+        <span>S4 is strictly a Stop-Loss floor &amp; post-S3 bonus flag (standalone S4-only entries removed per empirical data).</span>
+      </div>
+      <div class="disclaimer">
+        <strong>Disclaimer:</strong> This is not financial advice. I am not a SEBI-registered research analyst or investment advisor. Please consult a qualified financial advisor before making any investment decisions.
+      </div>
+    </footer>
+  </div>
+
+  <!-- Tooltip -->
+  <div id="tooltip" class="tooltip hidden" role="tooltip"></div>
+  <!-- Info Definition Popover -->
+  <div id="infoPopover" class="info-popover hidden" role="tooltip"></div>
+
+  <!-- Detail Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
+  <aside id="drawer" class="drawer hidden" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-title">
+          <span id="dGate" class="gate-badge"></span>
+          <h2 id="dSymbol">—</h2>
+          <span id="dStatus" class="status-pill"></span>
+        </div>
+        <div id="dSub" class="muted">—</div>
+      </div>
+      <button id="closeDrawerBtn" class="btn btn-icon" type="button" aria-label="Close">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- Guide Modal -->
+  <div id="infoBackdrop" class="modal-backdrop hidden">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="drawer-head">
+        <h2>Monthly S3 + Annual Confluence Workflow</h2>
+        <button id="closeInfoBtn" class="btn btn-icon" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="info-box">
+          <h3>How to Find High-Probability Setups Early</h3>
+          <ul>
+            <li><strong>1. Golden Confluence:</strong> Turn on <strong>✨ Golden Confluence</strong> + <strong>Hide Red-Flag Traps</strong> to find stocks bouncing off Monthly S3 *inside* their Annual S3–P support zone.</li>
+            <li><strong>2. Approaching S3 Tab:</strong> Monitor Nifty 500 stocks within <code>−2.5% to +3.5%</code> of Monthly S3 <em>before</em> they trigger.</li>
+            <li><strong>3. Scale-In Plan:</strong> Enter 50% on S3 reclaim (hard stop below S4 / trigger low), add 50% only after closing above Classic Pivot <code>P</code>.</li>
+            <li><strong>4. Tapetide Deep-Check:</strong> Enrich shortlisted stocks with Delivery %, Tapetide Score, Earnings, Promoter Pledge, and News.</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h3>Commands (Run in <code>camarilla-s3-screener/</code>)</h3>
+          <pre class="code-box">node fetch_data.mjs
+node enrich_tapetide.mjs --top=15
+node enrich_tapetide.mjs --symbol=SUNPHARMA</pre>
+          <p class="small">On the <strong>1st of every month</strong>, running <code>refresh.bat</code> freezes the completed month into <code>data/archive/YYYY-MM.json</code> and starts the new month fresh.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/dashboard_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
