@@ -1,12 +1,15 @@
 {
-  "generatedAt": "2026-12-21T18:41:23.109Z",
+  "generatedAt": "2026-12-21T22:53:27.602Z",
   "dataAsOf": "2026-12-21",
   "counts": {
     "total": 735,
     "withFundamentals": 100,
+    "green": 106,
     "primeBuy": 27,
     "annBuy": 25,
     "monPullback": 69,
+    "monTriggered": 350,
+    "annTriggered": 448,
     "watchS3": 107,
     "trending": 121,
     "extended": 68,

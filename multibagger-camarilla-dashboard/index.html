@@ -3,337 +3,221 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Multibagger + Dual Camarilla Timing Cockpit</title>
+  <title>Multibagger + Dual Camarilla S3 Screener</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="app-shell">
-    <!-- Top Bar -->
+    <!-- Top Header (Matches Camarilla Dashboards) -->
     <header class="topbar">
       <div class="brand">
         <div class="brand-mark">MB</div>
         <div>
-          <h1>Multibagger + Dual Camarilla Cockpit</h1>
+          <h1>Multibagger + Dual Camarilla Screener</h1>
           <div class="brand-sub">
             <span class="pill-tag emerald">Mid · Small · Micro · Nifty 500</span>
-            <span class="pill-tag violet">PIT Annual + Monthly S3 · No R3 Cap</span>
-            <span id="asOfBadge" class="as-of">Loading data…</span>
+            <span class="pill-tag amber">S3 Reversal Matrix · No R3 Hard Cap <button class="i-btn" data-info="nocap" type="button" aria-label="Info">i</button></span>
+            <span id="asOfBadge" class="as-of">Loading…</span>
           </div>
         </div>
       </div>
 
       <div class="topbar-actions">
-        <a class="btn btn-link violet" href="../camarilla-annual-screener/index.html">Annual S3 ↗</a>
-        <a class="btn btn-link cyan" href="../camarilla-s3-screener/index.html">Monthly S3 ↗</a>
-        <label class="btn btn-secondary import-btn" title="Drop or select a Screener.in CSV export to merge fresh fundamentals (ROCE, ROE, Pledge %, GNPA, etc.)">
-          Import Screener CSV
+        <a class="btn btn-link violet" href="../camarilla-annual-screener/index.html">Annual Dashboard ↗</a>
+        <a class="btn btn-link amber" href="../camarilla-s3-screener/index.html">Monthly Dashboard ↗</a>
+        <a class="btn btn-link teal" href="../market-intel-dashboard/index.html">Intel &amp; News ↗</a>
+        <span class="mode-badge live">LIVE</span>
+        <label class="btn btn-secondary import-btn" title="Import Screener.in CSV export to merge fundamentals">
+          Import CSV
           <input type="file" id="csvImportInput" accept=".csv" hidden />
         </label>
         <button id="exportBtn" class="btn btn-secondary" type="button">Export CSV</button>
-        <button id="guideBtn" class="btn btn-secondary" type="button">Strategy Guide</button>
+        <button id="guideBtn" class="btn btn-secondary" type="button">Guide</button>
         <button id="themeBtn" class="btn btn-icon" type="button" title="Toggle theme">☀</button>
       </div>
     </header>
 
-    <!-- Primary Tabs -->
+    <!-- Primary Navigation Tabs (Exact Camarilla Flow) -->
     <nav class="nav-tabs" aria-label="Dashboard views">
-      <button class="nav-tab active" data-tab="radar" type="button">
-        1. Action Radar <span class="tab-count" id="cntRadar">0</span>
+      <button class="nav-tab" data-tab="checklist" type="button">
+        1. Pre-Move Checklist <span class="tab-count" id="cntChecklist">0</span>
       </button>
-      <button class="nav-tab" data-tab="screener" type="button">
-        2. Multibagger Screener <span class="tab-count" id="cntScreener">0</span>
+      <button class="nav-tab" data-tab="approaching" type="button">
+        2. Approaching S3 <span class="tab-count" id="cntApproaching">0</span>
       </button>
-      <button class="nav-tab" data-tab="matrix" type="button">
-        3. Dual Pivot Matrix <span class="tab-count" id="cntMatrix">0</span>
+      <button class="nav-tab active" data-tab="matrix" type="button">
+        3. Tracking Matrix <span class="tab-count" id="cntMatrix">0</span>
       </button>
-      <button class="nav-tab" data-tab="watch" type="button">
-        4. Approaching S3 <span class="tab-count" id="cntWatch">0</span>
+      <button class="nav-tab" data-tab="ladders" type="button">
+        4. Dual Pivot Ladders <span class="tab-count" id="cntLadders">0</span>
       </button>
       <button class="nav-tab" data-tab="journal" type="button">
         5. My Journal (LTCG) <span class="tab-count" id="cntJournal">0</span>
       </button>
     </nav>
 
-    <!-- Live KPI Summary Strip -->
-    <section class="kpi-strip">
-      <div class="kpi"><span class="k">Universe</span><strong id="kpiTotal">—</strong><span class="sub" id="kpiFundSub">— enriched</span></div>
-      <div class="kpi accent-emerald"><span class="k">Prime Buy (Ann+Mon)</span><strong class="emerald" id="kpiPrime">—</strong><span class="sub">Golden confluence</span></div>
-      <div class="kpi accent-cyan"><span class="k">Annual S3 Buy Zone</span><strong class="cyan" id="kpiAnn">—</strong><span class="sub">24.8% backtest setup</span></div>
-      <div class="kpi accent-violet"><span class="k">Monthly S3 Pullback</span><strong class="violet" id="kpiMon">—</strong><span class="sub">Ride w/ -25% trail</span></div>
-      <div class="kpi accent-amber"><span class="k">Watch Near S3</span><strong class="amber" id="kpiWatch">—</strong><span class="sub">-3% to +4% band</span></div>
-      <div class="kpi"><span class="k">MB Score ≥ 65</span><strong id="kpiStrongMb">—</strong><span class="sub">High-quality pool</span></div>
-      <div class="kpi"><span class="k">Avoid / Broken</span><strong class="rose" id="kpiAvoid">—</strong><span class="sub">&lt;200 DMA or &lt;Ann S4</span></div>
+    <!-- Live Filter Backtest Strip (Exact Camarilla Pattern) -->
+    <section class="backtest-bar">
+      <div class="bt-stat"><span class="k">Filtered Stocks</span><strong id="btCount">—</strong></div>
+      <div class="bt-stat"><span class="k">Green Light</span><strong class="emerald" id="btGreen">—</strong></div>
+      <div class="bt-stat"><span class="k">Golden Confluence</span><strong class="violet" id="btConf">—</strong></div>
+      <div class="bt-stat"><span class="k">Win Rate</span><strong id="btWin">—</strong></div>
+      <div class="bt-stat"><span class="k">Avg Return</span><strong id="btAvg">—</strong></div>
+      <div class="bt-stat"><span class="k">Hit R3 / R4 <button class="i-btn" data-info="milestone" type="button">i</button></span><strong class="amber" id="btR3">—</strong></div>
+      <div class="bt-stat"><span class="k">MB Score ≥ 65</span><strong class="cyan" id="btMb">—</strong></div>
+      <div class="bt-stat new-chip hidden" id="newChip"></div>
     </section>
 
-    <!-- Filter Bar -->
+    <!-- Compact Filter Bar -->
     <section class="filters-bar" id="filterBar">
       <div class="filter-group">
-        <div class="pill-group" id="signalFilter">
-          <button class="pill active" data-val="all" type="button">All</button>
-          <button class="pill" data-val="ACTIONABLE" type="button">🔥 Buy Now</button>
-          <button class="pill" data-val="PRIME_BUY" type="button">🟢 Prime</button>
-          <button class="pill" data-val="ANN_S3_BUY" type="button">🔵 Ann S3</button>
-          <button class="pill" data-val="MON_S3_PULLBACK" type="button">🟣 Mon S3</button>
-          <button class="pill" data-val="WATCH_S3" type="button">🟡 Watch</button>
-          <button class="pill" data-val="EXTENDED" type="button">🟠 Hold&gt;R3</button>
-          <button class="pill" data-val="AVOID" type="button">🔴 Avoid</button>
+        <!-- Matrix Timeframe Switcher -->
+        <div class="pill-group" id="timeframeGroup">
+          <button class="pill active" data-val="monthly" type="button">Monthly (01–31)</button>
+          <button class="pill" data-val="annual" type="button">Annual (Jan–Dec)</button>
         </div>
 
-        <div class="pill-group" id="tierFilter">
-          <button class="pill active" data-val="all" type="button">All Caps</button>
-          <button class="pill" data-val="Smallcap 250" type="button">Smallcap</button>
-          <button class="pill" data-val="Microcap 250" type="button">Microcap</button>
-          <button class="pill" data-val="Midcap 150" type="button">Midcap</button>
-          <button class="pill" data-val="Largecap 100" type="button">Largecap</button>
+        <div class="pill-group" id="gateFilter">
+          <button class="pill" data-val="all" type="button">All Gates</button>
+          <button class="pill active" data-val="GREEN" type="button">🟢 Green</button>
+          <button class="pill" data-val="AMBER" type="button">🟡 Amber</button>
+          <button class="pill" data-val="RED" type="button">🔴 Red</button>
         </div>
+
+        <div class="pill-group" id="triggerFilter">
+          <button class="pill active" data-val="all" type="button">All S3</button>
+          <button class="pill" data-val="confluence" type="button">✨ Confluence</button>
+          <button class="pill" data-val="touch" type="button">Touch &amp; Reclaim</button>
+          <button class="pill" data-val="cross" type="button">Strict Cross</button>
+          <button class="pill" data-val="pivot" type="button">Closed ≥ P</button>
+        </div>
+
+        <label class="toggle-chip">
+          <input type="checkbox" id="hideTrapsChk" />
+          <span>Hide Red-Flag Traps</span>
+        </label>
       </div>
 
       <div class="filter-right">
-        <select id="sectorTrackSelect" class="select-input compact" title="Sector Track">
+        <div class="pill-group compact" id="tierFilter">
+          <button class="pill active" data-val="all" type="button">All Caps</button>
+          <button class="pill" data-val="Smallcap 250" type="button">Small</button>
+          <button class="pill" data-val="Microcap 250" type="button">Micro</button>
+          <button class="pill" data-val="Midcap 150" type="button">Mid</button>
+          <button class="pill" data-val="Largecap 100" type="button">Large</button>
+        </div>
+        <select id="sectorTrackSelect" class="select-input compact" aria-label="Sector Track">
           <option value="all">All Sectors</option>
-          <option value="non_lender">Non-Financials Only</option>
-          <option value="lender">Banks &amp; NBFCs Only</option>
+          <option value="non_lender">Non-Financials</option>
+          <option value="lender">Banks &amp; NBFCs</option>
         </select>
-        <select id="industrySelect" class="select-input compact">
+        <select id="industrySelect" class="select-input compact" aria-label="Industry filter">
           <option value="all">All Industries</option>
         </select>
-        <label class="toggle-chip"><input type="checkbox" id="chkFundOnly" /><span>Has Fundamentals</span></label>
-        <label class="toggle-chip"><input type="checkbox" id="chkAbove200" /><span>&gt;200 DMA</span></label>
-        <label class="toggle-chip"><input type="checkbox" id="chkSweetMcap" /><span>₹500–10k Cr</span></label>
-        <label class="toggle-chip"><input type="checkbox" id="chkLiquid" /><span>ADTV ≥ ₹2Cr</span></label>
-        <input id="searchInput" class="search-input" type="search" placeholder="Search symbol / name…" />
-        <select id="sortSelect" class="select-input compact">
+        <label class="toggle-chip">
+          <input type="checkbox" id="fundOnlyChk" />
+          <span>Has MB Score</span>
+        </label>
+        <label class="toggle-chip">
+          <input type="checkbox" id="sweetMcapChk" />
+          <span>₹500–10k Cr</span>
+        </label>
+        <div class="pill-group compact" id="matrixModeGroup">
+          <button class="pill active" data-val="ret" type="button">% vs S3</button>
+          <button class="pill" data-val="step" type="button">Daily/MoM %</button>
+          <button class="pill" data-val="price" type="button">Close ₹</button>
+        </div>
+        <select id="sortSelect" class="select-input compact" aria-label="Sort stocks">
+          <option value="trigNew" selected>Sort: Trigger (Newest)</option>
           <option value="actionScore">Sort: Action Score</option>
           <option value="mbScore">Sort: Multibagger Score</option>
-          <option value="timingScore">Sort: Timing Score</option>
-          <option value="annDistS3">Sort: Closest to Ann S3</option>
-          <option value="monDistS3">Sort: Closest to Mon S3</option>
-          <option value="momPctRank">Sort: Vol-Adj Momentum</option>
+          <option value="retDesc">Sort: Return % (High→Low)</option>
+          <option value="roceDesc">Sort: ROCE / ROE</option>
+          <option value="qPatDesc">Sort: Qtr PAT YoY %</option>
           <option value="mcapAsc">Sort: Market Cap (Low→High)</option>
-          <option value="roce">Sort: ROCE / ROE</option>
-          <option value="qPatYoY">Sort: Qtr PAT YoY %</option>
-          <option value="dd52h">Sort: 52W Pullback</option>
         </select>
+        <input id="searchInput" type="search" class="search-input" placeholder="Search symbol / sector…" />
       </div>
     </section>
 
-    <!-- Tab 1: Action Radar -->
-    <section id="view-radar" class="view">
-      <div class="radar-banner">
-        <div>
-          <strong>Right Time to Invest — Backtest-Backed Rules:</strong>
-          Hunt in <b>Small/Micro/Mid-caps</b> with high ROCE/growth → Enter on <b>Annual S3 (+ PIT trend)</b> or <b>Prime (Ann+Mon)</b> confluence →
-          <b>DO NOT hard-sell at R3</b> → Hold past <b>365 days</b> (12.5% LTCG) &amp; trail exits with <b>-25% stop</b> or <b>&lt; 200 DMA / Dec 31 refresh</b>.
-        </div>
-        <span id="csvStatusBadge" class="small muted"></span>
+    <!-- Main View Card -->
+    <main class="card">
+      <div class="table-scroll" id="viewContainer"></div>
+      <div id="emptyState" class="empty-state hidden">No stocks match your current filters — try switching to <b>All Gates</b> or unchecking <b>Hide Red-Flag Traps</b>.</div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-meta">
+        <span>Universe: NSE Midcap 150 + Smallcap 250 + Microcap 250 + Nifty 500 (<strong id="universeLabel">—</strong>) · OHLC: Yahoo Finance + Official NSE Bhavcopy gap-fill · Fundamentals: Screener.in (<strong id="fundCount">—</strong> cached; drag-drop CSV anytime).</span>
+        <span>Dual-Track scoring skips ROCE &amp; D/E for Banks/NBFCs · R3/R4 marked as milestones only (never hard sell caps).</span>
       </div>
-      <div id="radarGroups" class="radar-groups"></div>
-    </section>
-
-    <!-- Tab 2: Multibagger Screener Table -->
-    <section id="view-screener" class="view hidden">
-      <div class="card">
-        <div class="table-scroll">
-          <table class="data-table" id="screenerTable">
-            <thead>
-              <tr>
-                <th class="sticky-col">Stock</th>
-                <th>Tier / Track</th>
-                <th>Signal</th>
-                <th class="num">Action</th>
-                <th class="num">MB Score</th>
-                <th class="num">Price ₹</th>
-                <th class="num">Mcap Cr</th>
-                <th class="num">ROCE / ROE</th>
-                <th class="num">Sales 3Y</th>
-                <th class="num">PAT 3Y</th>
-                <th class="num">Qtr PAT</th>
-                <th class="num">D/E</th>
-                <th class="num">CFO/PAT</th>
-                <th class="num">PEG</th>
-                <th class="num">Prom / InstΔ</th>
-                <th class="num">ADTV Cr</th>
-                <th class="num">52W DD</th>
-                <th>Ann / Mon Zone</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody id="screenerBody"></tbody>
-          </table>
-        </div>
-        <div class="table-foot">
-          <span id="screenerShown" class="muted small">—</span>
-          <button id="loadMoreBtn" class="btn btn-secondary hidden" type="button">Show More Rows</button>
-        </div>
+      <div class="disclaimer">
+        <strong>Disclaimer:</strong> Research and educational tracking only — not investment advice. Tapetide is not a SEBI-registered research analyst or investment adviser. Always verify corporate actions, RPTs, auditor notes, and ASM/GSM status before investing.
       </div>
-    </section>
-
-    <!-- Tab 3: Dual Pivot Matrix (Visual Price Ladders) -->
-    <section id="view-matrix" class="view hidden">
-      <div class="card">
-        <div class="legend-row">
-          <span class="small muted">Visual Camarilla Ladder:</span>
-          <span class="leg"><i class="dot rose"></i>Below S4 (Stop/Broken)</span>
-          <span class="leg"><i class="dot amber"></i>S4–S3 (Reclaim Watch)</span>
-          <span class="leg"><i class="dot emerald"></i>S3–P (Ideal Buy Zone)</span>
-          <span class="leg"><i class="dot cyan"></i>P–R3 (Trending)</span>
-          <span class="leg"><i class="dot violet"></i>&gt;R3 (Ride Winners — No Hard Cap!)</span>
-        </div>
-        <div class="table-scroll">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th class="sticky-col">Stock</th>
-                <th>Signal</th>
-                <th class="num">Price ₹</th>
-                <th class="num">MB</th>
-                <th class="ladder-col">Annual Camarilla Ladder (S4 · S3 · P · R3 · R4)</th>
-                <th class="num">Ann Δ S3</th>
-                <th class="ladder-col">Monthly Camarilla Ladder (S4 · S3 · P · R3 · R4)</th>
-                <th class="num">Mon Δ S3</th>
-                <th class="num">200 DMA</th>
-                <th class="num">Trail -25%</th>
-              </tr>
-            </thead>
-            <tbody id="matrixBody"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- Tab 4: Approaching S3 Watchlist -->
-    <section id="view-watch" class="view hidden">
-      <div class="card">
-        <div class="panel-head pad">
-          <div>
-            <h2>Pre-Move Watchlist — Approaching Annual or Monthly S3</h2>
-            <p class="muted">Stocks hovering within <b>-3% to +5%</b> of Annual S3 or <b>-2.5% to +4%</b> of Monthly S3. Wait for a green reclaim close above S3 before deploying capital.</p>
-          </div>
-        </div>
-        <div class="table-scroll">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th class="sticky-col">Stock</th>
-                <th>Tier</th>
-                <th class="num">MB Score</th>
-                <th class="num">Price ₹</th>
-                <th class="num">Ann S3 ₹</th>
-                <th class="num">Ann Δ S3</th>
-                <th class="num">Mon S3 ₹</th>
-                <th class="num">Mon Δ S3</th>
-                <th class="num">ROCE / ROE</th>
-                <th class="num">Qtr PAT</th>
-                <th class="num">200 DMA</th>
-                <th>Trend</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody id="watchBody"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- Tab 5: My Journal (LTCG-Aware) -->
-    <section id="view-journal" class="view hidden">
-      <div class="panel">
-        <div class="panel-head">
-          <div>
-            <h2>My Multibagger Portfolio Journal (LTCG-Aware Exit Monitor)</h2>
-            <p class="muted">Stored locally in your browser. Tracks <b>365-day LTCG countdown</b> (12.5% vs 20% STCG), live <b>-25% trailing stop</b>, <b>&lt; 200 DMA</b>, and <b>Annual S4</b> floor — with <b>no R3 forced profit cap</b>.</p>
-          </div>
-          <div class="topbar-actions">
-            <button id="exportJournalBtn" class="btn btn-secondary" type="button">Export Journal CSV</button>
-          </div>
-        </div>
-
-        <form id="journalForm" class="journal-form">
-          <input id="jSym" class="search-input" list="symbolList" placeholder="Symbol (e.g. APARINDS)" required />
-          <datalist id="symbolList"></datalist>
-          <input id="jDate" class="select-input" type="date" required />
-          <input id="jPrice" class="select-input" type="number" step="0.01" placeholder="Buy Price ₹" required />
-          <input id="jQty" class="select-input" type="number" step="1" placeholder="Qty" required />
-          <input id="jNotes" class="search-input" placeholder="Thesis / Capex note" style="width:220px" />
-          <button class="btn btn-primary" type="submit">+ Add Position</button>
-        </form>
-
-        <div id="journalKpis" class="journal-kpis"></div>
-
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Symbol</th>
-                <th>Buy Date</th>
-                <th class="num">Days Held</th>
-                <th>Tax Band</th>
-                <th class="num">Buy ₹</th>
-                <th class="num">Live ₹</th>
-                <th class="num">Qty</th>
-                <th class="num">P&amp;L ₹ / %</th>
-                <th class="num">Trail -25%</th>
-                <th>Exit Check</th>
-                <th>Thesis</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody id="journalBody"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <footer class="disclaimer">
-      <strong>Disclaimer:</strong> This dashboard is for personal research and educational tracking only — not investment advice.
-      Fundamental data from Screener.in / CSV imports &amp; prices from Yahoo Finance may be delayed or incomplete; verify filings, RPTs, auditor notes, and ASM/GSM status before investing.
-      Tapetide is not a SEBI-registered research analyst or investment adviser.
     </footer>
   </div>
 
-  <!-- Stock Deep-Dive Drawer -->
+  <!-- Hover Tooltip (Matches Camarilla Matrix) -->
+  <div id="tooltip" class="tooltip hidden" role="tooltip"></div>
+  <!-- Info Popover -->
+  <div id="infoPopover" class="info-popover hidden" role="tooltip"></div>
+
+  <!-- Right Detail Drawer -->
   <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
-  <aside id="detailDrawer" class="drawer hidden" aria-label="Stock details">
-    <div id="drawerContent"></div>
+  <aside id="drawer" class="drawer hidden" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-title">
+          <span id="dGate" class="gate-badge"></span>
+          <h2 id="dSymbol">—</h2>
+          <span id="dStatus" class="status-pill"></span>
+        </div>
+        <div id="dSub" class="muted">—</div>
+      </div>
+      <button id="closeDrawerBtn" class="btn btn-icon" type="button" aria-label="Close">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
   </aside>
 
-  <!-- Strategy Guide Modal -->
-  <div id="guideModal" class="modal hidden" role="dialog" aria-modal="true">
-    <div class="modal-card">
-      <div class="panel-head">
-        <h2>How This Dashboard Works (Empirical Rules)</h2>
-        <button id="closeGuideBtn" class="btn btn-ghost" type="button">✕</button>
+  <!-- Guide Modal -->
+  <div id="infoBackdrop" class="modal-backdrop hidden">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="drawer-head">
+        <h2>Multibagger + Dual Camarilla Tracking Guide</h2>
+        <button id="closeInfoBtn" class="btn btn-icon" type="button">✕</button>
       </div>
-      <div class="guide-body">
-        <h3>1. Hunting Ground (Where Future Multibaggers Start)</h3>
-        <p>Covers <b>Nifty Midcap 150, Smallcap 250, Microcap 250, and Nifty 500</b>. Sweet spot: <b>₹500 – ₹10,000 Cr</b> market cap with rising ROCE/ROE, PAT growing faster than sales (operating leverage), clean balance sheet, and promoter skin in the game.</p>
-
-        <h3>2. Dual-Track Fundamental Scoring (Zero Bank Distortion)</h3>
-        <ul>
-          <li><b>Non-Financials:</b> ROCE (&gt;16%), ROE (&gt;15%), 3Y Sales (&gt;15%), 3Y PAT (&gt;20%), Qtr PAT YoY (&gt;20%), Operating Leverage bonus, D/E (&lt;0.5), 3Y CFO/PAT (≥0.85x), PEG (≤1.5), Promoter % &amp; rising FII+DII stake.</li>
-          <li><b>Banks &amp; NBFCs:</b> Skips ROCE &amp; D/E; scores ROE, Revenue/PAT growth, Qtr PAT YoY, PEG, Promoter % &amp; Institutional flow. <i>Manually verify GNPA &lt; 2%, NNPA &lt; 0.5%, ROA &gt; 1.2%, CASA &gt; 40%.</i></li>
-        </ul>
-
-        <h3>3. Point-in-Time Camarilla Timing (No Look-Ahead Bias)</h3>
-        <ul>
-          <li><b>🟢 Prime Buy (Golden Confluence):</b> In/near Annual S3–P zone <b>AND</b> Monthly S3 reclaim while above rising 200 DMA.</li>
-          <li><b>🔵 Annual S3 Buy Zone:</b> Annual S3 reclaim with PIT uptrend &amp; prior-year range &lt; 70%. (Backtested 2022–2026: <b>24.8% pre / 21.5% post-tax CAGR, -18.5% Max DD</b>.)</li>
-          <li><b>🟣 Monthly S3 Pullback:</b> Uptrend stock pulling back to reclaim Monthly S3. (Backtested with <b>-25% trailing stop, no EOM cap</b>: <b>21.7% pre / 19.9% post-tax CAGR</b>.)</li>
-        </ul>
-
-        <h3>4. Exit Rules (Tax-Aware — NO R3 Profit Cap!)</h3>
-        <p>Hard-capping winners at <b>R3</b> cut backtest returns by more than half. Treat R3/R4 as <b>"don't chase fresh buys"</b> markers — <b>not</b> sell triggers. For live holdings in <b>My Journal</b>, monitor <b>&gt;365 days</b> (12.5% LTCG vs 20% STCG), <b>-25% trailing stop</b>, <b>&lt; 200 DMA</b>, and <b>Annual S4</b> break.</p>
-
-        <h3>5. Refresh &amp; Screener.in CSV Import</h3>
-        <p>Double-click <code>refresh.bat</code> to refresh NSE lists, Yahoo OHLCV, and Screener.in fundamentals. Want to enrich all 750 stocks with custom fields (Pledge %, GNPA, Piotroski)? Export any query from Screener.in as CSV and click <b>Import Screener CSV</b> — merged locally in your browser!</p>
+      <div class="modal-body">
+        <div class="info-box">
+          <h3>Same Tracking Matrix as Camarilla — Supercharged for Multibaggers</h3>
+          <ul>
+            <li><strong>Tracking Matrix Tab:</strong> Toggle <code>Monthly (01–31)</code> for daily tracking since the Monthly S3 trigger, or <code>Annual (Jan–Dec)</code> for monthly tracking since the Annual S3 trigger.</li>
+            <li><strong>Yellow ★ S3 cell:</strong> Exact trigger day/month and entry close. <code>R3</code> / <code>R4</code> corner badges are <strong>milestones only</strong> — do not force-sell winners at R3!</li>
+            <li><strong>Dual-Track Multibagger Score (0–100):</strong> Rewards ₹500–10k Cr runway, high ROCE/ROE, PAT growing faster than Sales (operating leverage), low D/E, 3Y CFO/PAT ≥ 0.85x, PEG ≤ 1.5, high promoter %, and rising FII+DII ownership. Skips ROCE &amp; D/E for Banks/NBFCs.</li>
+            <li><strong>My Journal (LTCG):</strong> Pin any stock with ☆, log buy date/price/qty, and track your <strong>365-day LTCG countdown (12.5% vs 20% STCG)</strong>, <strong>-25% trailing stop</strong>, and <strong>&lt;200 DMA</strong> alert.</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h3>CSV Import (Enrich All 750 Stocks Instantly)</h3>
+          <p class="small">Export any query from Screener.in as CSV and click <strong>Import CSV</strong> (or drag-and-drop it anywhere on this page) to merge fresh ROCE, ROE, Sales/PAT growth, Pledge %, GNPA, and CFO/PAT directly in your browser.</p>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- Drop Overlay -->
   <div id="dropOverlay" class="drop-overlay hidden">Drop Screener.in CSV to merge fundamentals…</div>
 
-  <script src="data/multibagger_data.js"></script>
+  <!-- Cache-bust automatically when served over HTTP/HTTPS (GitHub Pages), plain path on file:// -->
+  <script>
+    (function () {
+      var s = document.createElement("script");
+      s.src = location.protocol.startsWith("http")
+        ? "data/multibagger_data.js?v=" + Math.floor(Date.now() / 60000)
+        : "data/multibagger_data.js";
+      s.async = false;
+      document.write('<script src="' + s.src + '"><\/script>');
+    })();
+  </script>
   <script src="app.js"></script>
 </body>
 </html>

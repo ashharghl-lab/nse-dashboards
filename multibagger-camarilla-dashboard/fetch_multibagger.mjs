@@ -430,6 +430,8 @@ function analyzeStock(rec, niftyBars) {
       const s3Idx = ti !== -1 && (xi === -1 || ti <= xi) ? ti : xi;
       let triggered = s3Idx !== -1;
       let triggerMonth = null, triggerClose = null, triggerType = null, pitAboveTrend = null, pitRising = null, retSinceTrig = null;
+      let peakRetPct = null, maxDrawdownPct = null, hitR3Month = null, hitR4Month = null, holdRatePct = null, status = null;
+      const monthly = {};
       if (triggered) {
         const tm = curYMB[s3Idx];
         triggerMonth = tm.mk; triggerClose = r2(tm.c); triggerType = s3Idx === xi ? "cross" : "touch";
@@ -440,6 +442,34 @@ function analyzeStock(rec, niftyBars) {
         pitAboveTrend = s10 != null ? tm.c >= s10 : true;
         pitRising = s10 != null && s10P != null ? s10 >= s10P : true;
         retSinceTrig = r2(((latest.c - tm.c) / tm.c) * 100);
+        let pk = tm.c, tr = tm.c, held = 0, cnt = 0;
+        for (let i = 0; i < curYMB.length; i++) {
+          const mb = curYMB[i];
+          const prC = i === 0 ? lv.prevC : curYMB[i - 1].c;
+          const momPct = prC > 0 ? r2(((mb.c - prC) / prC) * 100) : null;
+          if (i < s3Idx) {
+            monthly[mb.mk] = { pre: true, c: r2(mb.c), momPct };
+          } else {
+            cnt++;
+            if (mb.c >= lv.s3) held++;
+            if (mb.h > pk) pk = mb.h;
+            if (mb.l < tr) tr = mb.l;
+            if (!hitR3Month && mb.h >= lv.r3 && i > s3Idx) hitR3Month = mb.mk;
+            if (!hitR4Month && mb.h >= lv.r4 && i > s3Idx) hitR4Month = mb.mk;
+            monthly[mb.mk] = {
+              c: r2(mb.c), o: r2(mb.o), h: r2(mb.h), l: r2(mb.l),
+              momPct,
+              retPct: i === s3Idx ? 0 : r2(((mb.c - tm.c) / tm.c) * 100),
+              isTrig: i === s3Idx,
+              hitR3: mb.h >= lv.r3,
+              hitR4: mb.h >= lv.r4,
+            };
+          }
+        }
+        peakRetPct = r2(((pk - tm.c) / tm.c) * 100);
+        maxDrawdownPct = r2(((tr - tm.c) / tm.c) * 100);
+        holdRatePct = cnt > 0 ? r2((held / cnt) * 100) : 0;
+        status = hitR4Month && latest.c >= lv.s3 ? "Hit R4" : hitR3Month && latest.c >= lv.s3 ? "Hit R3" : latest.c >= lv.s3 ? "Holding S3" : latest.c >= lv.s4 ? "Below S3" : "Below S4";
       }
       const distToS3Pct = r2(((latest.c - lv.s3) / lv.s3) * 100);
       const distToS4Pct = r2(((latest.c - lv.s4) / lv.s4) * 100);
@@ -450,6 +480,9 @@ function analyzeStock(rec, niftyBars) {
         distToS3Pct, distToS4Pct, distToR3Pct,
         triggered, triggerMonth, triggerClose, triggerType,
         pitAboveTrend, pitRising, retSinceTrig,
+        peakRetPct, maxDrawdownPct, hitR3Month, hitR4Month, holdRatePct, status,
+        abovePivotOnTrig: triggered ? triggerClose >= lv.p : false,
+        monthly: triggered ? monthly : null,
         wideRange: lv.rangePct >= 70,
         nearS3: distToS3Pct >= -3.0 && distToS3Pct <= 5.0,
         inBuyZone: latest.c >= lv.s3 && latest.c <= lv.p,
@@ -475,6 +508,8 @@ function analyzeStock(rec, niftyBars) {
       const s3Idx = ti !== -1 && (xi === -1 || ti <= xi) ? ti : xi;
       let triggered = s3Idx !== -1;
       let triggerDate = null, triggerClose = null, triggerType = null, pitAbove200 = null, retSinceTrig = null;
+      let peakRetPct = null, maxDrawdownPct = null, hitR3Date = null, hitR4Date = null, holdRatePct = null, status = null;
+      const daily = {};
       const allCloses = bars.map((b) => b.c);
       if (triggered) {
         const tb = curMB[s3Idx];
@@ -482,6 +517,34 @@ function analyzeStock(rec, niftyBars) {
         const s200AtTrig = tb.idx >= 199 ? sma(allCloses.slice(0, tb.idx + 1), 200) : null;
         pitAbove200 = s200AtTrig != null ? tb.c >= s200AtTrig : true;
         retSinceTrig = r2(((latest.c - tb.c) / tb.c) * 100);
+        let pk = tb.c, tr = tb.c, held = 0, cnt = 0;
+        for (let i = 0; i < curMB.length; i++) {
+          const db = curMB[i];
+          const prC = i === 0 ? lv.prevC : curMB[i - 1].c;
+          const dayPct = prC > 0 ? r2(((db.c - prC) / prC) * 100) : null;
+          if (i < s3Idx) {
+            daily[db.date] = { pre: true, c: r2(db.c), dayPct };
+          } else {
+            cnt++;
+            if (db.c >= lv.s3) held++;
+            if (db.h > pk) pk = db.h;
+            if (db.l < tr) tr = db.l;
+            if (!hitR3Date && db.h >= lv.r3 && i > s3Idx) hitR3Date = db.date;
+            if (!hitR4Date && db.h >= lv.r4 && i > s3Idx) hitR4Date = db.date;
+            daily[db.date] = {
+              c: r2(db.c), o: r2(db.o), h: r2(db.h), l: r2(db.l),
+              dayPct,
+              retPct: i === s3Idx ? 0 : r2(((db.c - tb.c) / tb.c) * 100),
+              isTrig: i === s3Idx,
+              hitR3: db.h >= lv.r3,
+              hitR4: db.h >= lv.r4,
+            };
+          }
+        }
+        peakRetPct = r2(((pk - tb.c) / tb.c) * 100);
+        maxDrawdownPct = r2(((tr - tb.c) / tb.c) * 100);
+        holdRatePct = cnt > 0 ? r2((held / cnt) * 100) : 0;
+        status = hitR4Date && latest.c >= lv.s3 ? "Hit R4" : hitR3Date && latest.c >= lv.s3 ? "Hit R3" : latest.c >= lv.s3 ? "Holding S3" : latest.c >= lv.s4 ? "Below S3" : "Below S4";
       }
       const distToS3Pct = r2(((latest.c - lv.s3) / lv.s3) * 100);
       const distToS4Pct = r2(((latest.c - lv.s4) / lv.s4) * 100);
@@ -491,6 +554,9 @@ function analyzeStock(rec, niftyBars) {
         zone: classifyZone(latest.c, lv),
         distToS3Pct, distToS4Pct, distToR3Pct,
         triggered, triggerDate, triggerClose, triggerType, pitAbove200, retSinceTrig,
+        peakRetPct, maxDrawdownPct, hitR3Date, hitR4Date, holdRatePct, status,
+        abovePivotOnTrig: triggered ? triggerClose >= lv.p : false,
+        daily: triggered ? daily : null,
         wideRange: lv.rangePct >= 22,
         nearS3: distToS3Pct >= -2.5 && distToS3Pct <= 4.0,
         inBuyZone: latest.c >= lv.s3 && latest.c <= lv.p,
@@ -681,7 +747,7 @@ async function main() {
     console.log(`   Fundamentals cached total: ${Object.keys(cache).length}`);
   }
 
-  // Merge fundamentals & compute Final Multibagger Score + Combined Action Score
+  // Merge fundamentals & compute Final Multibagger Score + Combined Action Score + Camarilla Gate/Traps
   for (const s of stocks) {
     const f = cache[s.symbol] || null;
     s.fundamentals = f;
@@ -694,19 +760,81 @@ async function main() {
     } else {
       s.actionScore = r2(clamp(s.timingScore * 0.55 + s.momPctRank * 0.20, 0, 75));
     }
+
+    // Camarilla-style Red-Flag Traps (point-in-time honest!)
+    const traps = [];
+    if (!s.above200 && s.s200Rising === false) traps.push("BELOW_FALLING_200DMA");
+    if (s.ann?.belowS4) traps.push("BELOW_ANN_S4");
+    if (s.ann?.wideRange) traps.push("WIDE_ANN_RANGE");
+    if (s.mon?.wideRange) traps.push("WIDE_MON_RANGE");
+    if (!s.isLender && f?.cfoPat3y != null && f.cfoPat3y < 0.4) traps.push("WEAK_CFO_PAT");
+    if (!s.isLender && f?.debtToEquity != null && f.debtToEquity > 1.0) traps.push("HIGH_DEBT");
+    if (f?.pledgedPct != null && f.pledgedPct > 15) traps.push("HIGH_PLEDGE");
+    if (f?.qPatYoY != null && f.qPatYoY < -10) traps.push("NEG_QTR_PAT");
+    if (f?.mcapCr != null && f.mcapCr < 500) traps.push("SUB_500_MICRO");
+    s.traps = traps;
+
+    // Camarilla-style Traffic Light Gate (GREEN / AMBER / RED)
+    const hasSevereTrap = traps.includes("BELOW_ANN_S4") || traps.includes("HIGH_PLEDGE") || (traps.includes("BELOW_FALLING_200DMA") && traps.includes("WEAK_CFO_PAT"));
+    if (hasSevereTrap || s.signal === "AVOID" || traps.length >= 3) s.trafficLight = "RED";
+    else if (s.actionScore >= 62 && traps.length === 0 && (s.above200 || s.goldenConfluence)) s.trafficLight = "GREEN";
+    else if (s.actionScore >= 58 && traps.length <= 1 && !traps.includes("BELOW_FALLING_200DMA") && (s.mbScore == null || s.mbScore >= 55)) s.trafficLight = "GREEN";
+    else s.trafficLight = "AMBER";
+  }
+
+  // Assign post-move performance ranks (Monthly & Annual)
+  const monTrigs = stocks.filter((s) => s.mon?.triggered).sort((a, b) => (b.mon.retSinceTrig ?? -999) - (a.mon.retSinceTrig ?? -999));
+  monTrigs.forEach((s, i) => { s.monPerfRank = i + 1; });
+  const annTrigs = stocks.filter((s) => s.ann?.triggered).sort((a, b) => (b.ann.retSinceTrig ?? -999) - (a.ann.retSinceTrig ?? -999));
+  annTrigs.forEach((s, i) => { s.annPerfRank = i + 1; });
+
+  // Build calendar columns for both Monthly (01-31) & Annual (Jan-Dec) Tracking Matrices
+  const latestDate = stocks.map((s) => s.latestDate).sort().at(-1) || today;
+  const activeMonth = latestDate.slice(0, 7);
+  const activeYear = latestDate.slice(0, 4);
+  const obsDaySet = new Set();
+  for (const s of stocks) if (s.mon?.daily) for (const dt of Object.keys(s.mon.daily)) obsDaySet.add(dt);
+  const obsDays = Array.from(obsDaySet).sort();
+  const [cy, cm] = activeMonth.split("-").map(Number);
+  const lastDom = new Date(Date.UTC(cy, cm, 0)).getUTCDate();
+  const calendarDays = [];
+  for (let d = 1; d <= lastDom; d++) {
+    const dtObj = new Date(Date.UTC(cy, cm - 1, d));
+    const dow = dtObj.getUTCDay();
+    const iso = `${cy}-${String(cm).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+    if ((dow === 0 || dow === 6) && !obsDaySet.has(iso)) continue;
+    if (iso <= latestDate && !obsDaySet.has(iso)) continue;
+    calendarDays.push({
+      date: iso, day: d,
+      weekday: dtObj.toLocaleString("en-US", { weekday: "short", timeZone: "UTC" }),
+      status: iso <= latestDate ? "traded" : "upcoming",
+    });
+  }
+  const MONTHS_LBL = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const lastMNum = Number(activeMonth.slice(5, 7));
+  const calendarMonths = [];
+  for (let m = 1; m <= 12; m++) {
+    calendarMonths.push({
+      monthKey: `${activeYear}-${String(m).padStart(2, "0")}`,
+      label: `${MONTHS_LBL[m - 1]} ${activeYear.slice(2)}`,
+      status: m <= lastMNum ? "traded" : "upcoming",
+    });
   }
 
   // Sort default by actionScore desc
   stocks.sort((a, b) => b.actionScore - a.actionScore);
 
   const countBy = (fn) => stocks.filter(fn).length;
-  const latestDate = stocks.map((s) => s.latestDate).sort().at(-1) || today;
+  const newTriggers = stocks.filter((s) => s.mon?.triggerDate === latestDate).slice(0, 12).map((s) => s.symbol);
   const counts = {
     total: stocks.length,
     withFundamentals: countBy((s) => s.fundamentals != null),
+    green: countBy((s) => s.trafficLight === "GREEN"),
     primeBuy: countBy((s) => s.signal === "PRIME_BUY"),
     annBuy: countBy((s) => s.signal === "ANN_S3_BUY"),
     monPullback: countBy((s) => s.signal === "MON_S3_PULLBACK"),
+    monTriggered: countBy((s) => s.mon?.triggered),
+    annTriggered: countBy((s) => s.ann?.triggered),
     watchS3: countBy((s) => s.signal === "WATCH_S3"),
     trending: countBy((s) => s.signal === "TRENDING"),
     extended: countBy((s) => s.signal === "EXTENDED"),
@@ -721,8 +849,13 @@ async function main() {
   const bundle = {
     generatedAt: new Date().toISOString(),
     dataAsOf: latestDate,
+    activeMonth,
+    activeYear,
+    calendarDays,
+    calendarMonths,
+    newTriggers,
     niftyPrice: niftyBars?.length ? r2(niftyBars.at(-1).c) : null,
-    sources: "NSE Midcap 150 / Smallcap 250 / Microcap 250 / Nifty 500 + Yahoo Finance Daily OHLCV + Screener.in Fundamentals (cached)",
+    sources: "NSE Midcap 150 / Smallcap 250 / Microcap 250 / Nifty 500 + Yahoo Finance Daily OHLCV + Official NSE Bhavcopy + Screener.in Fundamentals",
     counts,
     stocks,
   };
