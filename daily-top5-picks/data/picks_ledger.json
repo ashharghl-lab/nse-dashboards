@@ -1,95 +1,10 @@
 {
-  "createdAt": "2026-12-21T23:11:29.657Z",
+  "createdAt": "2026-12-21T23:34:55.560Z",
   "picks": [
-    {
-      "id": "2026-12-21_WELCORP",
-      "pickDate": "2026-12-21",
-      "recommendedAt": "2026-12-21T23:11:29.681Z",
-      "symbol": "WELCORP",
-      "companyName": "Welspun Corp Ltd.",
-      "industry": "Capital Goods",
-      "tier": "Smallcap 250",
-      "isLender": false,
-      "entryPrice": 2362.4,
-      "entryNifty": 25728.55,
-      "conviction": 68,
-      "breakdown": {
-        "alignment": 26,
-        "timing": 19,
-        "fundamentals": 21,
-        "flow": 2
-      },
-      "dashboards": [
-        "Annual S3",
-        "Monthly S3",
-        "Multibagger"
-      ],
-      "reasons": [
-        "Annual S3: GREEN (TOUCH 2026-01, +223.95% vs S3, Sec #6)",
-        "Monthly S3: Monthly S3 Pullback (ΔS3 6.46%)",
-        "Multibagger: Smallcap 250, MB Score 84/100",
-        "Healthy pullback (-18.54% from 52W high) — not chasing tops",
-        "Fundamentals: ROCE 22.9% · Sales3Y 20% · PAT3Y 119% · QtrPAT +11.49% · PEG 0.22",
-        "Strong cash conversion (3Y CFO/PAT 1.02x)",
-        "FII+DII rising (+7.46% over 3Q)"
-      ],
-      "risks": [
-        "Lower trigger delivery (34.1%)"
-      ],
-      "entryMetrics": {
-        "mbScore": 84,
-        "actionScore": 84.9,
-        "mcapCr": 62318,
-        "roce": 22.9,
-        "roe": 19.4,
-        "sales3y": 20,
-        "pat3y": 119,
-        "qPatYoY": 11.49,
-        "peg": 0.22,
-        "debtToEquity": 0.1,
-        "cfoPat3y": 1.02,
-        "delPct": 34.08,
-        "adtvCr": 173.25,
-        "dd52h": -18.54,
-        "sma200": 1778.93,
-        "s3Ann": 720.69,
-        "s4Ann": 629.67,
-        "r3Ann": 902.71,
-        "s3Mon": 2219.04,
-        "r3Mon": 2420.56,
-        "trail25Stop": 2175,
-        "annZone": "Above R4",
-        "monZone": "P–R3"
-      },
-      "status": "OPEN",
-      "latestDate": "2026-12-21",
-      "latestPrice": 2362.4,
-      "retPct": 0,
-      "niftyRetPct": 0,
-      "alphaPct": 0,
-      "peakPrice": 2362.4,
-      "peakRetPct": 0,
-      "troughPrice": 2362.4,
-      "maxDrawdownPct": 0,
-      "daysHeld": 0,
-      "exitAlert": "Fresh Entry",
-      "history": [
-        {
-          "date": "2026-12-21",
-          "c": 2362.4,
-          "retPct": 0
-        }
-      ],
-      "liveSma200": 1778.93,
-      "liveAnnS4": 629.67,
-      "liveAnnR3": 902.71,
-      "liveTrail25": 1771.8,
-      "taxBand": "STCG (366d)"
-    },
     {
       "id": "2026-12-21_AJANTPHARM",
       "pickDate": "2026-12-21",
-      "recommendedAt": "2026-12-21T23:11:29.681Z",
+      "recommendedAt": "2026-12-21T23:34:55.583Z",
       "symbol": "AJANTPHARM",
       "companyName": "Ajanta Pharmaceuticals Ltd.",
       "industry": "Healthcare",
@@ -140,7 +55,14 @@
         "r3Mon": 3448.76,
         "trail25Stop": 2847,
         "annZone": "Above R4",
-        "monZone": "S3–P"
+        "monZone": "S3–P",
+        "momStage": null,
+        "momHorizon": null,
+        "momScore": null,
+        "ret3y": null,
+        "ret1y": null,
+        "momSupports": [],
+        "momActionPlan": null
       },
       "status": "OPEN",
       "latestDate": "2026-12-21",
@@ -170,7 +92,7 @@
     {
       "id": "2026-12-21_LALPATHLAB",
       "pickDate": "2026-12-21",
-      "recommendedAt": "2026-12-21T23:11:29.681Z",
+      "recommendedAt": "2026-12-21T23:34:55.583Z",
       "symbol": "LALPATHLAB",
       "companyName": "Dr. Lal Path Labs Ltd.",
       "industry": "Healthcare",
@@ -222,7 +144,18 @@
         "r3Mon": 2068.08,
         "trail25Stop": 1557.68,
         "annZone": "Above R4",
-        "monZone": "S3–P"
+        "monZone": "S3–P",
+        "momStage": "Near Highs (Don't Chase)",
+        "momHorizon": "1Y Leader",
+        "momScore": 34.54,
+        "ret3y": 52.13,
+        "ret1y": 36.95,
+        "momSupports": [
+          "50 DMA",
+          "100 DMA",
+          "Mon S3"
+        ],
+        "momActionPlan": "Strong momentum near highs (-5.83%). Don't chase — wait for dip toward ₹1944.33."
       },
       "status": "OPEN",
       "latestDate": "2026-12-21",
@@ -243,6 +176,13 @@
           "retPct": 0
         }
       ],
+      "liveMomStage": "Near Highs (Don't Chase)",
+      "liveMomHorizon": "1Y Leader",
+      "liveMomSupports": [
+        "50 DMA",
+        "100 DMA",
+        "Mon S3"
+      ],
       "liveSma200": 1729.68,
       "liveAnnS4": 1126.72,
       "liveAnnR3": 1638.31,
@@ -252,7 +192,7 @@
     {
       "id": "2026-12-21_MSUMI",
       "pickDate": "2026-12-21",
-      "recommendedAt": "2026-12-21T23:11:29.680Z",
+      "recommendedAt": "2026-12-21T23:34:55.583Z",
       "symbol": "MSUMI",
       "companyName": "Motherson Sumi Wiring India Ltd.",
       "industry": "Automobile and Auto Components",
@@ -306,7 +246,14 @@
         "r3Mon": 43.7,
         "trail25Stop": 39.62,
         "annZone": "S4–S3",
-        "monZone": "P–R3"
+        "monZone": "P–R3",
+        "momStage": null,
+        "momHorizon": null,
+        "momScore": null,
+        "ret3y": null,
+        "ret1y": null,
+        "momSupports": [],
+        "momActionPlan": null
       },
       "status": "OPEN",
       "latestDate": "2026-12-21",
@@ -336,7 +283,7 @@
     {
       "id": "2026-12-21_ABBOTINDIA",
       "pickDate": "2026-12-21",
-      "recommendedAt": "2026-12-21T23:11:29.680Z",
+      "recommendedAt": "2026-12-21T23:34:55.583Z",
       "symbol": "ABBOTINDIA",
       "companyName": "Abbott India Ltd.",
       "industry": "Healthcare",
@@ -389,7 +336,14 @@
         "r3Mon": 28440.75,
         "trail25Stop": 21476.25,
         "annZone": "S3–P",
-        "monZone": "S4–S3"
+        "monZone": "S4–S3",
+        "momStage": null,
+        "momHorizon": null,
+        "momScore": null,
+        "ret3y": null,
+        "ret1y": null,
+        "momSupports": [],
+        "momActionPlan": null
       },
       "status": "OPEN",
       "latestDate": "2026-12-21",
@@ -415,11 +369,114 @@
       "liveAnnR3": 31455.46,
       "liveTrail25": 20070,
       "taxBand": "STCG (366d)"
+    },
+    {
+      "id": "2026-12-21_WELCORP",
+      "pickDate": "2026-12-21",
+      "recommendedAt": "2026-12-21T23:34:55.583Z",
+      "symbol": "WELCORP",
+      "companyName": "Welspun Corp Ltd.",
+      "industry": "Capital Goods",
+      "tier": "Smallcap 250",
+      "isLender": false,
+      "entryPrice": 2362.4,
+      "entryNifty": 25728.55,
+      "conviction": 80,
+      "breakdown": {
+        "alignment": 34,
+        "timing": 23,
+        "fundamentals": 21,
+        "flow": 2
+      },
+      "dashboards": [
+        "Annual S3",
+        "Monthly S3",
+        "Multibagger",
+        "Mom Pullback"
+      ],
+      "reasons": [
+        "Annual S3: GREEN (TOUCH 2026-01, +223.95% vs S3, Sec #6)",
+        "Monthly S3: Monthly S3 Pullback (ΔS3 6.46%)",
+        "Multibagger: Smallcap 250, MB Score 84/100",
+        "Mom Pullback: Prime Pullback Entry — 3Y Leader (3Y +363.03%, 1Y +197.82%), @ 50 DMA + 100 DMA, RSI 54.91",
+        "Healthy pullback (-18.54% from 52W high) — not chasing tops",
+        "Fundamentals: ROCE 22.9% · Sales3Y 20% · PAT3Y 119% · QtrPAT +11.49% · PEG 0.22",
+        "Strong cash conversion (3Y CFO/PAT 1.02x)",
+        "FII+DII rising (+7.46% over 3Q)"
+      ],
+      "risks": [
+        "Lower trigger delivery (34.1%)"
+      ],
+      "entryMetrics": {
+        "mbScore": 84,
+        "actionScore": 84.9,
+        "mcapCr": 62318,
+        "roce": 22.9,
+        "roe": 19.4,
+        "sales3y": 20,
+        "pat3y": 119,
+        "qPatYoY": 11.49,
+        "peg": 0.22,
+        "debtToEquity": 0.1,
+        "cfoPat3y": 1.02,
+        "delPct": 34.08,
+        "adtvCr": 173.25,
+        "dd52h": -18.54,
+        "sma200": 1778.93,
+        "s3Ann": 720.69,
+        "s4Ann": 629.67,
+        "r3Ann": 902.71,
+        "s3Mon": 2219.04,
+        "r3Mon": 2420.56,
+        "trail25Stop": 2175,
+        "annZone": "Above R4",
+        "monZone": "P–R3",
+        "momStage": "Prime Pullback Entry",
+        "momHorizon": "3Y Leader",
+        "momScore": 95,
+        "ret3y": 363.03,
+        "ret1y": 197.82,
+        "momSupports": [
+          "50 DMA",
+          "100 DMA"
+        ],
+        "momActionPlan": "Enter 50% now near 50 DMA + 100 DMA (-18.54% off 52W high, RSI 54.91, reversal candle). Add 50% on close > ₹2287.77. Stop: close < ₹1778.93."
+      },
+      "status": "OPEN",
+      "latestDate": "2026-12-21",
+      "latestPrice": 2362.4,
+      "retPct": 0,
+      "niftyRetPct": 0,
+      "alphaPct": 0,
+      "peakPrice": 2362.4,
+      "peakRetPct": 0,
+      "troughPrice": 2362.4,
+      "maxDrawdownPct": 0,
+      "daysHeld": 0,
+      "exitAlert": "Fresh Entry",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "c": 2362.4,
+          "retPct": 0
+        }
+      ],
+      "liveMomStage": "Prime Pullback Entry",
+      "liveMomHorizon": "3Y Leader",
+      "liveMomSupports": [
+        "50 DMA",
+        "100 DMA"
+      ],
+      "liveSma200": 1778.93,
+      "liveAnnS4": 629.67,
+      "liveAnnR3": 902.71,
+      "liveTrail25": 1771.8,
+      "taxBand": "STCG (366d)"
     }
   ],
   "lastPickDate": "2026-12-21",
   "lastPickCount": 5,
   "lastNote": "Found full 5 high-conviction setups (≥ 68/100).",
-  "updatedAt": "2026-12-21T23:11:49.450Z",
+  "updatedAt": "2026-12-21T23:34:55.583Z",
   "dataAsOf": "2026-12-21"
 }

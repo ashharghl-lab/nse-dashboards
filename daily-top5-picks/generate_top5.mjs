@@ -32,6 +32,7 @@ function main() {
   const monBundle = loadGlobal(path.join(ROOT, "camarilla-s3-screener", "data", "dashboard_data.js"), "CAMARILLA_DATA");
   const intBundle = loadGlobal(path.join(ROOT, "market-intel-dashboard", "data", "intel_data.js"), "MARKET_INTEL_DATA");
   const mbBundle  = loadGlobal(path.join(ROOT, "multibagger-camarilla-dashboard", "data", "multibagger_data.js"), "MULTIBAGGER_DATA");
+  const mpBundle  = loadGlobal(path.join(ROOT, "momentum-pullback-tracker", "data", "momentum_data.js"), "MOMENTUM_DATA");
 
   if (!monBundle && !mbBundle && !annBundle) {
     throw new Error("No upstream dashboard data found.");
@@ -60,8 +61,9 @@ function main() {
   const monBySym = new Map((monSnap?.rows || []).map((r) => [r.symbol, r]));
   const intBySym = new Map((intBundle?.stocks || []).map((r) => [r.symbol, r]));
   const mbBySym  = new Map((mbBundle?.stocks || []).map((r) => [r.symbol, r]));
+  const mpBySym  = new Map((mpBundle?.stocks || []).map((r) => [r.symbol, r]));
 
-  const allSyms = new Set([...annBySym.keys(), ...monBySym.keys(), ...intBySym.keys(), ...mbBySym.keys()]);
+  const allSyms = new Set([...annBySym.keys(), ...monBySym.keys(), ...intBySym.keys(), ...mbBySym.keys(), ...mpBySym.keys()]);
 
   // Load persistent ledger (never wipes past picks!)
   const ledger = fs.existsSync(LEDGER_FILE)
@@ -82,14 +84,16 @@ function main() {
     const m = monBySym.get(sym) || null;
     const intel = intBySym.get(sym) || null;
     const mb = mbBySym.get(sym) || null;
+    const mp = mpBySym.get(sym) || null;
 
-    const price = mb?.price ?? m?.latestClose ?? a?.latestClose ?? intel?.latestClose ?? null;
+    const price = mb?.price ?? mp?.price ?? m?.latestClose ?? a?.latestClose ?? intel?.latestClose ?? null;
     if (!price || price <= 0) continue;
 
     // --- HARD SAFETY KILL SWITCHES ---
     const rejects = [];
     if (foBan.has(sym)) rejects.push("NSE F&O Ban");
     if (mb?.signal === "AVOID") rejects.push("MB AVOID");
+    if (mp?.stage === "BROKEN") rejects.push("Mom Pullback BROKEN");
     if (mb?.ann?.belowS4 || (a && a.latestClose < a.levels?.s4)) rejects.push("Below Ann S4");
     const sma200 = mb?.sma200 ?? m?.tech?.sma200 ?? null;
     const above200 = mb?.above200 ?? m?.tech?.above200 ?? true;
@@ -149,6 +153,14 @@ function main() {
       if (negN === 0) { alignPts += 4; dashboards.push("Market Intel"); }
       if (posN > negN && posN > 0) reasons.push(`Market Intel: ${posN} positive headline${posN > 1 ? "s" : ""}, clean F&O ban check`);
     }
+
+    if (mp && (mp.stage === "PRIME_ENTRY" || mp.stage === "BUY_ZONE")) {
+      alignPts += mp.stage === "PRIME_ENTRY" ? 8 : 5;
+      dashboards.push("Mom Pullback");
+      const r3Txt = mp.ret3y != null ? `3Y ${mp.ret3y > 0 ? "+" : ""}${mp.ret3y}%, ` : "";
+      const r1Txt = mp.ret1y != null ? `1Y ${mp.ret1y > 0 ? "+" : ""}${mp.ret1y}%` : "";
+      reasons.push(`Mom Pullback: ${mp.stageLabel} — ${mp.primaryHorizon} (${r3Txt}${r1Txt}), @ ${mp.supports.join(" + ") || "support"}, RSI ${mp.rsi}`);
+    }
     alignPts = Math.min(35, alignPts);
 
     // Need confirmation from AT LEAST 2 dashboards!
@@ -162,6 +174,8 @@ function main() {
     else if (a?.latestClose >= a?.levels?.s3 && a?.latestClose <= a?.levels?.p) timePts += 6;
 
     if (above200) timePts += s200Rising ? 6 : 3;
+    if (mp?.stage === "PRIME_ENTRY") timePts += 4;
+    else if (mp?.stage === "BUY_ZONE") timePts += 2;
     if (m?.triggerType === "touch" || a?.triggerType === "touch") timePts += 4;
     if (mb?.dd52h != null && mb.dd52h >= -28 && mb.dd52h <= -6) {
       timePts += 3;
@@ -260,6 +274,13 @@ function main() {
         trail25Stop: r2(Math.max(price, hi52) * 0.75),
         annZone: mb?.ann?.zone ?? m?.annualZone ?? null,
         monZone: mb?.mon?.zone ?? null,
+        momStage: mp?.stageLabel ?? null,
+        momHorizon: mp?.primaryHorizon ?? null,
+        momScore: mp?.momScore ?? null,
+        ret3y: mp?.ret3y ?? null,
+        ret1y: mp?.ret1y ?? null,
+        momSupports: mp?.supports ?? [],
+        momActionPlan: mp?.actionPlan ?? null,
       },
     });
   }
@@ -318,10 +339,16 @@ function main() {
   // Update live tracking for ALL existing picks in ledger!
   for (const p of ledger.picks) {
     const mb = mbBySym.get(p.symbol);
+    const mp = mpBySym.get(p.symbol);
     const m = monBySym.get(p.symbol);
     const a = annBySym.get(p.symbol);
-    const livePx = mb?.price ?? m?.latestClose ?? a?.latestClose ?? p.latestPrice ?? p.entryPrice;
-    const liveDt = mb?.latestDate ?? m?.latestDate ?? a?.latestDate ?? dataAsOf;
+    const livePx = mb?.price ?? mp?.price ?? m?.latestClose ?? a?.latestClose ?? p.latestPrice ?? p.entryPrice;
+    const liveDt = mb?.latestDate ?? mp?.latestDate ?? m?.latestDate ?? a?.latestDate ?? dataAsOf;
+    if (mp) {
+      p.liveMomStage = mp.stageLabel;
+      p.liveMomHorizon = mp.primaryHorizon;
+      p.liveMomSupports = mp.supports || [];
+    }
     if (!livePx || livePx <= 0) continue;
 
     p.latestDate = liveDt;

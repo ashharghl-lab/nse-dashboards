@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:11:49.450Z",
+  "generatedAt": "2026-12-21T23:34:55.583Z",
   "dataAsOf": "2026-12-21",
   "summary": {
     "totalPicks": 5,
@@ -9,14 +9,14 @@
     "avgRetPct": 0,
     "avgAlphaPct": 0,
     "bestPick": {
-      "symbol": "WELCORP",
+      "symbol": "AJANTPHARM",
       "retPct": 0
     },
     "worstPick": {
-      "symbol": "WELCORP",
+      "symbol": "AJANTPHARM",
       "retPct": 0
     },
-    "qualifiedPool": 0,
+    "qualifiedPool": 7,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,

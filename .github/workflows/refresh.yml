@@ -49,15 +49,15 @@ jobs:
         continue-on-error: true
         run: node multibagger-camarilla-dashboard/fetch_multibagger.mjs
 
-      - name: 5/6 Generate & Track Daily Top-5 Picks
-        id: top5
-        continue-on-error: true
-        run: node daily-top5-picks/generate_top5.mjs
-
-      - name: 6/6 Refresh 3Y Momentum Pullback Tracker
+      - name: 5/6 Refresh 3Y Momentum Pullback Tracker
         id: mompb
         continue-on-error: true
         run: node momentum-pullback-tracker/fetch_momentum_pullback.mjs
+
+      - name: 6/6 Generate & Track Daily Top-5 Picks
+        id: top5
+        continue-on-error: true
+        run: node daily-top5-picks/generate_top5.mjs
 
       - name: Print run summary
         run: |

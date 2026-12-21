@@ -59,6 +59,7 @@ code { background: var(--surface-3); padding: 1px 5px; border-radius: 4px; font-
 }
 .btn:hover { background: var(--surface-3); border-color: var(--dim); }
 .btn-link.hub { background: var(--surface-3); }
+.btn-link.mp { background: var(--cyan-soft); color: var(--cyan); border-color: rgba(34,211,238,0.35); }
 .btn-link.emerald { background: var(--emerald-soft); color: var(--emerald); border-color: rgba(16,185,129,0.35); }
 .btn-link.violet { background: var(--violet-soft); color: var(--violet); border-color: rgba(167,139,250,0.35); }
 .btn-link.amber { background: var(--amber-soft); color: var(--amber); border-color: rgba(245,158,11,0.35); }
@@ -113,6 +114,7 @@ code { background: var(--surface-3); padding: 1px 5px; border-radius: 4px; font-
 .db-pill.mon { background: var(--amber-soft); color: var(--amber); }
 .db-pill.mb { background: var(--emerald-soft); color: var(--emerald); }
 .db-pill.int { background: var(--teal-soft); color: var(--teal); }
+.db-pill.mp { background: var(--cyan-soft); color: var(--cyan); }
 .tag { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 5px; }
 .tag.ok { background: var(--emerald-soft); color: var(--emerald); }
 .tag.warn { background: var(--amber-soft); color: var(--amber); }
