@@ -1,8 +1,8 @@
 {
   "monthKey": "2026-12",
   "label": "December 2026",
-  "dataAsOf": "2026-12-18",
-  "generatedAt": "2026-12-21T18:32:17.712Z",
+  "dataAsOf": "2026-12-21",
+  "generatedAt": "2026-12-21T18:39:58.170Z",
   "macro": [
     {
       "group": "indices",
@@ -31,10 +31,10 @@
       "name": "S&P 500",
       "ticker": "^GSPC",
       "unit": "pts",
-      "level": 7334.05,
+      "level": 7336.55,
       "dayChgPct": null,
-      "momPct": 0.45,
-      "yoyPct": 5.69,
+      "momPct": 0.48,
+      "yoyPct": 5.73,
       "asOf": "2026-12-22"
     },
     {
@@ -42,10 +42,10 @@
       "name": "Nasdaq",
       "ticker": "^IXIC",
       "unit": "pts",
-      "level": 24955.85,
+      "level": 24963.5,
       "dayChgPct": null,
-      "momPct": 0.27,
-      "yoyPct": 6.37,
+      "momPct": 0.3,
+      "yoyPct": 6.4,
       "asOf": "2026-12-22"
     },
     {
@@ -53,10 +53,10 @@
       "name": "Dow Jones",
       "ticker": "^DJI",
       "unit": "pts",
-      "level": 49708.75,
+      "level": 49725.91,
       "dayChgPct": null,
-      "momPct": 0.27,
-      "yoyPct": 1.67,
+      "momPct": 0.31,
+      "yoyPct": 1.7,
       "asOf": "2026-12-22"
     },
     {
@@ -108,10 +108,10 @@
       "name": "Brent Crude",
       "ticker": "BZ=F",
       "unit": "USD/bbl",
-      "level": 88.16,
+      "level": 88.26,
       "dayChgPct": null,
-      "momPct": -2.07,
-      "yoyPct": 35.48,
+      "momPct": -1.96,
+      "yoyPct": 35.64,
       "asOf": "2026-12-21"
     },
     {
@@ -119,10 +119,10 @@
       "name": "WTI Crude",
       "ticker": "CL=F",
       "unit": "USD/bbl",
-      "level": 81.29,
+      "level": 81.42,
       "dayChgPct": null,
-      "momPct": 0.05,
-      "yoyPct": 33.31,
+      "momPct": 0.21,
+      "yoyPct": 33.52,
       "asOf": "2026-12-21"
     },
     {
@@ -130,10 +130,10 @@
       "name": "Gold",
       "ticker": "GC=F",
       "unit": "USD/oz",
-      "level": 3633.1,
+      "level": 3636,
       "dayChgPct": null,
-      "momPct": -1.22,
-      "yoyPct": -9.09,
+      "momPct": -1.14,
+      "yoyPct": -9.02,
       "asOf": "2026-12-21"
     },
     {
@@ -143,8 +143,8 @@
       "unit": "USD/oz",
       "level": 42.27,
       "dayChgPct": null,
-      "momPct": -1.13,
-      "yoyPct": -11.94,
+      "momPct": -1.11,
+      "yoyPct": -11.93,
       "asOf": "2026-12-21"
     },
     {
@@ -154,8 +154,8 @@
       "unit": "USD/lb",
       "level": 5.49,
       "dayChgPct": null,
-      "momPct": 1.95,
-      "yoyPct": 8.34,
+      "momPct": 1.99,
+      "yoyPct": 8.38,
       "asOf": "2026-12-21"
     },
     {
@@ -165,8 +165,8 @@
       "unit": "USD/mmBtu",
       "level": 3.5,
       "dayChgPct": null,
-      "momPct": -1.85,
-      "yoyPct": -15.01,
+      "momPct": -1.93,
+      "yoyPct": -15.08,
       "asOf": "2026-12-21"
     },
     {
@@ -185,10 +185,10 @@
       "name": "DXY Dollar Index",
       "ticker": "DX-Y.NYB",
       "unit": "pts",
-      "level": 106.2,
+      "level": 106.18,
       "dayChgPct": null,
-      "momPct": -0.08,
-      "yoyPct": 9.5,
+      "momPct": -0.1,
+      "yoyPct": 9.47,
       "asOf": "2026-12-21"
     },
     {
@@ -196,10 +196,10 @@
       "name": "US 10Y Yield",
       "ticker": "^TNX",
       "unit": "%",
-      "level": 5.02,
+      "level": 5.01,
       "dayChgPct": null,
-      "momPct": 0.78,
-      "yoyPct": 18.32,
+      "momPct": 0.68,
+      "yoyPct": 18.2,
       "asOf": "2026-12-21"
     },
     {
@@ -215,230 +215,230 @@
     }
   ],
   "nse": {
-    "indexDate": "2026-12-18",
+    "indexDate": "2026-12-21",
     "indices": [
       {
         "name": "Nifty 50",
-        "date": "18-12-2026",
-        "close": 25728.55,
-        "changePct": 0.27,
-        "turnoverCr": 46592.29,
-        "pe": 20.96,
-        "pb": 3.16,
-        "divYield": 1.33
+        "date": "21-12-2026",
+        "close": 25562.55,
+        "changePct": -0.65,
+        "turnoverCr": 41159.92,
+        "pe": 20.82,
+        "pb": 3.14,
+        "divYield": 1.34
       },
       {
         "name": "Nifty Next 50",
-        "date": "18-12-2026",
-        "close": 73045.45,
-        "changePct": 0.35,
-        "turnoverCr": 15488.53,
-        "pe": 17.7,
-        "pb": 3.51,
-        "divYield": 1.28
+        "date": "21-12-2026",
+        "close": 72284.4,
+        "changePct": -1.04,
+        "turnoverCr": 12038.12,
+        "pe": 17.52,
+        "pb": 3.47,
+        "divYield": 1.29
       },
       {
         "name": "Nifty 100",
-        "date": "18-12-2026",
-        "close": 26591.15,
-        "changePct": 0.28,
-        "turnoverCr": 62080.82,
-        "pe": 20.3,
-        "pb": 3.21,
-        "divYield": 1.32
+        "date": "21-12-2026",
+        "close": 26400.9,
+        "changePct": -0.72,
+        "turnoverCr": 53198.04,
+        "pe": 20.15,
+        "pb": 3.19,
+        "divYield": 1.33
       },
       {
         "name": "Nifty 500",
-        "date": "18-12-2026",
-        "close": 24122.05,
-        "changePct": 0.38,
-        "turnoverCr": 118744.99,
-        "pe": 22.53,
-        "pb": 3.38,
-        "divYield": 1.17
+        "date": "21-12-2026",
+        "close": 23916.5,
+        "changePct": -0.85,
+        "turnoverCr": 98265.78,
+        "pe": 22.34,
+        "pb": 3.35,
+        "divYield": 1.18
       },
       {
         "name": "NIFTY Midcap 100",
-        "date": "18-12-2026",
-        "close": 62459.7,
-        "changePct": 0.57,
-        "turnoverCr": 30140.15,
-        "pe": 28.05,
-        "pb": 3.98,
-        "divYield": 0.87
+        "date": "21-12-2026",
+        "close": 61653.45,
+        "changePct": -1.29,
+        "turnoverCr": 19523.99,
+        "pe": 27.69,
+        "pb": 3.93,
+        "divYield": 0.88
       },
       {
         "name": "NIFTY Smallcap 100",
-        "date": "18-12-2026",
-        "close": 20004.2,
-        "changePct": 0.83,
-        "turnoverCr": 13451.05,
-        "pe": 35.65,
-        "pb": 3.9,
+        "date": "21-12-2026",
+        "close": 19822.5,
+        "changePct": -0.91,
+        "turnoverCr": 16011.9,
+        "pe": 35.33,
+        "pb": 3.86,
         "divYield": 0.61
       },
       {
         "name": "Nifty Auto",
-        "date": "18-12-2026",
-        "close": 28396.55,
-        "changePct": -0.14,
-        "turnoverCr": 4589.63,
-        "pe": 31,
-        "pb": 4.44,
+        "date": "21-12-2026",
+        "close": 28242.4,
+        "changePct": -0.54,
+        "turnoverCr": 3624.99,
+        "pe": 30.83,
+        "pb": 4.41,
         "divYield": 1.03
       },
       {
         "name": "Nifty Bank",
-        "date": "18-12-2026",
-        "close": 63909.6,
-        "changePct": 0.52,
-        "turnoverCr": 10506.01,
-        "pe": 14.13,
-        "pb": 1.92,
-        "divYield": 0.98
+        "date": "21-12-2026",
+        "close": 62906.95,
+        "changePct": -1.57,
+        "turnoverCr": 7722.7,
+        "pe": 13.9,
+        "pb": 1.89,
+        "divYield": 1
       },
       {
         "name": "Nifty Energy",
-        "date": "18-12-2026",
-        "close": 36566.4,
-        "changePct": 0.31,
-        "turnoverCr": 7845.67,
-        "pe": 13.12,
-        "pb": 2,
-        "divYield": 2.4
+        "date": "21-12-2026",
+        "close": 36309.1,
+        "changePct": -0.7,
+        "turnoverCr": 5854.18,
+        "pe": 13.03,
+        "pb": 1.99,
+        "divYield": 2.41
       },
       {
         "name": "Nifty FMCG",
-        "date": "18-12-2026",
-        "close": 49103.9,
-        "changePct": 0.45,
-        "turnoverCr": 3527,
-        "pe": 34.48,
-        "pb": 8.15,
-        "divYield": 2.35
+        "date": "21-12-2026",
+        "close": 48556.65,
+        "changePct": -1.11,
+        "turnoverCr": 2358.29,
+        "pe": 34.1,
+        "pb": 8.06,
+        "divYield": 2.38
       },
       {
         "name": "Nifty IT",
-        "date": "18-12-2026",
-        "close": 32692.7,
-        "changePct": 1.35,
-        "turnoverCr": 4854.08,
-        "pe": 19.95,
-        "pb": 5.71,
+        "date": "21-12-2026",
+        "close": 32741.8,
+        "changePct": 0.15,
+        "turnoverCr": 2829.91,
+        "pe": 19.98,
+        "pb": 5.72,
         "divYield": 3.51
       },
       {
         "name": "Nifty Metal",
-        "date": "18-12-2026",
-        "close": 11638.2,
-        "changePct": 0.41,
-        "turnoverCr": 7729.84,
-        "pe": 13.77,
-        "pb": 2.47,
-        "divYield": 1.56
+        "date": "21-12-2026",
+        "close": 11450.3,
+        "changePct": -1.61,
+        "turnoverCr": 19593.49,
+        "pe": 13.55,
+        "pb": 2.43,
+        "divYield": 1.59
       },
       {
         "name": "Nifty Pharma",
-        "date": "18-12-2026",
-        "close": 31693.9,
-        "changePct": 1.48,
-        "turnoverCr": 7132.7,
-        "pe": 50.98,
-        "pb": 5.97,
-        "divYield": 0.48
+        "date": "21-12-2026",
+        "close": 31227.5,
+        "changePct": -1.47,
+        "turnoverCr": 4998.98,
+        "pe": 50.23,
+        "pb": 5.88,
+        "divYield": 0.49
       },
       {
         "name": "Nifty Realty",
-        "date": "18-12-2026",
-        "close": 929.7,
-        "changePct": -1.83,
-        "turnoverCr": 1544.09,
-        "pe": 39.06,
+        "date": "21-12-2026",
+        "close": 929.05,
+        "changePct": -0.07,
+        "turnoverCr": 821.28,
+        "pe": 39.03,
         "pb": 4.06,
         "divYield": 0.45
       },
       {
         "name": "India VIX",
-        "date": "18-12-2026",
-        "close": 13.39,
-        "changePct": -5.44,
+        "date": "21-12-2026",
+        "close": 13.62,
+        "changePct": 1.66,
         "turnoverCr": null,
         "pe": null,
         "pb": null,
         "divYield": null
       }
     ],
-    "oiDate": "2026-12-18",
+    "oiDate": "2026-12-21",
     "participantOI": [
       {
         "type": "Client",
-        "futIdxLong": 171363,
-        "futIdxShort": 72725,
-        "futIdxNet": 98638,
-        "futIdxLongPct": 70.21,
-        "futStkLong": 3363476,
-        "futStkShort": 295019,
-        "futStkNet": 3068457,
-        "optIdxCallNet": -15363,
-        "optIdxPutNet": -417083,
-        "totalLong": 14112319,
-        "totalShort": 10139305
+        "futIdxLong": 183229,
+        "futIdxShort": 71151,
+        "futIdxNet": 112078,
+        "futIdxLongPct": 72.03,
+        "futStkLong": 3416299,
+        "futStkShort": 294819,
+        "futStkNet": 3121480,
+        "optIdxCallNet": 278174,
+        "optIdxPutNet": -499408,
+        "totalLong": 15521218,
+        "totalShort": 11194202
       },
       {
         "type": "DII",
-        "futIdxLong": 45936,
-        "futIdxShort": 28938,
-        "futIdxNet": 16998,
-        "futIdxLongPct": 61.35,
-        "futStkLong": 371840,
-        "futStkShort": 4485671,
-        "futStkNet": -4113831,
-        "optIdxCallNet": 6069,
-        "optIdxPutNet": 51597,
-        "totalLong": 562960,
-        "totalShort": 5092100
+        "futIdxLong": 42095,
+        "futIdxShort": 28926,
+        "futIdxNet": 13169,
+        "futIdxLongPct": 59.27,
+        "futStkLong": 371554,
+        "futStkShort": 4514869,
+        "futStkNet": -4143315,
+        "optIdxCallNet": 6511,
+        "optIdxPutNet": 50160,
+        "totalLong": 555070,
+        "totalShort": 5121111
       },
       {
         "type": "FII",
-        "futIdxLong": 46339,
-        "futIdxShort": 141284,
-        "futIdxNet": -94945,
-        "futIdxLongPct": 24.7,
-        "futStkLong": 3490070,
-        "futStkShort": 2767288,
-        "futStkNet": 722782,
-        "optIdxCallNet": -126040,
-        "optIdxPutNet": 216199,
-        "totalLong": 5671458,
-        "totalShort": 5052179
+        "futIdxLong": 45190,
+        "futIdxShort": 145279,
+        "futIdxNet": -100089,
+        "futIdxLongPct": 23.73,
+        "futStkLong": 3483973,
+        "futStkShort": 2781522,
+        "futStkNet": 702451,
+        "optIdxCallNet": -222334,
+        "optIdxPutNet": 293966,
+        "totalLong": 5849459,
+        "totalShort": 5305948
       },
       {
         "type": "Pro",
-        "futIdxLong": 25916,
-        "futIdxShort": 46607,
-        "futIdxNet": -20691,
-        "futIdxLongPct": 35.73,
-        "futStkLong": 832655,
-        "futStkShort": 510063,
-        "futStkNet": 322592,
-        "optIdxCallNet": 135335,
-        "optIdxPutNet": 149287,
-        "totalLong": 5332356,
-        "totalShort": 5395509
+        "futIdxLong": 27227,
+        "futIdxShort": 52385,
+        "futIdxNet": -25158,
+        "futIdxLongPct": 34.2,
+        "futStkLong": 851727,
+        "futStkShort": 532343,
+        "futStkNet": 319384,
+        "optIdxCallNet": -62351,
+        "optIdxPutNet": 155282,
+        "totalLong": 5639949,
+        "totalShort": 5944435
       },
       {
         "type": "TOTAL",
-        "futIdxLong": 289554,
-        "futIdxShort": 289554,
+        "futIdxLong": 297741,
+        "futIdxShort": 297741,
         "futIdxNet": 0,
         "futIdxLongPct": 50,
-        "futStkLong": 8058041,
-        "futStkShort": 8058041,
+        "futStkLong": 8123553,
+        "futStkShort": 8123553,
         "futStkNet": 0,
         "optIdxCallNet": 0,
         "optIdxPutNet": 0,
-        "totalLong": 25679093,
-        "totalShort": 25679093
+        "totalLong": 27565696,
+        "totalShort": 27565696
       }
     ],
     "foBanDate": "22-DEC-2026",
@@ -1607,214 +1607,27 @@
   ],
   "stocks": [
     {
-      "symbol": "ANANDRATHI",
-      "companyName": "Anand Rathi Wealth Ltd.",
-      "industry": "Financial Services",
-      "triggerDate": "2026-12-16",
-      "triggerClose": 2408,
-      "latestClose": 2540,
-      "retPct": 5.48,
-      "peakPct": 7.3,
-      "readinessScore": 69.02,
-      "delPct": 47.54,
-      "latestDelPct": 31.11,
-      "hasGoldenConfluence": false,
-      "annualZone": "Above Ann R3",
-      "rrRatio": 0,
-      "s3": 2384.56,
-      "s4": 2329.12,
-      "r3": 2495.44,
-      "rsi": 76.64,
-      "rsVsNifty": 4.96,
-      "sectorRank": 9,
-      "status": "Hit R3",
-      "scope": "monthly",
-      "inFoBan": false,
-      "deals": [],
-      "fundamentals": {
-        "basis": "consolidated",
-        "url": "https://www.screener.in/company/ANANDRATHI/consolidated/",
-        "marketCapCr": 42174,
-        "pe": 92.8,
-        "bookValue": 77.3,
-        "divYield": 0.26,
-        "roce": 59.2,
-        "roe": 47.3,
-        "high52": 2584,
-        "low52": 1354,
-        "latestQuarter": "Sep 2026",
-        "quarterLabels": [
-          "Sep 2025",
-          "Dec 2025",
-          "Mar 2026",
-          "Jun 2026",
-          "Sep 2026"
-        ],
-        "sales": {
-          "latest": 344,
-          "qoqPct": 6.83,
-          "yoyPct": 15.82,
-          "trend5": [
-            297,
-            290,
-            288,
-            322,
-            344
-          ]
-        },
-        "netProfit": {
-          "latest": 89,
-          "qoqPct": -45.4,
-          "yoyPct": -11,
-          "trend5": [
-            100,
-            100,
-            103,
-            163,
-            89
-          ]
-        },
-        "opm": {
-          "latest": 34,
-          "qoqPct": 0,
-          "yoyPct": -26.09,
-          "trend5": [
-            46,
-            45,
-            29,
-            34,
-            34
-          ]
-        },
-        "eps": {
-          "latest": 5.36,
-          "qoqPct": -45.31,
-          "yoyPct": -10.37,
-          "trend5": [
-            5.98,
-            6.02,
-            6.21,
-            9.8,
-            5.36
-          ]
-        },
-        "shareholdingQ": {
-          "periods": [
-            "Dec 2025",
-            "Mar 2026",
-            "Jun 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 40.95,
-          "promoterChg": -0.42,
-          "fii": 6.64,
-          "fiiChg": 0.27,
-          "dii": 10.25,
-          "diiChg": -0.15,
-          "public": 42.16,
-          "publicChg": 0.3,
-          "fiiYoY": 1.08,
-          "diiYoY": 1.52,
-          "promoterYoY": -1.76
-        },
-        "shareholdingY": {
-          "periods": [
-            "Mar 2024",
-            "Mar 2025",
-            "Mar 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 40.95,
-          "promoterChg": -2.16,
-          "fii": 6.64,
-          "fiiChg": 0.86,
-          "dii": 10.25,
-          "diiChg": 1.15,
-          "public": 42.16,
-          "publicChg": 0.15,
-          "fiiYoY": 4.93,
-          "diiYoY": 0.26,
-          "promoterYoY": -7.79
-        },
-        "pledgePct": null
-      },
-      "news": [
-        {
-          "title": "Anand Rathi Wealth Limited (ANANDRATHI.NS) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HNHBOdXNuc0FmZTlPaGZTTDFRd1ItQ2FGLUxFMC0xRy0wMHE1eVdWQkhyajMzLW1rcDZqQzF0dTZYaDFtVzFxclFrLXBGWDROYXU0eEdUSDZGYkYzV1E?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797588560000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "ANANDRATHI Option Chain: Live NSE Option Chain Data, OI & Price",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVWFRa1ZrOWttMzNoNVIyaWw4VUh2c0xFSzJ3bDZOWVUtSUQyWUlxdml4S1RvSDlnOHdDUlItdjhsczlEdjFnUUZXSGJNMkRkTGFIUXBubk9OcUF4R1dhYXdhZklWZ05EWkRMaElKbmxDZTdFenEzeHlqNnBHV3lzSnMtTXZOWlB0SzlQamlrUXFlVjBxVFRj?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Trade Spotlight: How should you trade Bharti Airtel, ONGC, Anand Rathi Wealth, JSW Cement, Firstsource...",
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxORHRPMkhoX0JDdnJOeDVuNWVRdHh1OFlBakxaOWpjSWVYLUNUQ3N1Q0s2TjFRM0VfN2ZCb05BcDhLSTYxNEVXTjQwQk5EZ082b0NFOEVTS09Ba1AzYVJjUDZjaWQyejkyMUVubS1oUGJLNG1Td0M0NGIwU0xyTldwejBGTC1QX2dKMUdjVWlRbkxtdHNDZDJoU0ZtZlRHOHY5YlhJV0JHVGVTMnlMNVE1b251TmhjMkU5NmlxYmljdWlncDhxMlhKU0xNWVNmdGlNZnhrYzkxV3hfQWFfSjRJOUpBNFFTMVp6N3NYeVBidE15NDI4XzBWdXpLNGpodElyNTFhZ0FKcGZTNVFNZ3hPREVpTGJiNHFpZDhjQWtGbldGVUXSAagCQVVfeXFMT2hEMVM3M3J5N2FVVUpSMy0tSmRmVUFnbXdtZ2hsOVJwRGV2NUU2dHhyMDZMQXRQRW96VWNlWHVEZHdFOGczcWlqelpFSWYzd19CNllfendsZENmTXBQQ0RoaDJLTFB2Q1liZWtPZzBHMDNUejZEbFp5YktqY042RDFVUzU3dWJmYS0yc2xJanpkYUR4dGg0aGZBUlo3TUMtd05xM18zNHZLRjJFOUNwZHAzdlNma1RvYUROZE5wbUp3bkxvMk93RG5HY01wbF9HT0xCZWNzM2Zya28wVnlMTDllQWFHRkhYWkMxRzFTcHF4LVgwVmNSR3psazh4NG5oWFJ3S0ZNTkRvTThUV0NzZ3NxWmJGdXlqNWNpYkk2cVBWOHA1aXNyR2c?oc=5",
-          "date": "2026-10-26",
-          "ts": 1792998000000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Anand Rathi Wealth Q2 FY27 Results: 22% Growth In Adjusted To ₹121.9 Crore, Declares ₹4 Interim Dividend",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeG42cl9rYm4xZnVKLXFDYVItM1NJTmsxVk5XckVKWDBIM05YOG1FV2h5Y1A5WS1RRkQ1WU9kc21BNDg5WDVka19mWDFRMUdQUkFKbW1JRWgtYW1oMU9CR2V5LThDSFM2NnFQZXhSaVI4bUhtZU9QWVpqeFFlTG1MTlQwWWg2WFRBZERHOUctZU5oYVBXWU9Ca1JEWmpFRGtpMGJKZ05qWUszbnc?oc=5",
-          "date": "2026-10-09",
-          "ts": 1791529200000,
-          "sentiment": "positive"
-        },
-        {
-          "title": "Anand Rathi Wealth Q2 Preview: Can Profit Beat Rs 163 Crore After a Strong June Quarter?",
-          "source": "NiftyTrader",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDVtSFVESHBwQ3F6QlNNSk43M1NVVWVNMlVfT1NIMzl3RUQzamlpSWxoR1A1Y2UybmdWOF96cnM4b3drU2oxNE0yNG5iT2FsY0RYaDF5ZFNBb3hoZWZDeXVMTC1WWm1ZOFhveVBvM3FtYnpuZ19mQ0pMYWk3T25tSnJB?oc=5",
-          "date": "2026-10-06",
-          "ts": 1791270000000,
-          "sentiment": "positive"
-        }
-      ],
-      "newsSentiment": {
-        "pos": 2,
-        "neg": 0,
-        "neu": 3
-      },
-      "links": {
-        "screener": "https://www.screener.in/company/ANANDRATHI/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=ANANDRATHI",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/ANANDRATHI/"
-      }
-    },
-    {
       "symbol": "TRENT",
       "companyName": "Trent Ltd.",
       "industry": "Consumer Services",
       "triggerDate": "2026-12-11",
       "triggerClose": 3225,
-      "latestClose": 3195.9,
-      "retPct": -0.9,
+      "latestClose": 3235,
+      "retPct": 0.31,
       "peakPct": 1.9,
-      "readinessScore": 71.64,
+      "readinessScore": 71.71,
       "delPct": 46.31,
-      "latestDelPct": 89.42,
+      "latestDelPct": 46.28,
       "hasGoldenConfluence": true,
       "annualZone": "Below Ann S3",
-      "rrRatio": 2.43,
+      "rrRatio": 1.37,
       "s3": 3208.52,
       "s4": 3108.03,
       "r3": 3409.48,
-      "rsi": 48.89,
-      "rsVsNifty": -1.8,
+      "rsi": 52.23,
+      "rsVsNifty": -1.67,
       "sectorRank": 3,
-      "status": "Below S3",
+      "status": "Holding S3",
       "scope": "monthly",
       "inFoBan": false,
       "deals": [],
@@ -1981,228 +1794,41 @@
       }
     },
     {
-      "symbol": "UNITDSPR",
-      "companyName": "United Spirits Ltd.",
-      "industry": "Fast Moving Consumer Goods",
-      "triggerDate": "2026-12-11",
-      "triggerClose": 1422.8,
-      "latestClose": 1435,
-      "retPct": 0.86,
-      "peakPct": 1.84,
-      "readinessScore": 62.41,
-      "delPct": 58.65,
-      "latestDelPct": 49.93,
-      "hasGoldenConfluence": true,
-      "annualZone": "Ann S3–P Zone",
-      "rrRatio": 1.42,
-      "s3": 1422.36,
-      "s4": 1369.73,
-      "r3": 1527.64,
-      "rsi": 50.28,
-      "rsVsNifty": -2.4,
-      "sectorRank": 8,
-      "status": "Holding S3",
-      "scope": "monthly",
-      "inFoBan": false,
-      "deals": [],
-      "fundamentals": {
-        "basis": "consolidated",
-        "url": "https://www.screener.in/company/UNITDSPR/consolidated/",
-        "marketCapCr": 104375,
-        "pe": 57.6,
-        "bookValue": 125,
-        "divYield": 1.18,
-        "roce": 26.4,
-        "roe": 21.4,
-        "high52": 1576,
-        "low52": 1210,
-        "latestQuarter": "Sep 2026",
-        "quarterLabels": [
-          "Sep 2025",
-          "Dec 2025",
-          "Mar 2026",
-          "Jun 2026",
-          "Sep 2026"
-        ],
-        "sales": {
-          "latest": 3264,
-          "qoqPct": 20.53,
-          "yoyPct": 2.87,
-          "trend5": [
-            3173,
-            3691,
-            3054,
-            2708,
-            3264
-          ]
-        },
-        "netProfit": {
-          "latest": 428,
-          "qoqPct": -7.56,
-          "yoyPct": -7.76,
-          "trend5": [
-            464,
-            418,
-            539,
-            463,
-            428
-          ]
-        },
-        "opm": {
-          "latest": 20,
-          "qoqPct": 25,
-          "yoyPct": -4.76,
-          "trend5": [
-            21,
-            17,
-            19,
-            16,
-            20
-          ]
-        },
-        "eps": {
-          "latest": 5.88,
-          "qoqPct": -7.69,
-          "yoyPct": -7.84,
-          "trend5": [
-            6.38,
-            5.75,
-            7.41,
-            6.37,
-            5.88
-          ]
-        },
-        "shareholdingQ": {
-          "periods": [
-            "Dec 2025",
-            "Mar 2026",
-            "Jun 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 56.68,
-          "promoterChg": 0,
-          "fii": 12.85,
-          "fiiChg": -0.04,
-          "dii": 17.65,
-          "diiChg": 0.51,
-          "public": 12.83,
-          "publicChg": -0.46,
-          "fiiYoY": -1.53,
-          "diiYoY": 2.75,
-          "promoterYoY": 0
-        },
-        "shareholdingY": {
-          "periods": [
-            "Mar 2024",
-            "Mar 2025",
-            "Mar 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 56.68,
-          "promoterChg": 0,
-          "fii": 12.85,
-          "fiiChg": -1.56,
-          "dii": 17.65,
-          "diiChg": 2.29,
-          "public": 12.83,
-          "publicChg": -0.71,
-          "fiiYoY": -2.53,
-          "diiYoY": 4.95,
-          "promoterYoY": 0
-        },
-        "pledgePct": null
-      },
-      "news": [
-        {
-          "title": "UNITDSPR Option Chain: Live NSE Option Chain Data, OI & Price",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFZJdElWTGprVW91a0ZXaHFUdjI5akhEZXpDNTVQVzNJMi1VNVJHTW5ieE5QRnBQREtRbmhJYmVsa1VpUDZ5TEhrU0VpYnNkOXhuVkd6RXhLMm9XMmo1WTdYNTViQTJUNFhOWW1uR1hSS2RESG03Qk5TcUI0Sm13ZjZfVENWVU1VZ0J6eV9VcVpPQQ?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "UNITDSPR Share Price Today - United Spirits on NSE/BSE",
-          "source": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VUDdGOWdTUnhUd2R2T2VTOVUwU0VUbFI2WWR1Z0xOeEJzNl9SZTRhb2RuSTg5cHVsMW1iTlFBVHFSSFk2ajJJUElYX3ZrNnd6Nzg2bjlJQ1FRUQ?oc=5",
-          "date": "2026-12-16",
-          "ts": 1797453054000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Radico Khaitan, United Spirits, Tilaknagar: Delhi's Liquor Policy Reset May Change The Game After 10 Years",
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORDY5eTRtMkRkUUFkZDFPMm9qQjQ5cVl2ZzFPc1ptOUN0TzhaNU5EQkNJak5mRTdNMFJXMVVEVnJKaktlVnAteWZnbmlEOFpOQXdab0tLeHVLSHVBMlZ5bjU3NVNyd3lRQW9mdGEtUzVhckREMGxSSlI0Vmlsd0xJVmNvNEZuYjlfU3d1b1k3RWJoeFpRMnNieE9KcXNVQzZvWlVrS1lndGhqWlRnX1pUb1JJdHJHdWlrT3Ezby01NF9jR3JLZlFtR0RsaUVYYVdSdUIxMDVwd3AtOENJNndzSE5VWW81cW1GbDdIZ2JkNS10MVZLR0tHaUJmNjZ4SmtkdG1nTEVtV2hoN0JldDE4a2F1M0tRaWFmOHFfdnBETdIBpwJBVV95cUxQbHVnNTh1QUJkajVULVRJYnVfLTVycnljdmlQX1pVNnRLMWF2MlpZTXdvRnM5aTNtMlg5SlBGbXgxbHV2dXJtUHpGc3J1cVBsREVVQ1FiYVUtRVYyQm1BdjA3bFc3SE9kLUpneWNKa0N5WXZ0Zk5xX1NWcFFvYjdadHEybjRXVHNGYnB4bTR4Z2VBVmw5X3JSdHg1TkNaM05EdnZQOENUWEI2VE8zSHpXSENsbkFjSTM0M1M5VWJ3Y0J4bGJ2UXhGbFgtemlISjdrWDhzVUE0cnFFT29UZ0h3NHJjVmJncDA2R0VpdmhkeXNxcXpkck1KbEFzS3pSQWlnUllFMUd3QXY2UTNXYWVHdktKMUo5bkgyUVhDNi1DM1lpWWF4allz?oc=5",
-          "date": "2026-12-01",
-          "ts": 1796112000000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "United Spirits Ltd. Peer Comparison – Compare with Others",
-          "source": "Value Research",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUUNKRlNDOXQtLXFUR2QtNUNoNWRzc1VRRk1NamxnbHcyWTB1WjlLT3lsWmxDZENWVFNHV21qMXZXUGNTbFU0QWxFMk5jaVZQX09pZ25MZExweVFtSkJkRVlLWG92NFdnb2tIdmNQakNLYzBtRFBfa0U4V2lWcHhYMGw5RG9yR3VxbGpuMQ?oc=5",
-          "date": "2026-08-30",
-          "ts": 1788104894000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "UNITDSPR Forecast — Price Target — Prediction for 2027",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xT2hVeGJjd1JjcEVyV0xtTkRaSGJVZE0teWhkYmVUZ2VuOGRkX0RDZlh1cGdibk9GRVNBOVdKX2w0cGxjcERnZlFCOFIxUmpMTjd1RVBkY04wREtoS1RreFh1Y0gxc1dFbEhCOXdSOWs2RUJMZm13Q25Maw?oc=5",
-          "date": "2026-06-25",
-          "ts": 1782425335000,
-          "sentiment": "neutral"
-        }
-      ],
-      "newsSentiment": {
-        "pos": 0,
-        "neg": 0,
-        "neu": 5
-      },
-      "links": {
-        "screener": "https://www.screener.in/company/UNITDSPR/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=UNITDSPR",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/UNITDSPR/"
-      }
-    },
-    {
-      "symbol": "USHAMART",
-      "companyName": "Usha Martin Ltd.",
-      "industry": "Capital Goods",
-      "triggerDate": "2026-12-11",
-      "triggerClose": 439,
-      "latestClose": 433.15,
-      "retPct": -1.33,
-      "peakPct": 4.77,
-      "readinessScore": 55.8,
-      "delPct": 77,
-      "latestDelPct": 41.14,
-      "hasGoldenConfluence": true,
-      "annualZone": "Above Ann P",
-      "rrRatio": 3.6,
-      "s3": 437.98,
-      "s4": 424.07,
-      "r3": 465.81,
-      "rsi": 40.24,
-      "rsVsNifty": -8.28,
-      "sectorRank": 11,
+      "symbol": "JSWINFRA",
+      "companyName": "JSW Infrastructure Ltd.",
+      "industry": "Services",
+      "triggerDate": "2026-12-09",
+      "triggerClose": 348.6,
+      "latestClose": 335.1,
+      "retPct": -3.87,
+      "peakPct": 1.32,
+      "readinessScore": 65.35,
+      "delPct": 48.22,
+      "latestDelPct": 62.66,
+      "hasGoldenConfluence": false,
+      "annualZone": "Above Ann R3",
+      "rrRatio": 4.64,
+      "s3": 341.93,
+      "s4": 327.35,
+      "r3": 371.07,
+      "rsi": 48.06,
+      "rsVsNifty": -2.59,
+      "sectorRank": 13,
       "status": "Below S3",
       "scope": "monthly",
       "inFoBan": false,
       "deals": [],
       "fundamentals": {
         "basis": "consolidated",
-        "url": "https://www.screener.in/company/USHAMART/consolidated/",
-        "marketCapCr": 13200,
-        "pe": 23.9,
-        "bookValue": 114,
-        "divYield": 0.87,
-        "roce": 19.5,
-        "roe": 15.2,
-        "high52": 543,
-        "low52": 379,
+        "url": "https://www.screener.in/company/JSWINFRA/consolidated/",
+        "marketCapCr": 78078,
+        "pe": 51.8,
+        "bookValue": 77.3,
+        "divYield": 0.27,
+        "roce": 13.6,
+        "roe": 15.3,
+        "high52": 376,
+        "low52": 233,
         "latestQuarter": "Sep 2026",
         "quarterLabels": [
           "Sep 2025",
@@ -2212,51 +1838,51 @@
           "Sep 2026"
         ],
         "sales": {
-          "latest": 1000,
-          "qoqPct": -2.06,
-          "yoyPct": 12.36,
+          "latest": 1481,
+          "qoqPct": 2.49,
+          "yoyPct": 16.98,
           "trend5": [
-            890,
-            917,
-            979,
-            1021,
-            1000
+            1266,
+            1350,
+            1522,
+            1445,
+            1481
           ]
         },
         "netProfit": {
-          "latest": 129,
-          "qoqPct": -9.15,
-          "yoyPct": 17.27,
+          "latest": 328,
+          "qoqPct": -8.38,
+          "yoyPct": -11.11,
           "trend5": [
-            110,
-            108,
-            148,
-            142,
-            129
+            369,
+            365,
+            424,
+            358,
+            328
           ]
         },
         "opm": {
-          "latest": 20,
-          "qoqPct": 0,
-          "yoyPct": 5.26,
+          "latest": 46,
+          "qoqPct": -2.13,
+          "yoyPct": -4.17,
           "trend5": [
-            19,
-            19,
-            22,
-            20,
-            20
+            48,
+            48,
+            51,
+            47,
+            46
           ]
         },
         "eps": {
-          "latest": 4.23,
-          "qoqPct": -9.23,
-          "yoyPct": 17.5,
+          "latest": 1.36,
+          "qoqPct": -8.72,
+          "yoyPct": -20.93,
           "trend5": [
-            3.6,
-            3.53,
-            4.85,
-            4.66,
-            4.23
+            1.72,
+            1.71,
+            1.99,
+            1.49,
+            1.36
           ]
         },
         "shareholdingQ": {
@@ -2267,17 +1893,17 @@
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 40.09,
-          "promoterChg": -0.19,
-          "fii": 15.34,
-          "fiiChg": 0.24,
-          "dii": 17.34,
-          "diiChg": 2.08,
-          "public": 27.12,
-          "publicChg": -2.12,
-          "fiiYoY": 1.2,
-          "diiYoY": 5.05,
-          "promoterYoY": -1.66
+          "promoter": 73.93,
+          "promoterChg": 0,
+          "fii": 12.48,
+          "fiiChg": 1.27,
+          "dii": 8.52,
+          "diiChg": -0.67,
+          "public": 4.9,
+          "publicChg": -0.49,
+          "fiiYoY": 5.18,
+          "diiYoY": 5.98,
+          "promoterYoY": -9.68
         },
         "shareholdingY": {
           "periods": [
@@ -2287,60 +1913,60 @@
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 40.09,
-          "promoterChg": -0.43,
-          "fii": 15.34,
-          "fiiChg": 0.57,
-          "dii": 17.34,
-          "diiChg": 2.53,
-          "public": 27.12,
-          "publicChg": -2.68,
-          "fiiYoY": 5.84,
-          "diiYoY": 15.22,
-          "promoterYoY": -8.18
+          "promoter": 73.93,
+          "promoterChg": -9.68,
+          "fii": 12.48,
+          "fiiChg": 5.56,
+          "dii": 8.52,
+          "diiChg": 6.09,
+          "public": 4.9,
+          "publicChg": -1.43,
+          "fiiYoY": null,
+          "diiYoY": null,
+          "promoterYoY": null
         },
         "pledgePct": null
       },
       "news": [
         {
-          "title": "Usha Martin Share Price",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqdmh3Q285bEluNVMwVjYycXZZZ2VvcXpMTXpqbF9PQzdlQS0xcGJvUmx3OFBoQzBJUUpMQVh6MDRJOEFoQkRBVk9BR2NfMXNBUGdhMFlNYTFwZ0xIV0dQd1NkYXM?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
+          "title": "JSW Infrastructure (NSEI:JSWINFRA) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFZxS3pScjdEbVk4MjhQcXhNZzhGbzduQkgtdVFQNERuc25vUzJxcUlqUklFUF9wSDM4R3lmTmhUV2dBWi1aNzNwRGtkWENJdkpoUDNmM2dRLWwtcnlqdlg3eHE3SVA0QkIxcEZCUmdMQzVoYVpfVXJNVy1yT09USGlnMnZLeDdhcmZjMXE0YW5jdldhQjhV?oc=5",
+          "date": "2026-12-17",
+          "ts": 1797494400000,
           "sentiment": "neutral"
         },
         {
-          "title": "Usha Martin promoter Umil acquires 5,000 shares on Dec 15",
+          "title": "JSWINFRA Share Price Today - JSW Infrastructure on NSE/BSE",
           "source": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd09XSTRabDBVenMwWjdhRWgyRlR6aFp2dEJ4YTlfblg4YVNqWEVlaW9DNFFnME9GSFFidmJJd0VWbFQ1NW5oTkVyYlNUV0VIMWpTc3o0UmE1SllvQzFxZ2FvekRQeVFPY0RhNEJhbW9DQnRmR1ZTZ0Z5WUoyemdZSVhaUmIyWGc1bnZ5aVBxcnpNUERVamhndWNtOVowZHB5LWJBX2NMZk5ZT3l6d0t2N1pHSWlsa2c?oc=5",
-          "date": "2026-12-16",
-          "ts": 1797407717000,
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ROHRVWUZDaWNsWm5ORWJ5eUVKbktoWXpxcWV3OE04ZHJIeU16c19LZmRPNVNKdHVYcjFFamIxLUJqalYxRXVNSmxKajRqc3BiRFE?oc=5",
+          "date": "2026-12-15",
+          "ts": 1797362639000,
           "sentiment": "neutral"
         },
         {
-          "title": "Should You Be Adding Usha Martin (NSE:USHAMART) To Your Watchlist Today?",
-          "source": "Webull",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tbjJiNm5aQko4bzI2T0d3aHU0VzBubHMwVHdnNzJFTFphR2lTM2Z1VE9oX1lwaEFRa3NDVkNPVXZfWXdVYnVmcE11aS1DYWtEaThTY2lpeVc?oc=5",
-          "date": "2026-11-21",
-          "ts": 1795248000000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "USHAMART Forecast — Price Target — Prediction for 2027",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVSW9DMnJxX1lXZmFWUTU5cmRXdmVkWVJIT014RXVZNEswdmhhMko0Wm45ZW9VVVBEWU90UE5HTnFhWkNrUExfYVV5ZDlvRnJTMmFRcVRWdnF2ZGFRaXItMDc3Y0ZScFZmSWZrTGEyWjJOQ3YySHI1bUpvbw?oc=5",
-          "date": "2026-06-25",
-          "ts": 1782393044000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Usha Martin, Jai Balaji Industries shares jump up to 12% on heavy volumes",
+          "title": "JSW Infra hits new high, jumps 7%; stock up 56% in FY27",
           "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUjRvbGxlbzhsejQxaktCSDdZa0liaUxyWFhVblowekJPWWJiVks5OWVTaTN3SEdmMHNSbWtEYU1RMGpJUWZZM2huajJ2ZkgzN1RmYzZEcnFYbG54bUZpR0lWdGU2by1OWDhFaDJBTWg2RFd1c0plRWNZVkNFRGlvNkJvT25jN2U1aUZPeF84T3RSNk5TMnIzVkZkRU1nWUhURXZFOXU2clNuUElZOV9ZbDlwal9XelVuUUtMT3pZYTRjaGVSd3ExekQ5SDFJN1JaMG1id9IB2gFBVV95cUxQSU5xZXFYak9kX1JYVWtRT0xReUtjUUQ0bU44SUl1OU5TYkM0X0RYTWJwZWEwVl92bnFmRWNmbDNBb0h2R2FqQUJCdU56Zzk2MjJGaTlGWUJyRUg5SzFiOERGcnJuNVYwVmRPYVhsNEJRcG1EQzRUV3h1eFgyTDVwVngxc2dRM2tuOEVvLVFyTk5CWjF0Nms3STBPNG5QYkFNTnFyUTE2Yk9Zb2pkVEE2TEp3eFFYbVZsSzZ1MGpWQVdFY2FSdGxOeTFpMFd1aGdDNGsyQm9MTWJjZw?oc=5",
-          "date": "2026-02-25",
-          "ts": 1772006400000,
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGhvS3pOSTd4OVZKeU1MVlc1S19iYXNZZGl5U3VINUJ1ZjVFMXJsb3ZKZ1QyLWVoUEQzNDVvUDc2bFZzWGJMUHZDcUJ1MkVfY0tpcTNCblNfNnYxeXozUEhkZlpoM3UwcmUtdk5RNFJobjRLai03US1xV251VUpjWmswMUJlNENwVURBdmtRcTVwOTRUTkVRN2lxa1N5bnc0UlJ2MUxneFp2djl1SEIyeVVwN0hvcjlKci1YN2N6YWdmd9IBxwFBVV95cUxNSU9XbHpuc1VVOFV1eVZBUHZRemFRNGkwZmNBNVdxcmVHcUV6OFFmcnh4TzBlRGJfb1gxT095c1NiMU0yZXo2UjhuQnJLVy1KR0poeVlNWnVSWUg3WHRxNkU1anI4eGd1VmgzcWhTSE1DRXAzY1hweXQtUm1kT09FaFFRS2J1TXczQWVSQkZpeDQ2ckZMTzdEcEx1SUo2ZU5yd3U2Z1NoV1h6VnRmU2d5ekxyZW9vSVNxX0RYSThUWU9USlhyQm5n?oc=5",
+          "date": "2026-09-22",
+          "ts": 1790060400000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "JSW Infra stocks rally 5% on reports of Rs 6,000-crore QIP fundraise",
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ3ZtNmYxYnNHZkFBQ0VuMmtyS2RKVlVsUk9qWkVMSjFHekdyUFoybHp4cHhXSl9nOS1LZURYZ1A5NWdNNEUzZTJEVzBQWW5vUzZscGFUSjNDTi0zWGlRN3JsRWlZYXc3WVRBbjdXdFhqd1VHcWp0eFJ5WVlrLVlfc0tLZTMtejA5bTdDbl9tLURnaGVXajBBYWJNQzBxeExtUmRfeXFhdXpvQlNKQmlBVWtCdjhXRmxnSUZ4emFialJkdUZXV2xOdzYwNUTSAdIBQVVfeXFMTVFETDFwOTRSUWw0NVNHVnhjaENDRmNidzgtdXN3ZEtoekROV0NEN0JDNmwwV2hYWEpfenFRWU02NU5lZGdhT21FRkhqQWZtT1FmRTB4bXRvek05aFRJTjg4S2tvU2l1NFp0ZGY4RXBaenEzeTBCdEl4dkJydW1iTkFpWWVkNnB1ZE9KTDBYOXpjMlFXVUZVVTE3QlpmN3k5aEtqWUp6VEtOT0I1aFhMQXNINmIwRUZZRUZLTEVXUlFjOWtHdy0wcy1YR25IWmtVSFdR?oc=5",
+          "date": "2026-06-12",
+          "ts": 1781247600000,
           "sentiment": "positive"
+        },
+        {
+          "title": "JSW Infrastructure Share Price Today Live NSE/BSE Graph & Chart",
+          "source": "Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ST0pZcGR3SXJsTUhHTWFESk5nOXU0cWRBZGFmMUJsNkUzNmExMmtCUkVJcklUeVJDSXdYUklfOHpkNVJqUDROR0p1NTFpZkh1dTRIY0VfUEVtSEZFcFJKaGhGdm9xcTNTSmxhWlN4RFM?oc=5",
+          "date": "2026-01-17",
+          "ts": 1768663432000,
+          "sentiment": "neutral"
         }
       ],
       "newsSentiment": {
@@ -2349,9 +1975,9 @@
         "neu": 4
       },
       "links": {
-        "screener": "https://www.screener.in/company/USHAMART/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=USHAMART",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/USHAMART/"
+        "screener": "https://www.screener.in/company/JSWINFRA/consolidated/",
+        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=JSWINFRA",
+        "trendlynePledge": "https://trendlyne.com/equity/share-holding/JSWINFRA/"
       }
     },
     {
@@ -2360,21 +1986,21 @@
       "industry": "Automobile and Auto Components",
       "triggerDate": "2026-12-09",
       "triggerClose": 4168.8,
-      "latestClose": 4586.1,
-      "retPct": 10.01,
+      "latestClose": 4519.4,
+      "retPct": 8.41,
       "peakPct": 15.81,
-      "readinessScore": 59.41,
+      "readinessScore": 59.02,
       "delPct": 69.07,
-      "latestDelPct": 49.59,
+      "latestDelPct": 42.43,
       "hasGoldenConfluence": false,
       "annualZone": "Above Ann R3",
       "rrRatio": 0,
       "s3": 4129.93,
       "s4": 4027.66,
       "r3": 4334.47,
-      "rsi": 59.98,
-      "rsVsNifty": 4.98,
-      "sectorRank": 4,
+      "rsi": 56.57,
+      "rsVsNifty": 4.19,
+      "sectorRank": 1,
       "status": "Hit R3",
       "scope": "monthly",
       "inFoBan": false,
@@ -2498,20 +2124,20 @@
           "sentiment": "neutral"
         },
         {
-          "title": "SPR Auto Technologies (NSE:SHRIPISTON): Why Did It Reopen the Special Window for Physical Share Transfers?",
-          "source": "Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWl83eVhQOTdVQk1odlJxOGl1Q1R6dkZPNjRCVkk0djEydFdSbU85a2RzMzlKNEQ5Y0d6eFZMQUZnd3hlWHNXYzh6WG5sem1Penh3RlRkM0hnSEtIZ3VjLUNGWkEzeFV5dzROUWVBTTVOYkZCaldiZXp3dmlmLUo3aXlkVkdITjlaOWRycFhTeUpPYVA5a3g1bUhKd3VKa2lQQ081VFBabHZJT01pS04xYW1SVWxxX0lYTExxUkVNemw4ZUE0ajJnZEM3STVrcmFoQnhVUm11V1czMmR1bWlhaVd2TQ?oc=5",
-          "date": "2026-12-09",
-          "ts": 1796797260000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "SPR Auto Technologies fixes Dec 16 record date for NCD interest payment",
           "source": "scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWFZZGh6Q09YTDVrZ1E3SGxHSHZkVWFEN0tPWHhHMDRrdGNsbmMwTVlWR1VHVlk1UEZmZFNtSmhhbnJ3VVlsLUxTd21Ga1BOV2ZrbEl6M043X2JwNlVfNWRqbl9ZbXpydWFWcjk3dkc0Rm02eDdFR3V5LVdEYU9wU1R2ZmEwRGJGQllwa21TZnBDYVdET2lidmFoZk9YWWNQRVNGQ1FMUUs0cG9Vc3EwWDBKZ1o4QkkzeHZGTERnUkdpZw?oc=5",
           "date": "2026-12-08",
           "ts": 1796711258000,
           "sentiment": "positive"
+        },
+        {
+          "title": "SPR Auto Technologies (NSEI:SHRIPISTON) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORWJPQjNmQzhTSWdiZGsxV2RBSDExZVYyMXI0VDg5VDd2OVNwZ2ZRRFNwVHVOeWpUbWRseEh6eUw3WFZHaUNiUVVRS0FzNTRObVpqZkRlckNxQjVyMjBUWG5VYnpQN1Yzdk5lS0JVZm5hVW9qUENEM21wUWVfNVBzaElnZjdrWmRaS2lMRmZTVzF3b3RPTUhpSG5R?oc=5",
+          "date": "2026-11-30",
+          "ts": 1796025600000,
+          "sentiment": "neutral"
         },
         {
           "title": "SPR Auto Technologies Ltd Stock Price: Shriram Pistons Share Price Today",
@@ -2547,20 +2173,20 @@
       "industry": "Capital Goods",
       "triggerDate": "2026-12-08",
       "triggerClose": 24815,
-      "latestClose": 26570,
-      "retPct": 7.07,
+      "latestClose": 26315,
+      "retPct": 6.04,
       "peakPct": 9.25,
       "readinessScore": 61.96,
       "delPct": 45.31,
-      "latestDelPct": 53.4,
+      "latestDelPct": 34.84,
       "hasGoldenConfluence": false,
       "annualZone": "Above Ann R3",
       "rrRatio": 0,
       "s3": 24648.25,
       "s4": 23886.5,
       "r3": 26171.75,
-      "rsi": 60.79,
-      "rsVsNifty": 10.01,
+      "rsi": 58.58,
+      "rsVsNifty": 8.37,
       "sectorRank": 11,
       "status": "Hit R3",
       "scope": "monthly",
@@ -2729,400 +2355,26 @@
       }
     },
     {
-      "symbol": "LT",
-      "companyName": "Larsen & Toubro Ltd.",
-      "industry": "Construction",
-      "triggerDate": "2026-12-07",
-      "triggerClose": 4150,
-      "latestClose": 4324.8,
-      "retPct": 4.21,
-      "peakPct": 5.02,
-      "readinessScore": 79.83,
-      "delPct": 47.25,
-      "latestDelPct": 63.55,
-      "hasGoldenConfluence": true,
-      "annualZone": "Above Ann P",
-      "rrRatio": 0,
-      "s3": 4093.11,
-      "s4": 3986.22,
-      "r3": 4306.89,
-      "rsi": 69.71,
-      "rsVsNifty": 2,
-      "sectorRank": 6,
-      "status": "Hit R3",
-      "scope": "monthly",
-      "inFoBan": false,
-      "deals": [],
-      "fundamentals": {
-        "basis": "consolidated",
-        "url": "https://www.screener.in/company/LT/consolidated/",
-        "marketCapCr": 595056,
-        "pe": 31.5,
-        "bookValue": 821,
-        "divYield": 0.88,
-        "roce": 14.6,
-        "roe": 15.9,
-        "high52": 4440,
-        "low52": 3288,
-        "latestQuarter": "Sep 2026",
-        "quarterLabels": [
-          "Sep 2025",
-          "Dec 2025",
-          "Mar 2026",
-          "Jun 2026",
-          "Sep 2026"
-        ],
-        "sales": {
-          "latest": 78750,
-          "qoqPct": 15.91,
-          "yoyPct": 15.84,
-          "trend5": [
-            67984,
-            71450,
-            82762,
-            67942,
-            78750
-          ]
-        },
-        "netProfit": {
-          "latest": 5949,
-          "qoqPct": 19.27,
-          "yoyPct": 27.17,
-          "trend5": [
-            4678,
-            3825,
-            6133,
-            4988,
-            5949
-          ]
-        },
-        "opm": {
-          "latest": 11,
-          "qoqPct": -8.33,
-          "yoyPct": -15.38,
-          "trend5": [
-            13,
-            13,
-            13,
-            12,
-            11
-          ]
-        },
-        "eps": {
-          "latest": 37.81,
-          "qoqPct": 26.16,
-          "yoyPct": 32.48,
-          "trend5": [
-            28.54,
-            23.37,
-            38.71,
-            29.97,
-            37.81
-          ]
-        },
-        "shareholdingQ": {
-          "periods": [
-            "Dec 2025",
-            "Mar 2026",
-            "Jun 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": null,
-          "promoterChg": null,
-          "fii": 19.22,
-          "fiiChg": 0.09,
-          "dii": 42.85,
-          "diiChg": -0.16,
-          "public": 37.66,
-          "publicChg": 0.06,
-          "fiiYoY": -0.26,
-          "diiYoY": -0.49,
-          "promoterYoY": null
-        },
-        "shareholdingY": {
-          "periods": [
-            "Mar 2024",
-            "Mar 2025",
-            "Mar 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": null,
-          "promoterChg": null,
-          "fii": 19.22,
-          "fiiChg": 0.44,
-          "dii": 42.85,
-          "diiChg": -0.47,
-          "public": 37.66,
-          "publicChg": 0.02,
-          "fiiYoY": -5.26,
-          "diiYoY": 4.21,
-          "promoterYoY": null
-        },
-        "pledgePct": null
-      },
-      "news": [
-        {
-          "title": "Larsen & Toubro (NSE:LT) Announces NCLT-Ordered Amalgamation Notice for Wholly Owned Subsidiary",
-          "source": "Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUU9Ga2xNX2tjWnJyQnpiNkRjak1OSXpqbGdRQ0E0X25WOUg1NlJEbmg0V3hQX3lPdjV5VW51MXpadWh4VURMQkNESVVFSHEwbG5KR2RzeXY1MjI4R1NldVFlcjVrTFNHZzlkZVNuR0VsNkZzUWFjd0N4V1hXMXJ3S1kzTEJhZVExTmI4OGh5MzB0YmlyMEYwUGY5WkcxbXhPSXpic29odTNBTjd3ZVdyakljdElWbS1jWm5tR0ZqTTVja3dLMFJiclptT0Z5bUZ0a0Yw?oc=5",
-          "date": "2026-12-21",
-          "ts": 1797844140000,
-          "sentiment": "negative"
-        },
-        {
-          "title": "TCS Share Price",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xa3lkaFFielNzaEh0c3oxTzdzMzV1MDk5TzFMYnoweVkwWG02cVBRTHZSUmM2Q1JpYVpsN2l2VmZwMFpwUzI5cm5WOUFHSGE1c2ZsRjRTWWl3MmlNOGdQUmdkSlZLUUxqRUctcGVsdDA?oc=5",
-          "date": "2026-12-20",
-          "ts": 1797799101000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "LT Foods Share Price",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XTFhlZUtFczV0MTI3Q1d0RFowWklZYmlDWkVJUE50NHNNZktfa2lONHhudTJ4bFlLcWstX01TVjhyc0VCcFF2WVluX2syZG9VUDBrSGlFSjhCQjhZTXNqWll3aTc5QQ?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Larsen & Toubro (NSEI:LT) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmZGX3Fjei1iMFA4RGU4cDl2LU9UTUQyWW9DdUp5T1VjMDhVaVM5NFNZTThGaEVwelRJaFdqRDdxZURYdkZldDBJQXV0al9WOGhoTVZ2SXNlU0ExVjI0Zy01ZG5WczhUdjdmT0U0akJBTHo2aVdITVp4VkpCVGJPLTgyVjFDeTQ?oc=5",
-          "date": "2026-12-17",
-          "ts": 1797494400000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "L&T Group Company Secures Large AI Cluster Order to Deploy NVIDIA B300 GPUs at Its Chennai Data Centre",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzhxTUh0bHNZNUFmZkxkMUg2bzRuNUZuY3pqV1MzWHZVbTdRM1hZRlVPN2FPTHpuNFAwR0w5X1ZzZDJqVzJDUDZvU1NuLVh3ODlaaGRkcURxZUxSRURLQ21fWXhvTW15MVR2WHQ4SEsxeVFLRHNaRVdSSTJUOTgtU0tIaHZ1RnlwQnN1RFNBRDdKTTZJdzNXY1duNTlwTWVoM082SmVxbjBIbS1rYUdFb1Y2Z3ItTjdfU1dtY0Y1bTQ2ZlBqUHc?oc=5",
-          "date": "2026-11-23",
-          "ts": 1795420800000,
-          "sentiment": "neutral"
-        }
-      ],
-      "newsSentiment": {
-        "pos": 0,
-        "neg": 1,
-        "neu": 4
-      },
-      "links": {
-        "screener": "https://www.screener.in/company/LT/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=LT",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/LT/"
-      }
-    },
-    {
-      "symbol": "SBILIFE",
-      "companyName": "SBI Life Insurance Company Ltd.",
-      "industry": "Financial Services",
-      "triggerDate": "2026-12-07",
-      "triggerClose": 1832,
-      "latestClose": 1809.7,
-      "retPct": -1.22,
-      "peakPct": 0.54,
-      "readinessScore": 73.51,
-      "delPct": 55.62,
-      "latestDelPct": 63.61,
-      "hasGoldenConfluence": true,
-      "annualZone": "Below Ann S3",
-      "rrRatio": 2.52,
-      "s3": 1819.63,
-      "s4": 1752.25,
-      "r3": 1954.38,
-      "rsi": 52.23,
-      "rsVsNifty": -0.77,
-      "sectorRank": 9,
-      "status": "Below S3",
-      "scope": "monthly",
-      "inFoBan": false,
-      "deals": [],
-      "fundamentals": {
-        "basis": "consolidated",
-        "url": "https://www.screener.in/company/SBILIFE/consolidated/",
-        "marketCapCr": null,
-        "pe": null,
-        "bookValue": null,
-        "divYield": null,
-        "roce": null,
-        "roe": null,
-        "high52": null,
-        "low52": null,
-        "latestQuarter": "Sep 2026\n            \n            (S)",
-        "quarterLabels": [
-          "Sep 2025\n            \n            (S)",
-          "Dec 2025\n            \n            (S)",
-          "Mar 2026\n            \n            (S)",
-          "Jun 2026\n            \n            (S)",
-          "Sep 2026\n            \n            (S)"
-        ],
-        "sales": {
-          "latest": 24620,
-          "qoqPct": -46.87,
-          "yoyPct": 6.51,
-          "trend5": [
-            23115,
-            46133,
-            4071,
-            46337,
-            24620
-          ]
-        },
-        "netProfit": {
-          "latest": 549,
-          "qoqPct": -24.28,
-          "yoyPct": 10.91,
-          "trend5": [
-            495,
-            577,
-            805,
-            725,
-            549
-          ]
-        },
-        "opm": {
-          "latest": 2.3,
-          "qoqPct": 43.75,
-          "yoyPct": 4.55,
-          "trend5": [
-            2.2,
-            1.3,
-            -26,
-            1.6,
-            2.3
-          ]
-        },
-        "eps": {
-          "latest": 5.47,
-          "qoqPct": -24.34,
-          "yoyPct": 10.95,
-          "trend5": [
-            4.93,
-            5.75,
-            8.02,
-            7.23,
-            5.47
-          ]
-        },
-        "shareholdingQ": {
-          "periods": [
-            "Dec 2025",
-            "Mar 2026",
-            "Jun 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 55.31,
-          "promoterChg": -0.01,
-          "fii": 20.68,
-          "fiiChg": -0.27,
-          "dii": 20.05,
-          "diiChg": 0.38,
-          "public": 3.94,
-          "publicChg": -0.12,
-          "fiiYoY": -1.17,
-          "diiYoY": 1.35,
-          "promoterYoY": -0.05
-        },
-        "shareholdingY": {
-          "periods": [
-            "Mar 2024",
-            "Mar 2025",
-            "Mar 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 55.31,
-          "promoterChg": -0.02,
-          "fii": 20.68,
-          "fiiChg": -0.83,
-          "dii": 20.05,
-          "diiChg": 0.92,
-          "public": 3.94,
-          "publicChg": -0.08,
-          "fiiYoY": -4.46,
-          "diiYoY": 4.96,
-          "promoterYoY": -0.14
-        },
-        "pledgePct": null
-      },
-      "news": [
-        {
-          "title": "SBI Life Insurance Company Ltd. Share Price Live Today",
-          "source": "CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUkxR0l5SG5HdXJpQnVNcFV0dkZQTWVkUDMxX3gtT0ExclpERXMwYm9NdG1UZDM2MFNPbzZWeHhEXzZCbTdubDlHazZDYnZkYkNFeU9oUElfb1NBX1p6OW4zTDRxWXFEelZ4TkwzSUtaTDdQSzhlb3poTUpyandLeXhQTE16cUZwVmZ0eXJDejh3QQ?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797588540000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "SBI Life Insurance Company Limited (SBILIFE.NS) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ac1lIZkNIc0tKckdfSVlYRUY4eExORU13ZUloT3lzemQtNkxfSmVCVUFWSGhlcTAzdm9zV3JpNXVubUlJLWo1cUIxNkFTckdQT2o1MGFxSHhQUQ?oc=5",
-          "date": "2026-12-16",
-          "ts": 1797393220000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "SBI Life Insurance GST Demand Order FY23 | NSE:SBILIFE",
-          "source": "Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS05hcFFyQlF1QUgtNXp3Z05VZmw0WWNoeXlBeldVN1g2RkF0RmFzMnRLeFVNVWRuMXpILU1jVVY5OUJmb09Rc2hGdWpWbVphcTdXbmNlZmd3Q0g1VnA4VDFtSGpNSmhqdTQ3c3luTUF4QnE4SUZfc2VTRzU1b1MxeVBVSkhXU0ROSzlNaTcxMk52MXppSDdjZ2pFRFE4aGFLYy1ud2lTTGc5WlN4Y2NFall5NkFxYmMyang4UllIU191eVVs?oc=5",
-          "date": "2026-12-15",
-          "ts": 1797354960000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "SBILIFE Forecast — Price Target — Prediction for 2027",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rSFZCYktlYVB4Qm1NR3NGTzNLUGpCNDRvVVRXRTU4Zjd1c3MwQkQ3Nzg5dlJzbmU3WGE1X1B0eGVFX3BMTmwtZ1J4RERhVEVBMWdWdzAwTl9najFPcUNCaTV0c2tRWmx6V1RiUnFYdTQ2cmw0RVJrVlNB?oc=5",
-          "date": "2026-06-25",
-          "ts": 1782393560000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "SBI Life Insurance Company Share Price, Stock Price Today - NSE/BSE Live",
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXy0zQWVJX28yMnQtNUhBcFFjUFc3SkM3RkhQRlRpS2piUWtrNlJTXzQ1a0t4WjFkUW04MXZoWG5SamFrMHhBYjhxV3RTcnFCWk9IdU9CQnJxcXFkdnpuSW9ZWEZPaDF3UE1NMWxuZy05dGdUa1pxZXBKbFpldU9McjdacUQzTmxiSlNDdA?oc=5",
-          "date": "2026-05-20",
-          "ts": 1779297799000,
-          "sentiment": "neutral"
-        }
-      ],
-      "newsSentiment": {
-        "pos": 0,
-        "neg": 0,
-        "neu": 5
-      },
-      "links": {
-        "screener": "https://www.screener.in/company/SBILIFE/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=SBILIFE",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/SBILIFE/"
-      }
-    },
-    {
       "symbol": "ENDURANCE",
       "companyName": "Endurance Technologies Ltd.",
       "industry": "Automobile and Auto Components",
       "triggerDate": "2026-12-07",
       "triggerClose": 2505.4,
-      "latestClose": 2925.3,
-      "retPct": 16.76,
+      "latestClose": 2861.7,
+      "retPct": 14.22,
       "peakPct": 22.43,
       "readinessScore": 67.52,
       "delPct": 58.45,
-      "latestDelPct": 49.39,
+      "latestDelPct": 43.1,
       "hasGoldenConfluence": true,
       "annualZone": "Above Ann P",
       "rrRatio": 0,
       "s3": 2496.78,
       "s4": 2376.05,
       "r3": 2738.22,
-      "rsi": 67.55,
-      "rsVsNifty": 16.36,
-      "sectorRank": 4,
+      "rsi": 61.76,
+      "rsVsNifty": 8.34,
+      "sectorRank": 1,
       "status": "Hit R3",
       "scope": "monthly",
       "inFoBan": false,
@@ -3290,41 +2542,41 @@
       }
     },
     {
-      "symbol": "IDFCFIRSTB",
-      "companyName": "IDFC First Bank Ltd.",
-      "industry": "Financial Services",
+      "symbol": "OBEROIRLTY",
+      "companyName": "Oberoi Realty Ltd.",
+      "industry": "Realty",
       "triggerDate": "2026-12-04",
-      "triggerClose": 86.5,
-      "latestClose": 81.47,
-      "retPct": -5.82,
-      "peakPct": 2.49,
-      "readinessScore": 73.92,
-      "delPct": 45.41,
-      "latestDelPct": 57.29,
+      "triggerClose": 1934,
+      "latestClose": 1803,
+      "retPct": -6.77,
+      "peakPct": 1.25,
+      "readinessScore": 69.46,
+      "delPct": 46.39,
+      "latestDelPct": 36.65,
       "hasGoldenConfluence": true,
-      "annualZone": "Above Ann P",
-      "rrRatio": 6.42,
-      "s3": 84.27,
-      "s4": 79.57,
-      "r3": 93.67,
-      "rsi": 45.39,
-      "rsVsNifty": -3.17,
-      "sectorRank": 9,
+      "annualZone": "Ann S3–P Zone",
+      "rrRatio": null,
+      "s3": 1887.09,
+      "s4": 1788.28,
+      "r3": 2084.71,
+      "rsi": 42.48,
+      "rsVsNifty": -2.37,
+      "sectorRank": 12,
       "status": "Below S3",
       "scope": "monthly",
       "inFoBan": false,
       "deals": [],
       "fundamentals": {
         "basis": "consolidated",
-        "url": "https://www.screener.in/company/IDFCFIRSTB/consolidated/",
-        "marketCapCr": 70303,
-        "pe": 23.4,
-        "bookValue": 57.1,
-        "divYield": 0.31,
-        "roce": 5.98,
-        "roe": 3.76,
-        "high52": 89.6,
-        "low52": 58.1,
+        "url": "https://www.screener.in/company/OBEROIRLTY/consolidated/",
+        "marketCapCr": 65557,
+        "pe": 24.8,
+        "bookValue": 525,
+        "divYield": 0.44,
+        "roce": 17.3,
+        "roe": 14.6,
+        "high52": 2002,
+        "low52": 1390,
         "latestQuarter": "Sep 2026",
         "quarterLabels": [
           "Sep 2025",
@@ -3334,44 +2586,51 @@
           "Sep 2026"
         ],
         "sales": {
-          "latest": 11923,
-          "qoqPct": 7.89,
-          "yoyPct": 19.99,
+          "latest": 1671,
+          "qoqPct": 28.44,
+          "yoyPct": -6.07,
           "trend5": [
-            9937,
-            10417,
-            10553,
-            11051,
-            11923
+            1779,
+            1493,
+            1750,
+            1301,
+            1671
           ]
         },
         "netProfit": {
-          "latest": 1049,
-          "qoqPct": -8.62,
-          "yoyPct": 201.44,
+          "latest": 762,
+          "qoqPct": 40.07,
+          "yoyPct": 0.26,
           "trend5": [
-            348,
-            479,
-            331,
-            1148,
-            1049
+            760,
+            623,
+            703,
+            544,
+            762
           ]
         },
         "opm": {
-          "latest": null,
-          "qoqPct": null,
-          "yoyPct": null
+          "latest": 61,
+          "qoqPct": 8.93,
+          "yoyPct": 7.02,
+          "trend5": [
+            57,
+            57,
+            54,
+            56,
+            61
+          ]
         },
         "eps": {
-          "latest": 1.22,
-          "qoqPct": -8.27,
-          "yoyPct": 159.57,
+          "latest": 20.95,
+          "qoqPct": 40.13,
+          "yoyPct": 0.19,
           "trend5": [
-            0.47,
-            0.56,
-            0.38,
-            1.33,
-            1.22
+            20.91,
+            17.12,
+            19.34,
+            14.95,
+            20.95
           ]
         },
         "shareholdingQ": {
@@ -3382,16 +2641,16 @@
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 0,
+          "promoter": 67.71,
           "promoterChg": 0,
-          "fii": 36.67,
-          "fiiChg": 0.57,
-          "dii": 25.42,
-          "diiChg": 1.07,
-          "public": 30.13,
-          "publicChg": -1.6,
-          "fiiYoY": 12.03,
-          "diiYoY": 1.09,
+          "fii": 15.25,
+          "fiiChg": 0.14,
+          "dii": 14.83,
+          "diiChg": 0,
+          "public": 2.22,
+          "publicChg": -0.14,
+          "fiiYoY": -0.81,
+          "diiYoY": 0.98,
           "promoterYoY": 0
         },
         "shareholdingY": {
@@ -3402,59 +2661,59 @@
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 0,
+          "promoter": 67.71,
           "promoterChg": 0,
-          "fii": 36.67,
-          "fiiChg": 0.15,
-          "dii": 25.42,
-          "diiChg": 2.69,
-          "public": 30.13,
-          "publicChg": -2.8,
-          "fiiYoY": 17.36,
-          "diiYoY": 17.73,
-          "promoterYoY": -39.99
+          "fii": 15.25,
+          "fiiChg": -0.17,
+          "dii": 14.83,
+          "diiChg": 0.25,
+          "public": 2.22,
+          "publicChg": -0.06,
+          "fiiYoY": -2.52,
+          "diiYoY": 2.72,
+          "promoterYoY": 0
         },
         "pledgePct": null
       },
       "news": [
         {
-          "title": "8 stocks in focus after Q2 earnings: IDFC First Bank, NSE, IndusInd Bank & 5 More",
-          "source": "The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNeWcwZThjTUE1N0hkeXpwMFlrVUljVEFxZUZoRjltSHVGUFNQQ3RTelZsZldzNzk2TlkyTXd6ZU9xVGNMSTB4SnpkYjFQTEVrSkpVZktyS0I1RW1Qc1ZMWnFFR3NDdS1GaDBwam1IYk84SUcxNFNHOTF5SmI3Rk4zWmdxU1REUzMzOUZuUTBSeHIzRDZGTTFQc3pFNXJjYTk4clBXeWVMWEpqUmRmcHZxSHlUUVIwckhMNDF3dDNwaXdUWXVQWU10T2s3U2JqT2FWTHVBYWRKb2JRYjgzWlR6UjdvVnl0TUkzU2djbTdITC1kcmIwaWN1dUJQR1lrNHQxeVJrZ2JFMHVsN3lmRktJcUhR0gGYAkFVX3lxTE81RTl1T2k5MkJOc0hoTHkxVHFRU1l3bVpJenhnaldrVktCX08tVU9rYmdsLXZMRkh4N0tFWEh2M3V0RWJYU1piVUJuVXlkNjNoanFWdDdzOVFmZHVvd2RXNnQ4U0hxbll2dDd3ajVGcTZpRlRMNmFzUEZVM0lZTDRSQ0kwY3h0LXZBOEtNSEtUOTk3dE9JLXBoNXhsRDEyTXExajhVVTZTcGZmeHJvbDhIWGpRbDVfSW5fUmdpZXA1VUUwRFpyMEpQUm1zNEFfSlh0S0paSWcxUl9leFpUSV9RcWNQMnhrWmt4eEZqM0F0SUtQdS0zWVZjSWlnNFBiZnJ6ZDRsRVZmM21KdlhGNFc3Uzc1UDByMXI?oc=5",
-          "date": "2026-12-07",
-          "ts": 1796630400000,
+          "title": "Oberoi Realty OBEROIRLTY Acquires Two JV Firms in December 2026",
+          "source": "Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUkZaa1RLRkJtdzVieVIxRHQxZEhabkd3eHR2TjNETTVTT0N1R2otd25zOVJPWlRmR1FYZm1NZHZKUUZWOW05YnBVMW8xUG12S293ZnlaS08wTVFsZHNiSndiMndjelc0eGh2Y0ZGcnVfYWp4QzlhdUgta2U3X2s2Tk53SUtLRUlwQ1BnS2wyVHlhMmU0cTQxRjZIN2NZZHFEWldTLU1ZVENDZFFiTzNQUXFQRQ?oc=5",
+          "date": "2026-12-21",
+          "ts": 1797860760000,
           "sentiment": "neutral"
         },
         {
-          "title": "IDFC FIRST Bank Limited Announces Key Business Updates for Q2-FY27",
-          "source": "EquityBulls",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVdkRy1XbHRjQVlSQjBnOXBlZFlsWHVDZDdNZnByMFgySjhRTkJOQmZNckpqQTNNNHFUUzNUT2lJUmN4bTliRVpYS094S1loVGxqa0x2eXlVa3dzbWZvT01kSnota3VFYzBoNXJycjJwazlkU3dnZ196X2owYkFUd2s3dHUtMmtxeVl0VkZhYURVbHg4Vjc2eVd3U2NGRzg3eXZMTlRqd1ZYUQ?oc=5",
-          "date": "2026-10-05",
-          "ts": 1791183600000,
+          "title": "Oberoi Realty (NSEI:OBEROIRLTY) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWkEyRjVfRDYzOEduc1I0QUcydHYxZzV0T2pHaXV0bmNMZDltUkdlMTB4MGV0VFI2THhFN2pRVExxTllvVktCemY0WnBuWGh6djFQTW1Bc1ZVRWpuR3R0eE9hLWY0d2hxRTR3cEQzbzFhWFo2X21iUFBZaXB2UmNMRC1vd3M1dWIwelY2ODBJQ1F1U01ObXBHZU5PN1EyOU1QY2lRRjU3UlVQeUlQMlBMcDNrTQ?oc=5",
+          "date": "2026-12-15",
+          "ts": 1797321600000,
           "sentiment": "neutral"
         },
         {
-          "title": "IDFCFIRSTB Forecast — Price Target — Prediction for 2027",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yeXVwRE1ydFl0SHl2VTd5ejRfdFNPSTNoWERmVVg4TFJaRzZROWlvRjFNTFhJUFo1YkVZbm96SlVfUS1hMVNnVEJPdThOMGxoYkk3cHZKVjBURXY3MkJHRGR3S2t2OXNxZndBenhsNXZIYm8ydFBadjU1bjVhUQ?oc=5",
-          "date": "2026-06-25",
-          "ts": 1782396504000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "IDFC First Bank Share Price, Stock Price Today - NSE/BSE Live",
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT0JxWUdwTjdfeDQ2VzROT3dTUW51b2xwOUhIRWhjYU0zRXpDZjhOT1htRmxGN3VmNnA3UkxPRUluYzJKSHA2bXhJRWMxWVFlVUlldGFwdFVIV01Fb29WZVgxQ3Z3NlY0TUYxRllNQmJYX3hPZlktc2pNNEw4Zkx0TEZn?oc=5",
-          "date": "2026-05-27",
-          "ts": 1779873286000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "IDFC First Bank Share Price Today Live NSE/BSE Graph & Chart",
+          "title": "Oberoi Realty Q2 FY27 Results: Revenue Reaches ₹1,736.37 Crore And Profit After Tax Rises to ₹759.01 Crore",
           "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pcktiR0xvLV9ZU3JVQ1c1R0ZPWnBGWjRtVHF5UmlIWEZmNjgxSEpBb3ZvV0tGbV9zZ0hxVVVRMF9ZSjBqZFA4ajVrTnJYUnJ3WEdWVTA5aEVvSk1qQ1lpNjQ4dTVrdXc0UVowdg?oc=5",
-          "date": "2026-01-17",
-          "ts": 1768663431000,
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnhETnhlaXJQUUJ0SXRzNFZ4R193Y2ViQ0J1WWVKYVl3SzdXU0Yydkt4UnY5cDB5b09CWW40U3lWeDJFa1R4aHpkUDU4TTEyT0hNY0dsNjRUX0VPakN5akdDajlGSy1yMmpsYWU4VjdMQ2hIak1CMmx3YjJqdGxMdXlxNm1TNjBNYThFMA?oc=5",
+          "date": "2026-10-16",
+          "ts": 1792134000000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Oberoi Realty, 360 One, ICICI AMC: Midcaps at inflection point; what next?",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYV9lQlREb2xWREs3N3RDa25WcEpXeWk3c0trN3NBT0J0RlZFdkJzY1ZFTjhxd2ROaXMwQ1EzT1dqbnVZVkdWdTk4NFJmZnI5T3hvUzlMNS1YWkd0TzZTWHA1S3FfRTEzN3RtRzJ5Z2xPSW5HZVowTE45a3U5c1Z1VF9NdlNpbm14WFZXcVdSYzBOTG8yZkNPRlBnR3BuR1E3SzktbUJiX2ptaTBsRDMyTGRiSmZSRFNTb1FrWUJLUzl3bU5Sc3h6YndqU1JDbjhvNm9SVUg2VlhTeElOMGdxVzZabnFCLVFqLWtDTVh5dDB2LVJoNmstYWIyYW5JU1pV0gGGAkFVX3lxTE1DaXhuak5hcHE5ZjI0MmIxcVBXNUtVcEJ3VzUyV2NLY0RmQ3dRNHNQSGhOUkNWNVFMWldzUVRrOXFKdVNiYVBmRWFiYktCdkxhWVlQaTU4QWV4X3RMNkpHNjRGTDUwYl9zek9BaTZDbjFSRGoyYWkxeG5NNTNXeUdKRVZCUURVc0VkTDVUR1lYdjhKNGJGNjFaYTNWZHFaLWdkZ25nMHV4TlFLUXpiWmlRc3FsZlhLajVJVkJNbXNMZDZFY1dkSFI1X01GSmh5UHdONDlsdlJtcVVMdkI5YU0yV3ZxU2tTb3prM2FGektmNTJZQXZSaGk2OTdNeVZienR4bmNIU1E?oc=5",
+          "date": "2026-08-14",
+          "ts": 1786690800000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Oberoi Realty Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ENnNlMUtaaDdJUXBRN2xxTUNVSEN2alVma2Z6bnFtb0plRDJqVGw1amxkUHpXcDZobno5Wk5nVjF1S0pzZkVvUU1aM0dYWnhaQ1hEOVRzOTFjUllsTXhSX1FQaG9EalZPM3JINVhnSTJrdUNGRkgtaFNvX2RvSXM?oc=5",
+          "date": "2026-05-20",
+          "ts": 1779297494000,
           "sentiment": "neutral"
         }
       ],
@@ -3464,9 +2723,9 @@
         "neu": 5
       },
       "links": {
-        "screener": "https://www.screener.in/company/IDFCFIRSTB/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=IDFCFIRSTB",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/IDFCFIRSTB/"
+        "screener": "https://www.screener.in/company/OBEROIRLTY/consolidated/",
+        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=OBEROIRLTY",
+        "trendlynePledge": "https://trendlyne.com/equity/share-holding/OBEROIRLTY/"
       }
     },
     {
@@ -3475,21 +2734,21 @@
       "industry": "Construction",
       "triggerDate": "2026-12-04",
       "triggerClose": 1281.6,
-      "latestClose": 1392.8,
-      "retPct": 8.68,
-      "peakPct": 9.86,
-      "readinessScore": 61.57,
+      "latestClose": 1398.9,
+      "retPct": 9.15,
+      "peakPct": 11.17,
+      "readinessScore": 60.9,
       "delPct": 42.36,
-      "latestDelPct": 42.9,
+      "latestDelPct": 33.83,
       "hasGoldenConfluence": false,
       "annualZone": "Above Ann R3",
       "rrRatio": 0,
       "s3": 1261.46,
       "s4": 1201.62,
       "r3": 1381.14,
-      "rsi": 62.76,
-      "rsVsNifty": 0.85,
-      "sectorRank": 6,
+      "rsi": 63.4,
+      "rsVsNifty": -0.5,
+      "sectorRank": 7,
       "status": "Hit R3",
       "scope": "monthly",
       "inFoBan": false,
@@ -3657,41 +2916,41 @@
       }
     },
     {
-      "symbol": "NYKAA",
-      "companyName": "FSN E-Commerce Ventures Ltd.",
-      "industry": "Consumer Services",
+      "symbol": "REDINGTON",
+      "companyName": "Redington Ltd.",
+      "industry": "Services",
       "triggerDate": "2026-12-04",
-      "triggerClose": 355.05,
-      "latestClose": 385,
-      "retPct": 8.44,
-      "peakPct": 9,
-      "readinessScore": 60.84,
-      "delPct": 52.25,
-      "latestDelPct": 53.55,
-      "hasGoldenConfluence": false,
-      "annualZone": "Above Ann R3",
-      "rrRatio": 0,
-      "s3": 354.73,
-      "s4": 347.51,
-      "r3": 369.17,
-      "rsi": 63.21,
-      "rsVsNifty": 7.39,
-      "sectorRank": 3,
-      "status": "Hit R3",
+      "triggerClose": 310.2,
+      "latestClose": 306.65,
+      "retPct": -1.14,
+      "peakPct": 6.87,
+      "readinessScore": 58.93,
+      "delPct": 48.03,
+      "latestDelPct": 43.94,
+      "hasGoldenConfluence": true,
+      "annualZone": "Above Ann P",
+      "rrRatio": 2.45,
+      "s3": 308.96,
+      "s4": 291.38,
+      "r3": 344.14,
+      "rsi": 39.72,
+      "rsVsNifty": -12.14,
+      "sectorRank": 13,
+      "status": "Below S3",
       "scope": "monthly",
       "inFoBan": false,
       "deals": [],
       "fundamentals": {
         "basis": "consolidated",
-        "url": "https://www.screener.in/company/NYKAA/consolidated/",
-        "marketCapCr": 110326,
-        "pe": 332,
-        "bookValue": 5.78,
-        "divYield": 0,
-        "roce": 17.2,
-        "roe": 15.3,
-        "high52": 387,
-        "low52": 219,
+        "url": "https://www.screener.in/company/REDINGTON/consolidated/",
+        "marketCapCr": 23973,
+        "pe": 12,
+        "bookValue": 138,
+        "divYield": 1.96,
+        "roce": 18.4,
+        "roe": 16.9,
+        "high52": 420,
+        "low52": 191,
         "latestQuarter": "Sep 2026",
         "quarterLabels": [
           "Sep 2025",
@@ -3701,51 +2960,51 @@
           "Sep 2026"
         ],
         "sales": {
-          "latest": 3006,
-          "qoqPct": 8.05,
-          "yoyPct": 28.13,
+          "latest": 42947,
+          "qoqPct": 22.98,
+          "yoyPct": 47.71,
           "trend5": [
-            2346,
-            2873,
-            2648,
-            2782,
-            3006
+            29076,
+            30922,
+            33213,
+            34922,
+            42947
           ]
         },
         "netProfit": {
-          "latest": 101,
-          "qoqPct": 26.25,
-          "yoyPct": 206.06,
+          "latest": 423,
+          "qoqPct": -6.62,
+          "yoyPct": 20.86,
           "trend5": [
-            33,
-            68,
-            79,
-            80,
-            101
+            350,
+            413,
+            288,
+            453,
+            423
           ]
         },
         "opm": {
-          "latest": 9,
-          "qoqPct": 12.5,
-          "yoyPct": 28.57,
+          "latest": 1.9,
+          "qoqPct": -5,
+          "yoyPct": -5,
           "trend5": [
-            7,
-            8,
-            8,
-            8,
-            9
+            2,
+            2,
+            1.9,
+            2,
+            1.9
           ]
         },
         "eps": {
-          "latest": 0.35,
-          "qoqPct": 25,
-          "yoyPct": 191.67,
+          "latest": 6.92,
+          "qoqPct": 11.25,
+          "yoyPct": 39.52,
           "trend5": [
-            0.12,
-            0.22,
-            0.27,
-            0.28,
-            0.35
+            4.96,
+            5.57,
+            5.01,
+            6.22,
+            6.92
           ]
         },
         "shareholdingQ": {
@@ -3756,17 +3015,17 @@
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 52.07,
-          "promoterChg": 0,
-          "fii": 15.65,
-          "fiiChg": 1.92,
-          "dii": 22.35,
-          "diiChg": -1.73,
-          "public": 9.92,
-          "publicChg": -0.2,
-          "fiiYoY": 3.11,
-          "diiYoY": -2.64,
-          "promoterYoY": -0.05
+          "promoter": null,
+          "promoterChg": null,
+          "fii": 63.42,
+          "fiiChg": 1.46,
+          "dii": 16.01,
+          "diiChg": -0.36,
+          "public": 20.53,
+          "publicChg": -1.08,
+          "fiiYoY": 1.61,
+          "diiYoY": -0.96,
+          "promoterYoY": null
         },
         "shareholdingY": {
           "periods": [
@@ -3776,296 +3035,109 @@
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 52.07,
-          "promoterChg": -0.02,
-          "fii": 15.65,
-          "fiiChg": 3.25,
-          "dii": 22.35,
-          "diiChg": -3,
-          "public": 9.92,
-          "publicChg": -0.23,
-          "fiiYoY": 3.39,
-          "diiYoY": 14.49,
-          "promoterYoY": -0.21
-        },
-        "pledgePct": null
-      },
-      "news": [
-        {
-          "title": "Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar",
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPR2JYSnZaN1hqVFhOS20xYjRiZ3hBcThOWG5PbmxfNDdvQW5RLTJOckVSSk5rRGw3LUswYThZeWkzUnI0ZXBBRXU1eXBaS3UtakwwRW1YbFllLS15dUF0NFFWS2tCcXVrWmNiR0xOYU9FTUk4V1U1MU5XRkxkaEU2LXR0Mm4zSnVjS2tTVXlFVVh2NDA2RlhUUHB2Z3JhYWstWDFyaEZZS3JLU293NzEwaVpOTjVabjFtTEdMNEVzNXk5a3BWTDhKZmxJN29LT3hXNlU2ODBtZnljNkllQlRNOGxGSDhKYU9uSmFEamphRW9KNURmcDE1UXdudnNRNTJRdHdXbjl1b2hvcjhkMEhnVnNlQ2I3YXBMT3BuVGNTONIBpwJBVV95cUxNaXc3RU9pTmxuM0VtdTJNbVphOU5acTZ1aHVHcmdWTk1salhuQ3BwYnF5RzR6aUJqeVFudlFOY0pTTGY3MElfN0l4M2ptUTU1V1h2RnphWUVFeEVZNTFyVUFONkp0M1BBRWdDeU5Ec3hUN1RwWkZQcmhxNmtlT09YLTl2UkNtVW53VGVOYUltSW5ISFNlRmtfZEVmVC1ZVFB6SFcxUC1iLXh1MXMzZXNxZC1JcU1zNjJhVVBOTzZSVkRaX2lLbXBXT1FScUk1THdodmJTa2IzUnl0el90QlpYdkVJeXFVV2YxTXBNSjlDMTlxYThULWJuMnJkWVJXU3A1c0FZR2ZIMVRSYVBoVU5wcEtDcUpNU0hfbnd5M1hQdVhsQjA1WGJZ?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797556627000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "FSN E-Commerce Ventures (NSEI:NYKAA) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUhwOTYwZ3U3MFlOS25EOUN0UUtsV0d2Q1RVa3A5YUxiQUdxdE9zT1RTa01NdUVwbWFvRUJZdHJGWi1yZWdJX0MweGV1Ui12UTh4UGdyNGpNUS11T0ZiTHI3RXhOa3Nod080VnJEN2J4enhEQnJxc0wxRER1elMtTFFxeklmWmY5czY2MEF1aw?oc=5",
-          "date": "2026-12-17",
-          "ts": 1797494400000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Nykaa Q2 Results: EBITDA Grows 65% To ₹263 Crore As Beauty And Fashion Businesses Drive Stronger Performance",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeE1FdFB6ejlRb0JCRUliU093WWloZXkyMzh1Z2FiN2VxTS1PbENZZHZfYWgxVE1HQVFHNXhDbXBlcDhrVHl1eHJXNHM5bExRNTdGaGpqOHdBRGtnbkk5ZEtOTUZfMm56TEhKSzZ6RlJHQkNmbFV6T3JjQ1dSNDZxRA?oc=5",
-          "date": "2026-11-04",
-          "ts": 1793779200000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Top stocks to watch today: BSE, Nykaa, NSE, SBI, IEX shares in focus on Wednesday, 4 Nov | Full list",
-          "source": "Livemint",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaU1sTTg0TG12czVRUmt6MmN5c2lKVmxSTmZSVkpHLU9SRy0tNjA3clVlR3dtRDUyQ1NTUlRhRThmMDZsWEhMaTYxNnhYOGJlcWNIdWtFM185VEJ2SWF5QlVBWWFYMk96aFp3dWJEaHNpZ1pMVm1KUF9mRXFTdUxyWVIteW9ObnpmZm5nNXlqRXV6dUpsM21fSDJBWkNVaTZ4Qi02TXdKSEhoRExvdlhSdDl4LUYzS1VJV2Y2NzVDSVMyc2lvc3pTeE5FUHRsazU3QXNkZnFaUHJ2QjBfb2s4emZ0blhNQmgwOGtDZlZjb2I4NE9s0gH6AUFVX3lxTE1UNkRhVElwdDg0RkpHeGtabVJrdDFXcXRtMk91QmdUM0FORlA0RHdPVW5NT2dPTndCWXk0ZHlvSlkzVTFvMWpQVXVNb082d1RIaFQ4aGpXc2dpSlEwLWZVOTBvdkJNMVdoTG1WU3BGZlVncUFtUVFuSm9yekhDam82X1VFNmNrTzFjNTdqX0hvVnNfRVlHSl9tU3k1RkNIUHc5TUZ5eTdqc01QT1p2U29tR2lrdzNaSnRpLVdYYTQ3Tlp3bHZydThxRFl2RUJDMFlyNGxxTWxmeVd2TFhNVzRlSXhfVXVVMVphMWw3SmZScVZVb0dqRjk5bkE?oc=5",
-          "date": "2026-11-04",
-          "ts": 1793779200000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Stocks to watch: NSE, Bata India, Hindustan Zinc, Nykaa, ASK Automotive",
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV2cxT1hiaEpBTWVNX0dmWVJtbWZuQmxZR3g0aWFGdHhpVTIyTDlNLXhtQ0tod2hVT19IREN1V2dJS01nb2gwM1d4bzE3M3pQdzNuNHRDQ1FzTF9icVRfYXEtSmc3dndLaU12VXBOWHFwYmMzcGl6Q2dZVFZERGU5OWRGSFVNcXRjNVFnLWN2amtmU1M4ZEI4WFF1WTdoRTI4S2htTXB5WjIxODRtTEhXeW5OVEdQSHp3NTlpMmo5ZzRtdGFGZFl1ZWN6UWZNUdIB0wFBVV95cUxQUHpiV3RJTkpFdk80MG1OMWtJNHlpNjlYMUQtTWpUaHdzZ0VJbmZMTXNoME5hRjJmMzd6eENVejE5bUxVQXEyYks5RGN5eURXRzNHa0ViS3RXVGJMY2JQZTNiUThrdzFYUUdkemlocmowdzhkb2MyVGU4aXpHUEVfN0d4Vm9jdndtZVM5Y2phTWQwVzQ4VXF4NThXenIwV1dXUGZiNTVhc0hLM3liMWpJcllsMi1jRTZKT0U1eE9HbWhBQkprYXF2MGo4bTRlT3BnMU13?oc=5",
-          "date": "2026-11-04",
-          "ts": 1793779200000,
-          "sentiment": "neutral"
-        }
-      ],
-      "newsSentiment": {
-        "pos": 0,
-        "neg": 0,
-        "neu": 5
-      },
-      "links": {
-        "screener": "https://www.screener.in/company/NYKAA/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=NYKAA",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/NYKAA/"
-      }
-    },
-    {
-      "symbol": "KPRMILL",
-      "companyName": "K.P.R. Mill Ltd.",
-      "industry": "Textiles",
-      "triggerDate": "2026-12-03",
-      "triggerClose": 1217.3,
-      "latestClose": 1258.9,
-      "retPct": 3.42,
-      "peakPct": 4.9,
-      "readinessScore": 67.35,
-      "delPct": 46.28,
-      "latestDelPct": 46.75,
-      "hasGoldenConfluence": false,
-      "annualZone": "Above Ann R3",
-      "rrRatio": 0,
-      "s3": 1176.82,
-      "s4": 1139.34,
-      "r3": 1251.78,
-      "rsi": 66.33,
-      "rsVsNifty": 2.27,
-      "sectorRank": 2,
-      "status": "Hit R3",
-      "scope": "monthly",
-      "inFoBan": false,
-      "deals": [],
-      "fundamentals": {
-        "basis": "consolidated",
-        "url": "https://www.screener.in/company/KPRMILL/consolidated/",
-        "marketCapCr": 43031,
-        "pe": 41.4,
-        "bookValue": 182,
-        "divYield": 0.4,
-        "roce": 19.6,
-        "roe": 15.7,
-        "high52": 1334,
-        "low52": 796,
-        "latestQuarter": "Sep 2026",
-        "quarterLabels": [
-          "Sep 2025",
-          "Dec 2025",
-          "Mar 2026",
-          "Jun 2026",
-          "Sep 2026"
-        ],
-        "sales": {
-          "latest": 1940,
-          "qoqPct": 0.21,
-          "yoyPct": 18.87,
-          "trend5": [
-            1632,
-            1467,
-            1785,
-            1936,
-            1940
-          ]
-        },
-        "netProfit": {
-          "latest": 345,
-          "qoqPct": 33.2,
-          "yoyPct": 58.26,
-          "trend5": [
-            218,
-            209,
-            227,
-            259,
-            345
-          ]
-        },
-        "opm": {
-          "latest": 26,
-          "qoqPct": 36.84,
-          "yoyPct": 36.84,
-          "trend5": [
-            19,
-            20,
-            20,
-            19,
-            26
-          ]
-        },
-        "eps": {
-          "latest": 10.09,
-          "qoqPct": 33.47,
-          "yoyPct": 58.15,
-          "trend5": [
-            6.38,
-            6.1,
-            6.65,
-            7.56,
-            10.09
-          ]
-        },
-        "shareholdingQ": {
-          "periods": [
-            "Dec 2025",
-            "Mar 2026",
-            "Jun 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 67.52,
+          "promoter": 0,
           "promoterChg": 0,
-          "fii": 7.01,
-          "fiiChg": -0.01,
-          "dii": 19.15,
-          "diiChg": -0.1,
-          "public": 6.3,
-          "publicChg": 0.11,
-          "fiiYoY": 0.56,
-          "diiYoY": -0.23,
+          "fii": 63.42,
+          "fiiChg": 1.93,
+          "dii": 16.01,
+          "diiChg": -1.11,
+          "public": 20.53,
+          "publicChg": -0.8,
+          "fiiYoY": 2.92,
+          "diiYoY": -0.67,
           "promoterYoY": 0
         },
-        "shareholdingY": {
-          "periods": [
-            "Mar 2024",
-            "Mar 2025",
-            "Mar 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 67.52,
-          "promoterChg": 0,
-          "fii": 7.01,
-          "fiiChg": 0.37,
-          "dii": 19.15,
-          "diiChg": -0.32,
-          "public": 6.3,
-          "publicChg": -0.05,
-          "fiiYoY": 3.94,
-          "diiYoY": 4.59,
-          "promoterYoY": -7.26
-        },
         "pledgePct": null
       },
       "news": [
         {
-          "title": "K.P.R. Mill (NSEI:KPRMILL) Stock Forecast & Analyst Predictions",
+          "title": "Redington (NSEI:REDINGTON) Stock Forecast & Analyst Predictions",
           "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmRHbkd2aGNSWXdRZkl3aDZUd0h1OTRfZENvZWVjcWhRSzZGQjNyUjljMlpaN1p4NHIydjNfcENiaUdhZFNMeU5PT3JmemtsejRBTmRfWm9SaGQ2NEFKT24tcXJYdHNDVWtFLWpMSHVnSHlHTjhLN1FsVktKMk8yVkh4Y3NfWVRpNHpHNw?oc=5",
-          "date": "2026-12-08",
-          "ts": 1796716800000,
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4SGNMM2ZTa1UzWENKb0FQVnVzekttZlpNLUlZMnBqNjk5WWpxV3RJMEZFNlNfci0yWHptTm1UaVZyaHA3cllreUkzdS1mQWhTUVZyZnRCU0t6T0c0VWlkRWZ0VTE5VjlncDRwWXY5aUxTRHRVZVp5ak10QVRjR28?oc=5",
+          "date": "2026-11-05",
+          "ts": 1793865600000,
           "sentiment": "neutral"
         },
         {
-          "title": "Pearl Global, KPR Mill and Gokaldas Exports shares among others fall up to 5% amid selling in textile stocks",
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbmdqdHpQMGdFMTQzZlp0UE5Uand1VU03Y2VjSi1oX0tMTVJsWHJiX25WUzhydkQtNU9scDBDMVUyWEQ5SzY1enhfb3ZTUkRqeEdFT0swdnVYQXI3UXh4QVFMVEE2YnhUYTNfSXFDeHRQMGhCY1VBVXpuOFFYZHMxQUkyaEx0OHB2RVhwSW05bXRYeEt5Ynh5SmZ5RXBTdm5oRU16MHZHTUJQUk4tY1dOSm9FZE9vWVJHMm5RZUplMHBCMnpRNlR0ZXhKM3RZeWR6X2gwM2VYMm80TDlob3c3UU5tdmRCd2g2MUpoS2hPcTg1MWRHd0JKWDJ1Q2tPcWxaVzZMUXNOWk8ya2hI?oc=5",
-          "date": "2026-12-04",
-          "ts": 1796371200000,
+          "title": "Redington shares fall 2.4% as iPhone sales face festive-season slowdown",
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeExmUGlZRDRfVU9DdjZuSGFmUEh4Qmg1eEUtYnp1RlNtdVJJYVV1UjNlZFpnaVRraHQzMFBXTGZ5c3ZUSTdIcDZXcF9aTUh1UUZ5bk5oM1FjSlUtbHY4VHVoM3ZGT0FROFhBVWFKbDJQSkg4cFVaMDQ3aXFxYndXY3NiVEF1ekM1dWlDTTJVWmJoNlpncC1DSTFvanpNSFd3V0VyWnNXcEt3dTlQenJNTTJkem5ITm5nR21Tb3p2clZ2ZkJPQ1c3X1ZfUEFpa3fSAdQBQVVfeXFMTmMzZC1GQWFXUjFjN2UyeFp2b2FyWndOM25mUGNMeTlOa2dUZHBya2c1cFhlMEZhVldxOHJaRzR6TTlXMmhOVWkxdFpNLU8ydElxRWtkdGZ6LURQa3k5X3Jrel9qS0VEcTIxTWY0MDNZS3Fub254R3hiWmZ1bmVRQjV5cTJvVUtsSDdrSzJUUThfSmhDbk11dkp6QTVISHctNU51NWJsLUdyN3BSTFE2Ym14eVZVSjBPWmt5alNMLTRQdWtCQnlhUFdnNV9zbjNaSmZjSFo?oc=5",
+          "date": "2026-10-27",
+          "ts": 1793084400000,
           "sentiment": "negative"
         },
         {
-          "title": "Bangladesh Loses $254 Million In Apparel Orders: Can Gokaldas Exports, Pearl Global And KPR Mill Cash In",
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcnZHVzJrWlotVGtoUDlPWUlSVlgyNEZmWllicUp2cmtmMHAwWmp4d29jSFVmcEpzWmV0MldSdGxrdWhtZ2ZyblpkVGF6ZUpDcmtQRHA2WGFzTnlCMlRTUWd5UmJVMkdzNVNyTlBxTHFTMy1DOW5ONFBhcVVJMXpqSHRTOXhaeFV6VEFHN09uMjZWR0tpN2Npa0FBYWRjclRJQmxWRzdXZUNGaDhiYThsTDFyb21uMlYtNHVmS25DTHR0Wl9nUjg2WEx3SnZnTmhrR1lpZV90c0NMUkFUcEtXNmxCT00yeTlWbnBMZWFyWlJpbW1ERmRTVDlBaE5NNk1ycW50ZkRnQndhZU9mOXRhWNIBmAJBVV95cUxNdGZ4S3phcXlvMnRKY2VUWGRlMVkzNTVMSEZTbG5mNVBOeU9LZy04NTc1X2pOUzJjdEpoVi1FUHh2YjlTT0hERnhOa2RPd3FEekM4UzdYRmpkLWhEem1Na2txQkpOSGZwVVQxOGZhVnRuV2xqRGxWTVAxLUxZY2VtRTZsLUxqQ196STV5alFXbHJYSUVwQ0ZTSHBvUmw4bDZkUnpUWS1zUmF0ZHpPZjhxeWowaDZUTEVHOVlZZFhGRW9TTXdsWUpldG5RUVRzY3JrSWVYaDZNMXlBS3BKRmpKYWVYaU9seEtsaE9XUkZlaVM5MXUtcWJQbXZxTWtneVM0eFA1c0luMElLMXBzbFhKM3F6OWVhazhq?oc=5",
-          "date": "2026-11-30",
-          "ts": 1796025600000,
-          "sentiment": "neutral"
+          "title": "Redington hits new all-time high, zooms 18% on record Q1 earnings",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYTZaeFJpbzBEV3F2SkE4RzJNaU9QMVE4a3l1OXNudmVKOHRQa2FsOWpiaU5vMVpWRGhGZ2FUc2ttQ1ZpUGdWcGtNcnVsV3dNSXlMYXQyUHNuVFVxV2pFYTlZWVEzcExQXzQ5YVQ3cXZXUnFPbkJMRlJMamFzR0RRcTZVX3Jha3RWVEYxdjBJMUtqT2NlOFpudXVJdTNaNFF1SzBTdk9JY3dEcEE1RnNGTnlrZS1fZjlCRUwzQlFjVEhGaG9kVHhkbnNYQ0F4RFpTaEVzTWpKUnNjZ9IB3wFBVV95cUxOME05eHRLVVlRbkppU0ZpRklfVnVJTkZKdERXeWtfc2VLUGs0b2ZuN3dtN0hWYUFYa0h4YWtmMWFqZUI5WDlRUVVoRlI2RUdRNl81aVB6dmhaUzBRNThITlZhNVNJRl9VWXdrLXVOMmpleW82S2lRS1BGdDFER205WktwVlV5V193eDVXaERHM3N0RkNscnRZY29VTlh2WlhnVzBubEEwekF6NzczOGx0dmdXQ21QeVgxRUtyNGVEdEVDbkhCQUt2NFJjR1Q3X0U0MkdvQnBMbGhqNXNSbVZV?oc=5",
+          "date": "2026-07-30",
+          "ts": 1785394800000,
+          "sentiment": "positive"
         },
         {
-          "title": "Trade Spotlight: How should you trade General Insurance Corp, Aditya Birla Real Estate, Godrej Consumer,...",
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPdjBtVThBR2UyWjJTMml2aDVTZm55eFprTVI1TFRfU0U4RDZ6RzNLTmd5cW5sMnFWZlJacWM2MGd2SVN5b0NENVQ2bjF2NlJMajM2Ujc4WEx2ZGh5Szd0NmdvcER5a1VRT1pfekgzWjlsMnVnU1ZVVlZMQnFuN25iOEd2VjhHaUdRVUh6ank4V2MxUV9EQy1SYUJucW00UFFhU3U2OFYtY1VTTXpsZ1pLU1hpZFY1cFYtZWY3Z0xmajlwdExreUx0TWtaREh5WXBDbGpPLW9JTF9YR0d3aUlqU2RmUmFqdjltRER0V2g4S0JUYjV0Yk1YV2ZOY0Fkc1JQTGF0ZHltSndWdmxudTI5V0tLXzVoV1lDVTJPXzdLMWVKdjZSNTk2VXpqZTNNbWcxS0htOVg3TnR3MW5Qajg40gHEAkFVX3lxTE1aWHBqM0hsM2dmaDV2dnBkREhzU3pYeDROQlNPdTItX0JQWlA1LUNJTUx5UlIybFZfU29KbXF1bkpsR0pxU1REWWFhS0FVVU1jZVpZcjdldW1Iak95XzRFRFRpa3hUY0JRWDYyd29xUVBZb29nUEFNaXM2YkRrMEt5Qjg1RmM0N1FjbDUzTDhLTTVTazZkVDdqS2RnNDFmNzRrRUZuT3J6MUY2X1d1d0ZUd2pLLVZaTnV2MW9JZTQyaENpTDNZMFp1UEw1YkZac05OUkVPQUl3UzlPelJUaXpOT1p5TXVTS1JRNUdvNjhSM3hDNHkwMFZabHVTS1JTdE9DX0pFdzEwenNhSHBFN2xzN2hzczNhc3YzWmo5Y29ZR05kR0U0ZHJ4RlBRc2Q0X0VQV0RUb1FKTU9iem13SEtxRUtMTQ?oc=5",
-          "date": "2026-11-17",
-          "ts": 1794902400000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "KPRMILL Forecast — Price Target — Prediction for 2027",
+          "title": "REDINGTON Forecast — Price Target — Prediction for 2027",
           "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80YThQQndqU3lqal9HNVRNQXAxY1hWaDlnMEQ0b0FnZ0lFXzN4Rkl0Z01FRkNJOHB0Nm0ybDZ5dUV6bVNrelFVUkRsRUlXeDNMcGN2QUhPQmJLbmlUX3Q4RkVHclpiVGd1TGhfRnhhQVZUMDRrREh1UTdB?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80azFHQ1laU0pWdVFWSnlCWkhScjZlNjZGOVhZYjlOcXhQcWx4WDlEcjVsVGNja0FPRWhMYnY2Y21BN1FhaEFtUnpCNGhfMlEwR0ltWmhyVEVId1lwc3dGWWpiVnVsWkc3YmVjbnllU29VSnRhdHdmSHN4STA?oc=5",
           "date": "2026-06-25",
-          "ts": 1782400093000,
+          "ts": 1782414321000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Redington Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakhNQUtRWFE0cWdpY2FvQjliWTBGNWxNY05MYUQzcWhyZ1FjV0NBelRWNHhVa0E5enl5RHBIYnJmcUF1bVo3M1ZIZnp0Rmt2S3ZNSGZjM1ljQkFfRnFBdEFyTmVXV01sLXU1UzlMVy1fek1WVVZXRF9WblRIS2lnZw?oc=5",
+          "date": "2026-05-20",
+          "ts": 1779298622000,
           "sentiment": "neutral"
         }
       ],
       "newsSentiment": {
-        "pos": 0,
+        "pos": 1,
         "neg": 1,
-        "neu": 4
+        "neu": 3
       },
       "links": {
-        "screener": "https://www.screener.in/company/KPRMILL/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=KPRMILL",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/KPRMILL/"
+        "screener": "https://www.screener.in/company/REDINGTON/consolidated/",
+        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=REDINGTON",
+        "trendlynePledge": "https://trendlyne.com/equity/share-holding/REDINGTON/"
       }
     },
     {
-      "symbol": "ASTERDM",
-      "companyName": "Aster DM Quality Care Ltd.",
-      "industry": "Healthcare",
-      "triggerDate": "2026-12-02",
-      "triggerClose": 740.45,
-      "latestClose": 880,
-      "retPct": 18.85,
-      "peakPct": 21.72,
-      "readinessScore": 66.67,
-      "delPct": 63.44,
-      "latestDelPct": 59.75,
+      "symbol": "LENSKART",
+      "companyName": "Lenskart Solutions Ltd.",
+      "industry": "Consumer Services",
+      "triggerDate": "2026-12-04",
+      "triggerClose": 720,
+      "latestClose": 713,
+      "retPct": -0.97,
+      "peakPct": 2.25,
+      "readinessScore": 57.81,
+      "delPct": 49.53,
+      "latestDelPct": 50.68,
       "hasGoldenConfluence": false,
-      "annualZone": "Above Ann R3",
-      "rrRatio": 0,
-      "s3": 728.63,
-      "s4": 692.66,
-      "r3": 800.57,
-      "rsi": 72.77,
-      "rsVsNifty": 18.4,
-      "sectorRank": 1,
-      "status": "Hit R3",
+      "annualZone": null,
+      "rrRatio": 1.26,
+      "s3": 702.64,
+      "s4": 671.12,
+      "r3": 765.67,
+      "rsi": 48.32,
+      "rsVsNifty": -5.85,
+      "sectorRank": 3,
+      "status": "Holding S3",
       "scope": "monthly",
       "inFoBan": false,
       "deals": [],
       "fundamentals": {
         "basis": "consolidated",
-        "url": "https://www.screener.in/company/ASTERDM/consolidated/",
-        "marketCapCr": 76707,
-        "pe": 146,
-        "bookValue": 89.4,
-        "divYield": 0.34,
-        "roce": 11.6,
-        "roe": 11.3,
-        "high52": 901,
-        "low52": 519,
+        "url": "https://www.screener.in/company/LENSKART/consolidated/",
+        "marketCapCr": 124045,
+        "pe": 158,
+        "bookValue": 53.6,
+        "divYield": 0,
+        "roce": 8.08,
+        "roe": 6.55,
+        "high52": 767,
+        "low52": 418,
         "latestQuarter": "Sep 2026",
         "quarterLabels": [
           "Sep 2025",
@@ -4075,51 +3147,51 @@
           "Sep 2026"
         ],
         "sales": {
-          "latest": 2829,
-          "qoqPct": 115.79,
-          "yoyPct": 136.34,
+          "latest": 2845,
+          "qoqPct": 4.83,
+          "yoyPct": 35.73,
           "trend5": [
-            1197,
-            1186,
-            1182,
-            1311,
-            2829
+            2096,
+            2308,
+            2516,
+            2714,
+            2845
           ]
         },
         "netProfit": {
-          "latest": 322,
-          "qoqPct": 1010.34,
-          "yoyPct": 166.12,
+          "latest": 232,
+          "qoqPct": 1.75,
+          "yoyPct": 125.24,
           "trend5": [
-            121,
-            59,
-            154,
-            29,
-            322
+            103,
+            133,
+            204,
+            228,
+            232
           ]
         },
         "opm": {
-          "latest": 23,
-          "qoqPct": 15,
-          "yoyPct": 15,
+          "latest": 22,
+          "qoqPct": 0,
+          "yoyPct": 10,
           "trend5": [
             20,
-            17,
-            19,
             20,
-            23
+            21,
+            22,
+            22
           ]
         },
         "eps": {
-          "latest": 3.01,
-          "qoqPct": 870.97,
-          "yoyPct": 41.98,
+          "latest": 1.31,
+          "qoqPct": 2.34,
+          "yoyPct": 114.75,
           "trend5": [
-            2.12,
-            1.01,
-            2.71,
-            0.31,
-            3.01
+            0.61,
+            0.76,
+            1.15,
+            1.28,
+            1.31
           ]
         },
         "shareholdingQ": {
@@ -4130,79 +3202,77 @@
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 53.78,
-          "promoterChg": 13.39,
-          "fii": 12.26,
-          "fiiChg": 1.73,
-          "dii": 21.66,
-          "diiChg": -5.99,
-          "public": 12.17,
-          "publicChg": -9.24,
-          "fiiYoY": -6.46,
-          "diiYoY": -4.66,
-          "promoterYoY": 13.39
+          "promoter": 17.52,
+          "promoterChg": -0.01,
+          "fii": 18.26,
+          "fiiChg": 5.5,
+          "dii": 26.81,
+          "diiChg": 3.25,
+          "public": 36.99,
+          "publicChg": -8.74,
+          "fiiYoY": null,
+          "diiYoY": null,
+          "promoterYoY": null
         },
         "shareholdingY": {
           "periods": [
-            "Mar 2024",
-            "Mar 2025",
             "Mar 2026",
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 53.78,
-          "promoterChg": 13.39,
-          "fii": 12.26,
-          "fiiChg": -4.92,
-          "dii": 21.66,
-          "diiChg": -5.91,
-          "public": 12.17,
-          "publicChg": -2.44,
-          "fiiYoY": -26.37,
-          "diiYoY": 12.73,
-          "promoterYoY": 11.9
+          "promoter": 17.52,
+          "promoterChg": -0.03,
+          "fii": 18.26,
+          "fiiChg": 14,
+          "dii": 26.81,
+          "diiChg": 11.33,
+          "public": 36.99,
+          "publicChg": -25.31,
+          "fiiYoY": null,
+          "diiYoY": null,
+          "promoterYoY": null
         },
         "pledgePct": null
       },
       "news": [
         {
-          "title": "Aster DM Quality Care shares soar 8% as Q2 PAT grows 34% YoY, patient volume surges 12% to 2.2 million",
+          "title": "Steadview Capital sells Lenskart shares worth Rs 818 crore",
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNmhiQTRyVmltNlJtRHg5NW5Edlc0YjRIakQ4MlhPOGtTa0gtYzFING13LW9JeU5GZVJJemFlaHhjbmV5aDFHMDZVM2JIVHRWdDVFazR4T3FTenhZam5DR3lqRS1ia3pyY3NLNzhQZ2F3dDBEeVlNa0tialpCcmlEV09kTDBsZHNQMFdoWlVCVGFnVlNwZ3dHVU5FOWRmZkVBWWNQNUc3YW03WkVDSGtaV056SndHSFRZLTNxcF93VF_SAcYBQVVfeXFMUE90SnFjNkRsVVdpbWVqQ0UyX3dpc21jTE5nb3I5dlB3WjZYVUJ1WmhyMXJyN0hSQVJGTmJjeTdOS2xPMGxDUjJSb1hJUzhnWDItYlRaNm0zVkFyVGZmS1Bmclc5ellQRFp6Slg0WC1ESWVrX3dseFpMblRFTk9WTm4zR3Y2eDNBMGN6dDNWdEtYZzN6RVNlUzgtRW90QS16T2hZYmoycDNmWGxOci1mTjQyOWRpS2VnN0tfMzA5dG9EMEFEaWVn?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797608321000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Lenskart Solutions Limited (LENSKART.NS) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EU2lDM203aEtYQUdrc2ZMRm5sWlRxT2R4MUVrSU10cmNPZTJxRWdQMk5rVTltbFlRUUdRZDlsQndqQUhnYWxnVU9BVi1oZDFHTzlJbVpiRlBZcFU?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797587999000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Lenskart Shares in Focus After 0.7% Equity Changes Hands at ₹710 per Share in a Block Deal Worth ₹901 Crore",
+          "source": "Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZTBLTmNjejFYR0hkZ2l4amVWNWRfTWE0ZWlUMHlBUEFCWHFWTGJNTEFNNF93Tm9ndVZoQVZrUGZnb3NvOFM5TTlval9MbHVoUkZoMFNyc1g1cTh3RW45MEZKb0JrekRZVHJzVnl5elNlcHlkVmwyMThibEdqazB2NGROQk1QVTY1VUFkdzVNb0hIalNpWG5PN3VpRzhacERUZnVoaUdoTERCYmlIeEF0b05wazRMbThQWTNfNVZ0cXFWc292Mi0waGdOblpRTGN3dFo1TzR4VUtrbG9YVngwTzZwb24?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797573641000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "LENSKART SOLUTIONS LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes",
+          "source": "Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ200TnFESzlNN2VESExiS1EtTWZWMjN5S0RGOEFWanMzbGpzTTZ0TmIyUmpOQ3hSMXBheDZQejI3ZEZUeHJEU1g1UlV6ajRvSVhCc2Zkb29KaFZwalJWX2RlaFZ1QktRSV9JTXNTck41MkFORUxYSTdDQl9nREsyYnlVSElGQk5xcjNNazdaZTAwUElmVHJfNWlJNklTZXRQQmdNdlFlaEhycXNjQUlBZlFoOUs3U3p2ZU9zdVdJZEdRSGFuWFRrTlNCcFZDb0VRUG5qN1phUGUyMkltUFpDbDJRRjZDV3FHQTBKdVlXLWViT2YtSEFuZEhSQUN3SGpM?oc=5",
+          "date": "2026-12-16",
+          "ts": 1797455708000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Cupid, Groww, Lenskart among 7 stocks set to enter NSE's F&O segment from Dec 30",
           "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLW1ENmF1cGV6SENvcXhBc3BjRTFYUU1ERGI4Q1FfUTZFUkJ2WmJYQm5zY0Vnc0RMUkVFcGV3cGt6SFRDakJOWDZmdXFkLVB3UlRPMkpHT2pXMUVNRXJoMDBrUUZHc2cyUVNTbEJ3cm1HOVpYYXJZTzVYUkV1N0tTbTZmY3BNdmRQSGNMMU9hSlNKcDF4UDRzTW9UandSNmJzUjhuRE90aEtqZmdGcHlxVUFLcDVLWUFlS3VMNUZ6Ym1DdXRZMndmbEZndmlib095RWV1bUUwSHBLajVJa1VGYTA3S1djamJJNExPb0lEZw?oc=5",
-          "date": "2026-11-08",
-          "ts": 1794124800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Aster DM Quality Care Share Price Tanks Nearly 4% In Trade. Here's Why",
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjRMNFE0enhIcS1uTUprSXhCLVR3bUNTbDREcHI0RXdkQlRhOXAtWEs0M3p2dXFYOU9FbFVnaUFfUHlrVUpPUVFmcG54cVd3WTNrWm16eW1MOTFIeUVSb09yQndUbXVhd2ZZQ3NRWHhzYjdIU3Y1ckpqeEZwdWp3ZUxPZE11RkdzUG9YclZuS1JmUWJBdll0OW9XZ0Z2S2pZOElISzhBRXB0cmhtdTJwTdIBuAFBVV95cUxPR051NEtCSGd2TWVWd1BTOEh2VE9IeGhxWWxva0RyOG14Tjg3amNNaV9zQnpULVVvRGxmRnJGZFpiWDFOYWVCUVJmT3ptUTZvYU1sbEdkVVVpQ1ZKSy1jYWJsbWo2Y2RoWVd2emJmYUUyeEhaVTctY3JsczZZdWdLWjNGRnRWRXpCaXdrOWNwMkdiRVQ4R2JqdVFlbFhidV80cmZOZXdCQ2dOZmtWSGRxeU5QUTFWclBu?oc=5",
-          "date": "2026-08-20",
-          "ts": 1787209200000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "ASTER DM QUALITY CARE SHARE PRICE",
-          "source": "ICICI Direct",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aUm91Z1FEd1FJT1JqQlZUSXZMdFFmbzZRakNRRXlxNUZNa0hTNzc1X0M1RVlDWmN5XzgzbW82TnhjUk1lQkhsSFl1b0FONmlnU3Z0M25qcXU0eWZBVUhOTHl0UzUycy1RRXg2eGFua2pfcURyYkdvbFNrbmg?oc=5",
-          "date": "2026-07-31",
-          "ts": 1785522975000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Aster DM Quality Care Ltd. Share Price Live Today",
-          "source": "CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3VIdUNkS3VQNTVKS2V4Vzl3YlB2N09HVENrRHpwelpfSW94Um5vR2JPRnI5RnJ1R0VyN2JBekpZekxyamZaZWhHNWRUbTNLM2dDY196dEFidGRpeFVibVFvNUQ2QnFDQU84Yzd6dTNwQm9EUUhvcGIzTFpWOTFORTBzbDdPdnps?oc=5",
-          "date": "2026-07-30",
-          "ts": 1785414415000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "ASTERDM Share Price Today - Aster DM Quality Care on NSE/BSE",
-          "source": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FQkprQlhjZUVUNGF2WE41UXNveGFDUmpXcGV0ekk5cHNnbnZHUW5DSzdiTkg4dlFZU2xXQXVVLWRsY3dHT2djWDllWGRrb2JoRElKTzlpZzA5YzJMcmR0cktUVQ?oc=5",
-          "date": "2026-07-28",
-          "ts": 1785221236000,
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWFzYV9EejNlX1B2WUdScVNxUm0tOVFpNzNlbURDajdoY0V6S3ItVWZLbTJibm5FVUs4QTJiS1FOdWxlbE5OcWJ5YXRKZF9YZFoxcXFqLU9RNmpyelAzaUhScU1uWS1rWHFPZmF1S1RuMmwwbzlRaWFvNzNHUGhnWFM3LUpUN25GaTVzU0FqMzVKdWktOWhuNDdRVy1TMWFxVENHdmtqMHJabkt3YU83ZXQ4cnFzYzRIVVFtZmVWbmJGMVJwbHBOTGYzcWVBWkxjbERCMnk1anM?oc=5",
+          "date": "2026-12-09",
+          "ts": 1796803200000,
           "sentiment": "neutral"
         }
       ],
@@ -4212,9 +3282,196 @@
         "neu": 5
       },
       "links": {
-        "screener": "https://www.screener.in/company/ASTERDM/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=ASTERDM",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/ASTERDM/"
+        "screener": "https://www.screener.in/company/LENSKART/consolidated/",
+        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=LENSKART",
+        "trendlynePledge": "https://trendlyne.com/equity/share-holding/LENSKART/"
+      }
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "companyName": "Phoenix Mills Ltd.",
+      "industry": "Realty",
+      "triggerDate": "2026-12-03",
+      "triggerClose": 2240,
+      "latestClose": 2237,
+      "retPct": -0.13,
+      "peakPct": 4.83,
+      "readinessScore": 57.11,
+      "delPct": 58.23,
+      "latestDelPct": 39.23,
+      "hasGoldenConfluence": false,
+      "annualZone": "Above Ann R3",
+      "rrRatio": 1.49,
+      "s3": 2212.83,
+      "s4": 2094.06,
+      "r3": 2450.37,
+      "rsi": 51.02,
+      "rsVsNifty": -2.01,
+      "sectorRank": 12,
+      "status": "Holding S3",
+      "scope": "monthly",
+      "inFoBan": false,
+      "deals": [],
+      "fundamentals": {
+        "basis": "consolidated",
+        "url": "https://www.screener.in/company/PHOENIXLTD/consolidated/",
+        "marketCapCr": 80018,
+        "pe": 60.7,
+        "bookValue": 254,
+        "divYield": 0.11,
+        "roce": 12.4,
+        "roe": 11,
+        "high52": 2565,
+        "low52": 1465,
+        "latestQuarter": "Sep 2026",
+        "quarterLabels": [
+          "Sep 2025",
+          "Dec 2025",
+          "Mar 2026",
+          "Jun 2026",
+          "Sep 2026"
+        ],
+        "sales": {
+          "latest": 1153,
+          "qoqPct": 7.26,
+          "yoyPct": 3.41,
+          "trend5": [
+            1115,
+            1121,
+            1233,
+            1075,
+            1153
+          ]
+        },
+        "netProfit": {
+          "latest": 427,
+          "qoqPct": 8.38,
+          "yoyPct": 11.2,
+          "trend5": [
+            384,
+            366,
+            485,
+            394,
+            427
+          ]
+        },
+        "opm": {
+          "latest": 62,
+          "qoqPct": 3.33,
+          "yoyPct": 3.33,
+          "trend5": [
+            60,
+            59,
+            61,
+            60,
+            62
+          ]
+        },
+        "eps": {
+          "latest": 9.11,
+          "qoqPct": 9.76,
+          "yoyPct": 7.18,
+          "trend5": [
+            8.5,
+            7.71,
+            11.28,
+            8.3,
+            9.11
+          ]
+        },
+        "shareholdingQ": {
+          "periods": [
+            "Dec 2025",
+            "Mar 2026",
+            "Jun 2026",
+            "Sep 2026"
+          ],
+          "latestPeriod": "Sep 2026",
+          "promoter": 47.24,
+          "promoterChg": -0.01,
+          "fii": 31.62,
+          "fiiChg": -0.11,
+          "dii": 17.3,
+          "diiChg": -0.08,
+          "public": 3.84,
+          "publicChg": 0.2,
+          "fiiYoY": -1.83,
+          "diiYoY": 1.83,
+          "promoterYoY": -0.01
+        },
+        "shareholdingY": {
+          "periods": [
+            "Mar 2024",
+            "Mar 2025",
+            "Mar 2026",
+            "Sep 2026"
+          ],
+          "latestPeriod": "Sep 2026",
+          "promoter": 47.24,
+          "promoterChg": -0.01,
+          "fii": 31.62,
+          "fiiChg": -1.35,
+          "dii": 17.3,
+          "diiChg": 1.16,
+          "public": 3.84,
+          "publicChg": 0.2,
+          "fiiYoY": 1.24,
+          "diiYoY": -0.75,
+          "promoterYoY": -0.06
+        },
+        "pledgePct": null
+      },
+      "news": [
+        {
+          "title": "Phoenix Mills subsidiary acquires 17.67% in Torrent Urja 15",
+          "source": "Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONjZFYVM4d1ZYNmpIeUZYTWwxSFhoNXNGc2hiVHZlY0d4YktMZ1NjWWdORmRQUkRGcERRNVAtdVBtanpPU2VoTjd6Yy1OOVdQd0VvMmJwLXJhcW1jX2E4OG1rTEk4M0V4LTJMZEpmaVR6UU5uNUVuSkpnZVBvX1NERVpTTVZnSjNxSnIxYUoxdDZTZ2ZQbmpZcmVZN3JTMjRCLWFyVUxzTWQ4SF9TZ21udHpBSnV6Qmp5VTRtY3ZUWmlQcVluMC1SRGVjT1hsTFFKTFE?oc=5",
+          "date": "2026-12-16",
+          "ts": 1797413580000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Realty shares snap 5-day rally amid profit booking; Godrej Properties, Phoenix Mills, Prestige Estates...",
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaWtrZGhhZFgtY2FNSUJVRk5tcEFsc1NUajZVQmFHSGdDMWxwREx3TTdsUS1yWmxpZHNuX1FVZVdSVWo1bnp2S05sZWppZ0hLQlRNVVh3MnJWSmljSkgtamN6Y2dMdUM5TDFFNGZ2dkJPdTJON05wZ3dfYnRfc19uOTFqWHVZeDJaZktpcGEzYzRGZHZseFl6c1ZDSndtREgxamJIOVYzZjdIUllJTXFsYjVPVll2X0EyRVVSOWxqazFsSjRRTTI1RTNCRnc5WkVRQzY0Uml2aDVmbThxOXVvanJ6LUFNSzBWb2ZZRFdyQnY4aDFQdU1YYVJPVVIyTmRDOW01RUJPRE7SAY4CQVVfeXFMTnRWS0k2M1NQeUl5dlg1NVlZanI5Q012cjA0dTVGbnl0ZHktUVMxdS1hZlgyRDN5T2QzeWwyNC1Ld2xoZXA1VEZaclVXbDZ0YnhvMXdETmdqOHNMbHRvQXhnMWZrbVhvbUhnYVRJZmR0aklodGFUTkJiZkx3U0Y0a2dfYmpUX011b1hCdTQteVRHeDE1dzljUDN4ZElvT2wtcVpNVTZUSHV3RWFnZXFFbGtiUEZrQWNFRWxncDFtT2s2WFdjODZsWkhDQy1hRDhOb0pSNFMxY2hMeDJPOVI2SGh1cS1Id2tVbnlLNnA5clVaUnpVeDNZbS1wNDA3emRQbERCZXJSVngyVlE1Q3JB?oc=5",
+          "date": "2026-11-27",
+          "ts": 1795766400000,
+          "sentiment": "positive"
+        },
+        {
+          "title": "Here's Why Phoenix Mills (NSE:PHOENIXLTD) Has Caught The Eye Of Investors",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNS20wMDBINXhpbUNNTkF0TEZJTzJaM1Bfa05RU1FwdlZHLTFKbWtaa3JSUDRIR3RSamtRRUN6VWpkaTFOSkxUN0JzdkY0Yk9rejM5bFdBbVRkbEhWd000Y3h6N3FXa1NxUW80bWZHR1p2ZGlWU1V3V1IzeERaLWtRMVBYQWI1bFd5Z05TT0ppZGFhSjRvdGxGQXVUb1RFblZDTTFBNTh1YTBoSFNBc3pSaVhsTGlXeE44WDU1eHp3ZktTYk1XWXFHcVRZZElEUVEzRW55X2w3RDdNMnpsNml1LXpqakZhY2ZzMkVQbHJxS0I1WURDY1dVemVpUEtNaHYw0gGGAkFVX3lxTFBkTUxIX2JJNVRVcUtzOWFWWTBvWHl5RnNvdjRpc1F5WTJibkpMTmR0YkJmQzVJTDBndU42SE9weDJMdVRncXpUSE0zZFJjMUNyZkVhQXlWdEg4YzU3WFlHZzhoZlVHNjdnM1VKenY3bEk0OFBCT3BKaTZxS1BRbDNMdm5Ncm12b2JENFBIUm4wN1Z4dDJMNzBmeHRsY2hUYkJsc29Mc2YxT3pXMnd2NVZOVTNINDhwMk8yRWlTb3pqLW5rSW1BSnIxTzNFazRUdVI3cWJpSnEyMlVSeUl0WHBNUmtVSkpJRUpxaGlWTlhEdjNsUlFucHlyRkRSU2Q1NnpBTmxLd3c?oc=5",
+          "date": "2026-07-30",
+          "ts": 1785394800000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Phoenix Mills shares fall 6% after Q1 miss; Nomura sees 16% downside",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlJRWEdUeVh5dHg3eDF0VE5uUGlOUGJkcjdxcDJjbHllNFJzUDR5UUwyQ2xYUVN3aGd6TDdBbkE3Nk5ZSWdCelk4UkxJdWk2WlU4d2tNRkFRb19yWkZ2VV9pd0U3V2RGX24wWkExeXlQNDYwNl9pVW9takJqU0k1N0xxZ29lc2JaaXl2QjBmS200WmpLV2NybHVfYVloeERVOVpBSXVuUlYzXy1LeEVzNFdJS3lkTnZDMHlhNjNYczFORDNDRHkwY0VWS1rSAdIBQVVfeXFMTTh2eFBRZ3NGQVV3aVNmU2txTm92WFZ0S3ZnSnY2Z21qVXhVY21KUjREM0cwempkaHdQN2ZqT2RseXh6eGlfQWpUTGFocEhRLU9SYWFJMmdKa0pLYWpFdkltNGJRTUowNjFrQ3B2VzQtaE85T2tNX0xPSW05LWFNMjJYM3BVRHJITDNjQ19Fcy1pcFA0S1JhWjJWRC03WXNZU0pwOGpYSFN4QUpRNnlfMERWS2RNNVBHVG5rUGJiWUZTTXFiMERxMlpfODMza2l0bjl3?oc=5",
+          "date": "2026-07-29",
+          "ts": 1785308400000,
+          "sentiment": "negative"
+        },
+        {
+          "title": "PHOENIXLTD Forecast — Price Target — Prediction for 2027",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uanhLVkhnTU9RQV9sQ1NjR0F6ZjV3UzZ1LVhLblBKZWJoUl9vSkJvV0tmR1BsYjl5Sk10VzZUaWotaFVYb1lFQm5fUkViTFBEWW5ONTRVMUhJRHJGa2Q2MzRUUDhXbklQZW8xYS1kY0pPbWZibnYtZkIwNlpGQQ?oc=5",
+          "date": "2026-06-26",
+          "ts": 1782465439000,
+          "sentiment": "neutral"
+        }
+      ],
+      "newsSentiment": {
+        "pos": 1,
+        "neg": 1,
+        "neu": 3
+      },
+      "links": {
+        "screener": "https://www.screener.in/company/PHOENIXLTD/consolidated/",
+        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=PHOENIXLTD",
+        "trendlynePledge": "https://trendlyne.com/equity/share-holding/PHOENIXLTD/"
       }
     },
     {
@@ -4223,20 +3480,20 @@
       "industry": "Consumer Services",
       "triggerDate": "2026-12-02",
       "triggerClose": 373.6,
-      "latestClose": 410.25,
-      "retPct": 9.81,
+      "latestClose": 401.4,
+      "retPct": 7.44,
       "peakPct": 10.81,
-      "readinessScore": 62.22,
+      "readinessScore": 65.94,
       "delPct": 55.48,
-      "latestDelPct": 68.4,
+      "latestDelPct": 73.27,
       "hasGoldenConfluence": false,
       "annualZone": "Above Ann R3",
       "rrRatio": 0,
       "s3": 370.3,
       "s4": 358.81,
       "r3": 393.29,
-      "rsi": 70.89,
-      "rsVsNifty": 10.11,
+      "rsi": 62.4,
+      "rsVsNifty": 7.43,
       "sectorRank": 3,
       "status": "Hit R3",
       "scope": "monthly",
@@ -4405,41 +3662,41 @@
       }
     },
     {
-      "symbol": "NAUKRI",
-      "companyName": "Info Edge (India) Ltd.",
-      "industry": "Consumer Services",
+      "symbol": "ASTERDM",
+      "companyName": "Aster DM Quality Care Ltd.",
+      "industry": "Healthcare",
       "triggerDate": "2026-12-02",
-      "triggerClose": 1189.5,
-      "latestClose": 1240.4,
-      "retPct": 4.28,
-      "peakPct": 9.83,
-      "readinessScore": 60.65,
-      "delPct": 54.42,
-      "latestDelPct": 68.56,
-      "hasGoldenConfluence": true,
-      "annualZone": "Ann S3–P Zone",
+      "triggerClose": 740.45,
+      "latestClose": 854.55,
+      "retPct": 15.41,
+      "peakPct": 21.72,
+      "readinessScore": 64.67,
+      "delPct": 63.44,
+      "latestDelPct": 51.87,
+      "hasGoldenConfluence": false,
+      "annualZone": "Above Ann R3",
       "rrRatio": 0,
-      "s3": 1183.16,
-      "s4": 1155.22,
-      "r3": 1239.04,
-      "rsi": 51.27,
-      "rsVsNifty": 5.41,
-      "sectorRank": 3,
+      "s3": 728.63,
+      "s4": 692.66,
+      "r3": 800.57,
+      "rsi": 64.78,
+      "rsVsNifty": 13.6,
+      "sectorRank": 2,
       "status": "Hit R3",
       "scope": "monthly",
       "inFoBan": false,
       "deals": [],
       "fundamentals": {
         "basis": "consolidated",
-        "url": "https://www.screener.in/company/NAUKRI/consolidated/",
-        "marketCapCr": 80430,
-        "pe": 48.6,
-        "bookValue": 712,
-        "divYield": 0.68,
-        "roce": 3.45,
-        "roe": 2.45,
-        "high52": 1394,
-        "low52": 908,
+        "url": "https://www.screener.in/company/ASTERDM/consolidated/",
+        "marketCapCr": 76707,
+        "pe": 146,
+        "bookValue": 89.4,
+        "divYield": 0.34,
+        "roce": 11.6,
+        "roe": 11.3,
+        "high52": 901,
+        "low52": 519,
         "latestQuarter": "Sep 2026",
         "quarterLabels": [
           "Sep 2025",
@@ -4449,51 +3706,51 @@
           "Sep 2026"
         ],
         "sales": {
-          "latest": 904,
-          "qoqPct": 2.61,
-          "yoyPct": 12.3,
+          "latest": 2829,
+          "qoqPct": 115.79,
+          "yoyPct": 136.34,
           "trend5": [
-            805,
-            819,
-            869,
-            881,
-            904
+            1197,
+            1186,
+            1182,
+            1311,
+            2829
           ]
         },
         "netProfit": {
-          "latest": 650,
-          "qoqPct": 32.65,
-          "yoyPct": 86.78,
+          "latest": 322,
+          "qoqPct": 1010.34,
+          "yoyPct": 166.12,
           "trend5": [
-            348,
-            317,
-            756,
-            490,
-            650
+            121,
+            59,
+            154,
+            29,
+            322
           ]
         },
         "opm": {
-          "latest": 39,
-          "qoqPct": 0,
-          "yoyPct": 11.43,
+          "latest": 23,
+          "qoqPct": 15,
+          "yoyPct": 15,
           "trend5": [
-            35,
-            36,
-            38,
-            39,
-            39
+            20,
+            17,
+            19,
+            20,
+            23
           ]
         },
         "eps": {
-          "latest": 7.4,
-          "qoqPct": 7.71,
-          "yoyPct": 51.64,
+          "latest": 3.01,
+          "qoqPct": 870.97,
+          "yoyPct": 41.98,
           "trend5": [
-            4.88,
-            4.19,
-            8.73,
-            6.87,
-            7.4
+            2.12,
+            1.01,
+            2.71,
+            0.31,
+            3.01
           ]
         },
         "shareholdingQ": {
@@ -4504,17 +3761,17 @@
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 37.19,
-          "promoterChg": -0.29,
-          "fii": 25.46,
-          "fiiChg": 1.74,
-          "dii": 26.81,
-          "diiChg": -1.02,
-          "public": 10.47,
-          "publicChg": -0.43,
-          "fiiYoY": -4.87,
-          "diiYoY": 5.8,
-          "promoterYoY": -0.4
+          "promoter": 53.78,
+          "promoterChg": 13.39,
+          "fii": 12.26,
+          "fiiChg": 1.73,
+          "dii": 21.66,
+          "diiChg": -5.99,
+          "public": 12.17,
+          "publicChg": -9.24,
+          "fiiYoY": -6.46,
+          "diiYoY": -4.66,
+          "promoterYoY": 13.39
         },
         "shareholdingY": {
           "periods": [
@@ -4524,71 +3781,258 @@
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 37.19,
-          "promoterChg": -0.31,
-          "fii": 25.46,
-          "fiiChg": -2.51,
-          "dii": 26.81,
-          "diiChg": 3.38,
-          "public": 10.47,
-          "publicChg": 0.13,
-          "fiiYoY": -5.95,
-          "diiYoY": 9.45,
-          "promoterYoY": -0.86
+          "promoter": 53.78,
+          "promoterChg": 13.39,
+          "fii": 12.26,
+          "fiiChg": -4.92,
+          "dii": 21.66,
+          "diiChg": -5.91,
+          "public": 12.17,
+          "publicChg": -2.44,
+          "fiiYoY": -26.37,
+          "diiYoY": 12.73,
+          "promoterYoY": 11.9
         },
         "pledgePct": null
       },
       "news": [
         {
-          "title": "Should Income Investors Look At Info Edge (India) Limited (NSE:NAUKRI) Before Its Ex-Dividend?",
-          "source": "Webull",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XTTQ4ZGNXX1VOWVBYM2g0T011WTVad28zY1pFTUlVbEdwaVMxTVVqTnRvcHVVN3Nrc1RseGxtcXZaVG4wRENlbElVX1VxN3RCS3ZvQWt6bzc?oc=5",
-          "date": "2026-11-01",
-          "ts": 1793516400000,
-          "sentiment": "positive"
-        },
-        {
-          "title": "Naukri shares pare early gains after reporting steady growth in Q2 billings growth",
+          "title": "Aster DM Quality Care shares soar 8% as Q2 PAT grows 34% YoY, patient volume surges 12% to 2.2 million",
           "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaFB6VnREbVVVaGpvVDFFNlMteEZJYlRRd3h6ZTZlUnNpbmFkZ0xLVXZGSUVZYXM5TlRldmtoN2Rfc3BTSFZsOU1xc09EWFUzb0hRckZQY3RlQ0s3d0RWenFEVWxyd19tb19JZEJSajQ5TVoxMUc2TEQtQkQ5X00xSWhBNG4wVWUwMHQyel9tTTdkUDE2Tmt6ekdOV3F2MnB5REowTE41dGhjZHdtSl9QQ2pNeDhZQjdMbFpnYUZFOFRfRFMyajAzMkM1ZmktcDc3ZTh1WkF6Zno?oc=5",
-          "date": "2026-10-07",
-          "ts": 1791356400000,
-          "sentiment": "positive"
-        },
-        {
-          "title": "Info Edge surges nearly 7% on upbeat Q1 business update",
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2JiaTlRZWVnbzhjZHRGeUVVY2JvcTRDY2tDRUZ5SmowSDRPSnE5SVQ5NlVkdzkyOC05eFBQOUVVbjFMelRVUnhoNzNtVFlDTnBaVjNvVlRqQkZZaGx0MDIzQUxiVXYtSndFbUhXajI0M2lGLUpiUl9tR1hhaE03YnRybkxmdVJlb3Faek1USzhQLXN3Z01sZmFJZWFIaGxSWjBkUzhnTVFUazdFeFA5RWF5dFkzck1VMDFMTHl30gHDAUFVX3lxTE93TWFiVlBuclJ0eWQ3eUNJSXdmZkk1d3Ixb2xJSlFDbXU0ZnBKYjYxMDlnWWVnVm5meWlyVUdNclFkV0t3a29aYWthcDlXcC1DRzJ1ZHl4NWFFMWNoaDVvX3NFelVJS21wUjlYUFFqdVZBa2lRNnFHUmdUWDNlbnppSUlYVmcydmlWS0p3TzV1NFI4ZDZlX3dRVHd1Z0dINE5LVFZGSGltazMyS2ZJNE94TmVmYmdtVS1PMVVpX2xWM1lERQ?oc=5",
-          "date": "2026-07-07",
-          "ts": 1783407600000,
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLW1ENmF1cGV6SENvcXhBc3BjRTFYUU1ERGI4Q1FfUTZFUkJ2WmJYQm5zY0Vnc0RMUkVFcGV3cGt6SFRDakJOWDZmdXFkLVB3UlRPMkpHT2pXMUVNRXJoMDBrUUZHc2cyUVNTbEJ3cm1HOVpYYXJZTzVYUkV1N0tTbTZmY3BNdmRQSGNMMU9hSlNKcDF4UDRzTW9UandSNmJzUjhuRE90aEtqZmdGcHlxVUFLcDVLWUFlS3VMNUZ6Ym1DdXRZMndmbEZndmlib095RWV1bUUwSHBLajVJa1VGYTA3S1djamJJNExPb0lEZw?oc=5",
+          "date": "2026-11-08",
+          "ts": 1794124800000,
           "sentiment": "neutral"
         },
         {
-          "title": "NAUKRI Forecast — Price Target — Prediction for 2027",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UQ2trZnlhN05rT28zWnJybUtIc3IzZ1YyUlY1Q0ROMzFfdU1UWm9CX1Qta1hvRnRrZlBFcWdwQllXUE5XUm9UYWJ1Y3dIRk5xRnQ3NGhCQXdsY3ExNDNsWkV0NDZnYzdqYldhWG5YaG91bEdlV1VEbA?oc=5",
-          "date": "2026-06-25",
-          "ts": 1782408779000,
+          "title": "Aster DM Quality Care Share Price Tanks Nearly 4% In Trade. Here's Why",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjRMNFE0enhIcS1uTUprSXhCLVR3bUNTbDREcHI0RXdkQlRhOXAtWEs0M3p2dXFYOU9FbFVnaUFfUHlrVUpPUVFmcG54cVd3WTNrWm16eW1MOTFIeUVSb09yQndUbXVhd2ZZQ3NRWHhzYjdIU3Y1ckpqeEZwdWp3ZUxPZE11RkdzUG9YclZuS1JmUWJBdll0OW9XZ0Z2S2pZOElISzhBRXB0cmhtdTJwTdIBuAFBVV95cUxPR051NEtCSGd2TWVWd1BTOEh2VE9IeGhxWWxva0RyOG14Tjg3amNNaV9zQnpULVVvRGxmRnJGZFpiWDFOYWVCUVJmT3ptUTZvYU1sbEdkVVVpQ1ZKSy1jYWJsbWo2Y2RoWVd2emJmYUUyeEhaVTctY3JsczZZdWdLWjNGRnRWRXpCaXdrOWNwMkdiRVQ4R2JqdVFlbFhidV80cmZOZXdCQ2dOZmtWSGRxeU5QUTFWclBu?oc=5",
+          "date": "2026-08-20",
+          "ts": 1787209200000,
           "sentiment": "neutral"
         },
         {
-          "title": "NAUKRI Option Chain: Live NSE Option Chain Data, OI & Price",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFg1TXdEQzFJeUNOX3RQX1J2ZnQxTWV0ejh0NVllMWJUV0ptWm8tTk9NR1pGQ3NmZjRPamZqME96NF9SZFozOUVjNXhYMG1qQmYzOFE0TnZKVUIwOEhqSVU4ZjhyVGdFc24yQ1Y1NWw1aGEyU2tZei0zSEF5TkRnblFtOTItMmI4eDRQcm1SWUFXMEE?oc=5",
-          "date": "2026-04-26",
-          "ts": 1777167640000,
+          "title": "ASTER DM QUALITY CARE SHARE PRICE",
+          "source": "ICICI Direct",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aUm91Z1FEd1FJT1JqQlZUSXZMdFFmbzZRakNRRXlxNUZNa0hTNzc1X0M1RVlDWmN5XzgzbW82TnhjUk1lQkhsSFl1b0FONmlnU3Z0M25qcXU0eWZBVUhOTHl0UzUycy1RRXg2eGFua2pfcURyYkdvbFNrbmg?oc=5",
+          "date": "2026-07-31",
+          "ts": 1785522975000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Aster DM Quality Care Ltd. Share Price Live Today",
+          "source": "CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3VIdUNkS3VQNTVKS2V4Vzl3YlB2N09HVENrRHpwelpfSW94Um5vR2JPRnI5RnJ1R0VyN2JBekpZekxyamZaZWhHNWRUbTNLM2dDY196dEFidGRpeFVibVFvNUQ2QnFDQU84Yzd6dTNwQm9EUUhvcGIzTFpWOTFORTBzbDdPdnps?oc=5",
+          "date": "2026-07-30",
+          "ts": 1785414415000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "ASTERDM Share Price Today - Aster DM Quality Care on NSE/BSE",
+          "source": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FQkprQlhjZUVUNGF2WE41UXNveGFDUmpXcGV0ekk5cHNnbnZHUW5DSzdiTkg4dlFZU2xXQXVVLWRsY3dHT2djWDllWGRrb2JoRElKTzlpZzA5YzJMcmR0cktUVQ?oc=5",
+          "date": "2026-07-28",
+          "ts": 1785221236000,
           "sentiment": "neutral"
         }
       ],
       "newsSentiment": {
-        "pos": 2,
+        "pos": 0,
         "neg": 0,
-        "neu": 3
+        "neu": 5
       },
       "links": {
-        "screener": "https://www.screener.in/company/NAUKRI/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=NAUKRI",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/NAUKRI/"
+        "screener": "https://www.screener.in/company/ASTERDM/consolidated/",
+        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=ASTERDM",
+        "trendlynePledge": "https://trendlyne.com/equity/share-holding/ASTERDM/"
+      }
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "companyName": "Ajanta Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "triggerDate": "2026-12-02",
+      "triggerClose": 3329.6,
+      "latestClose": 3330.8,
+      "retPct": 0.04,
+      "peakPct": 2.56,
+      "readinessScore": 56.72,
+      "delPct": 58.19,
+      "latestDelPct": 55.04,
+      "hasGoldenConfluence": false,
+      "annualZone": "Above Ann R3",
+      "rrRatio": 1.56,
+      "s3": 3319.84,
+      "s4": 3255.38,
+      "r3": 3448.76,
+      "rsi": 50.03,
+      "rsVsNifty": -0.13,
+      "sectorRank": 2,
+      "status": "Holding S3",
+      "scope": "monthly",
+      "inFoBan": false,
+      "deals": [],
+      "fundamentals": {
+        "basis": "consolidated",
+        "url": "https://www.screener.in/company/AJANTPHARM/consolidated/",
+        "marketCapCr": 41621,
+        "pe": 33,
+        "bookValue": 389,
+        "divYield": 0.96,
+        "roce": 34.5,
+        "roe": 27.1,
+        "high52": 3797,
+        "low52": 2622,
+        "latestQuarter": "Sep 2026",
+        "quarterLabels": [
+          "Sep 2025",
+          "Dec 2025",
+          "Mar 2026",
+          "Jun 2026",
+          "Sep 2026"
+        ],
+        "sales": {
+          "latest": 1794,
+          "qoqPct": 10.33,
+          "yoyPct": 32.5,
+          "trend5": [
+            1354,
+            1375,
+            1422,
+            1626,
+            1794
+          ]
+        },
+        "netProfit": {
+          "latest": 388,
+          "qoqPct": 16.17,
+          "yoyPct": 49.23,
+          "trend5": [
+            260,
+            274,
+            267,
+            334,
+            388
+          ]
+        },
+        "opm": {
+          "latest": 31,
+          "qoqPct": 19.23,
+          "yoyPct": 29.17,
+          "trend5": [
+            24,
+            28,
+            23,
+            26,
+            31
+          ]
+        },
+        "eps": {
+          "latest": 31.06,
+          "qoqPct": 16.11,
+          "yoyPct": 49.11,
+          "trend5": [
+            20.83,
+            21.91,
+            21.35,
+            26.75,
+            31.06
+          ]
+        },
+        "shareholdingQ": {
+          "periods": [
+            "Dec 2025",
+            "Mar 2026",
+            "Jun 2026",
+            "Sep 2026"
+          ],
+          "latestPeriod": "Sep 2026",
+          "promoter": 63.47,
+          "promoterChg": -0.02,
+          "fii": 7.62,
+          "fiiChg": -0.06,
+          "dii": 21.94,
+          "diiChg": 0.14,
+          "public": 6.96,
+          "publicChg": -0.07,
+          "fiiYoY": -0.91,
+          "diiYoY": 4.04,
+          "promoterYoY": -2.78
+        },
+        "shareholdingY": {
+          "periods": [
+            "Mar 2024",
+            "Mar 2025",
+            "Mar 2026",
+            "Sep 2026"
+          ],
+          "latestPeriod": "Sep 2026",
+          "promoter": 63.47,
+          "promoterChg": -2.78,
+          "fii": 7.62,
+          "fiiChg": -0.64,
+          "dii": 21.94,
+          "diiChg": 3.58,
+          "public": 6.96,
+          "publicChg": -0.18,
+          "fiiYoY": -2.38,
+          "diiYoY": 6.42,
+          "promoterYoY": -2.64
+        },
+        "pledgePct": null
+      },
+      "news": [
+        {
+          "title": "Ajanta Pharma (NSEI:AJANTPHARM) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNm15WEcwVnp5d0tCZTRIc3FYandmVVNqckpJOW1FcmE5NjdhOUlqSUppUTA5d3V0aG1qdWJPSGk0UndGWU01UER1Y2lPR0hZdG14dkhkelNtQlExWi13ZnpIbDR5ZXdxc1J1YjlEOEFFUGZwcXc0aXlOOTRuc1dhM0NHM01mTkdYazVORU5JaHBxZHFQTVVUS2EwZnk2X0E?oc=5",
+          "date": "2026-11-02",
+          "ts": 1793606400000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "AJANTPHARM Forecast — Price Target — Prediction for 2027",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91S3Bpb1hmTkQxcEt3Nm1BWmliNnJxSUFZTHBVamlZVHJZazd5TnBQVkxJZm1vS1RqTGtUTzIyTVhiaWpBR2tBRXpiOXJWOGIxX1NITWJLQlFTSkhDekQ4OGhmNThEWGNGaWtHN0ZOSS1kYUlaamM5emlneVVUZw?oc=5",
+          "date": "2026-06-27",
+          "ts": 1782527398000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "We Think That There Are Some Issues For Ajanta Pharma (NSE:AJANTPHARM) Beyond Its Promising Earnings",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSFNhVEduSklmSG5lcElyQ3IxMVphODdTMlpsVVpvdndwa3k4VEhjYUtVa1RqeUl0T0NWTXdnelVIVUYxQU9fVmtfMld0Q1lCUEVObFBhaFhxc0lBRzduYzNVX0dOb3Z5NjBvZV8zUWFCQ2pyTDk0NUFRRUFmbm5DTC1wYlVXOXdjaGNtM0RKbDlZUXQ1b3ZVYmg3RnZ0aFBYY1BqWm5BZGVHMUNIS1VhejRETktnbjN1ZWd6VFpFc1FrWWdjSTZiTkRTOXV2ZEl6dFFxcWZWenFFTEd6czJoUV9JTndhZkZ5Z3JMMHNR0gHzAUFVX3lxTE9pNzZ2aVJzb0RhQ1hVSWs3TzllV3JNZzFOTTFSeWdfUXRRdi1tRWdYLTJvV2pmY2dtbDljOTFKS2FEazRtSktpQmRIVWZzbXk5cmltNUdrSFV0b2cxTEpCcUo1M2U1VjBleTlHcDI5blNTM250dHRfZDRzTkhFVEdFR0RRVEs4VzRQelhoSTJGSE9fZmhEbzg1ckFzSnprVUhpTzlsSnl5TjdyYzhPd0ZPekNzWXVNUVdYNE8tRlo5YWo4aTNRUVEzYVRXS2lKblN1UGpsNEdRT3lDVW1YZVZweHhDaHhnRWxkdFVzaVlTbkUybw?oc=5",
+          "date": "2026-05-13",
+          "ts": 1778655600000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Ajanta Pharma Ltd. Share Price Today | Ajanta Pharma Live NSE/BSE",
+          "source": "Value Research",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoX2NzZTdvcmlXTGlWOF8xSGlwLUJwa0xtWHE1cDhyRFJEa1B3UDhNanZFT1NkMTVVZVVHamU0cmZIemVYU1VoaVpEaFZpSG0xRF9uVmZtanFsa1R4Wm80bG1tRmstSlpRajFJMVlCU2laQnlOakE?oc=5",
+          "date": "2022-03-25",
+          "ts": 1648203838000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Ajanta Pharma Share Price - Live NSE: AJANTPHARM Stock Price & Chart",
+          "source": "Upstox",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56NW8wenZueXNiOWhpb28wWGI0RzlWd0xDeDd5ZlpMV1ZTNEtnSUxQcnNYVk9aMERrZDk2REY5dkRPLUFFYmVxdUR5Y0ZHVjR1QUM4Y3YtT3NWOWR2QklxUUdIT25ycGtncnBOSA?oc=5",
+          "date": "2021-10-22",
+          "ts": 1634911823000,
+          "sentiment": "neutral"
+        }
+      ],
+      "newsSentiment": {
+        "pos": 0,
+        "neg": 0,
+        "neu": 5
+      },
+      "links": {
+        "screener": "https://www.screener.in/company/AJANTPHARM/consolidated/",
+        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=AJANTPHARM",
+        "trendlynePledge": "https://trendlyne.com/equity/share-holding/AJANTPHARM/"
       }
     },
     {
@@ -4597,21 +4041,21 @@
       "industry": "Healthcare",
       "triggerDate": "2026-12-01",
       "triggerClose": 2519.3,
-      "latestClose": 2719.7,
-      "retPct": 7.95,
+      "latestClose": 2690.6,
+      "retPct": 6.8,
       "peakPct": 12.97,
       "readinessScore": 63.55,
       "delPct": 45.63,
-      "latestDelPct": 57.97,
+      "latestDelPct": 44.48,
       "hasGoldenConfluence": false,
       "annualZone": "Above Ann R3",
       "rrRatio": 0,
       "s3": 2468.18,
       "s4": 2362.66,
       "r3": 2679.22,
-      "rsi": 60.52,
-      "rsVsNifty": 15.12,
-      "sectorRank": 1,
+      "rsi": 58.15,
+      "rsVsNifty": 14.69,
+      "sectorRank": 2,
       "status": "Hit R3",
       "scope": "monthly",
       "inFoBan": false,

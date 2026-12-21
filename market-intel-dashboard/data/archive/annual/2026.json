@@ -2,7 +2,7 @@
   "year": "2026",
   "label": "CY 2026",
   "dataAsOf": "2026-12-21",
-  "generatedAt": "2026-12-21T18:32:17.713Z",
+  "generatedAt": "2026-12-21T18:39:58.171Z",
   "macro": [
     {
       "group": "indices",
@@ -31,10 +31,10 @@
       "name": "S&P 500",
       "ticker": "^GSPC",
       "unit": "pts",
-      "level": 7334.05,
+      "level": 7336.55,
       "dayChgPct": null,
-      "momPct": 0.45,
-      "yoyPct": 5.69,
+      "momPct": 0.48,
+      "yoyPct": 5.73,
       "asOf": "2026-12-22"
     },
     {
@@ -42,10 +42,10 @@
       "name": "Nasdaq",
       "ticker": "^IXIC",
       "unit": "pts",
-      "level": 24955.85,
+      "level": 24963.5,
       "dayChgPct": null,
-      "momPct": 0.27,
-      "yoyPct": 6.37,
+      "momPct": 0.3,
+      "yoyPct": 6.4,
       "asOf": "2026-12-22"
     },
     {
@@ -53,10 +53,10 @@
       "name": "Dow Jones",
       "ticker": "^DJI",
       "unit": "pts",
-      "level": 49708.75,
+      "level": 49725.91,
       "dayChgPct": null,
-      "momPct": 0.27,
-      "yoyPct": 1.67,
+      "momPct": 0.31,
+      "yoyPct": 1.7,
       "asOf": "2026-12-22"
     },
     {
@@ -108,10 +108,10 @@
       "name": "Brent Crude",
       "ticker": "BZ=F",
       "unit": "USD/bbl",
-      "level": 88.16,
+      "level": 88.26,
       "dayChgPct": null,
-      "momPct": -2.07,
-      "yoyPct": 35.48,
+      "momPct": -1.96,
+      "yoyPct": 35.64,
       "asOf": "2026-12-21"
     },
     {
@@ -119,10 +119,10 @@
       "name": "WTI Crude",
       "ticker": "CL=F",
       "unit": "USD/bbl",
-      "level": 81.29,
+      "level": 81.42,
       "dayChgPct": null,
-      "momPct": 0.05,
-      "yoyPct": 33.31,
+      "momPct": 0.21,
+      "yoyPct": 33.52,
       "asOf": "2026-12-21"
     },
     {
@@ -130,10 +130,10 @@
       "name": "Gold",
       "ticker": "GC=F",
       "unit": "USD/oz",
-      "level": 3633.1,
+      "level": 3636,
       "dayChgPct": null,
-      "momPct": -1.22,
-      "yoyPct": -9.09,
+      "momPct": -1.14,
+      "yoyPct": -9.02,
       "asOf": "2026-12-21"
     },
     {
@@ -143,8 +143,8 @@
       "unit": "USD/oz",
       "level": 42.27,
       "dayChgPct": null,
-      "momPct": -1.13,
-      "yoyPct": -11.94,
+      "momPct": -1.11,
+      "yoyPct": -11.93,
       "asOf": "2026-12-21"
     },
     {
@@ -154,8 +154,8 @@
       "unit": "USD/lb",
       "level": 5.49,
       "dayChgPct": null,
-      "momPct": 1.95,
-      "yoyPct": 8.34,
+      "momPct": 1.99,
+      "yoyPct": 8.38,
       "asOf": "2026-12-21"
     },
     {
@@ -165,8 +165,8 @@
       "unit": "USD/mmBtu",
       "level": 3.5,
       "dayChgPct": null,
-      "momPct": -1.85,
-      "yoyPct": -15.01,
+      "momPct": -1.93,
+      "yoyPct": -15.08,
       "asOf": "2026-12-21"
     },
     {
@@ -185,10 +185,10 @@
       "name": "DXY Dollar Index",
       "ticker": "DX-Y.NYB",
       "unit": "pts",
-      "level": 106.2,
+      "level": 106.18,
       "dayChgPct": null,
-      "momPct": -0.08,
-      "yoyPct": 9.5,
+      "momPct": -0.1,
+      "yoyPct": 9.47,
       "asOf": "2026-12-21"
     },
     {
@@ -196,10 +196,10 @@
       "name": "US 10Y Yield",
       "ticker": "^TNX",
       "unit": "%",
-      "level": 5.02,
+      "level": 5.01,
       "dayChgPct": null,
-      "momPct": 0.78,
-      "yoyPct": 18.32,
+      "momPct": 0.68,
+      "yoyPct": 18.2,
       "asOf": "2026-12-21"
     },
     {
@@ -215,230 +215,230 @@
     }
   ],
   "nse": {
-    "indexDate": "2026-12-18",
+    "indexDate": "2026-12-21",
     "indices": [
       {
         "name": "Nifty 50",
-        "date": "18-12-2026",
-        "close": 25728.55,
-        "changePct": 0.27,
-        "turnoverCr": 46592.29,
-        "pe": 20.96,
-        "pb": 3.16,
-        "divYield": 1.33
+        "date": "21-12-2026",
+        "close": 25562.55,
+        "changePct": -0.65,
+        "turnoverCr": 41159.92,
+        "pe": 20.82,
+        "pb": 3.14,
+        "divYield": 1.34
       },
       {
         "name": "Nifty Next 50",
-        "date": "18-12-2026",
-        "close": 73045.45,
-        "changePct": 0.35,
-        "turnoverCr": 15488.53,
-        "pe": 17.7,
-        "pb": 3.51,
-        "divYield": 1.28
+        "date": "21-12-2026",
+        "close": 72284.4,
+        "changePct": -1.04,
+        "turnoverCr": 12038.12,
+        "pe": 17.52,
+        "pb": 3.47,
+        "divYield": 1.29
       },
       {
         "name": "Nifty 100",
-        "date": "18-12-2026",
-        "close": 26591.15,
-        "changePct": 0.28,
-        "turnoverCr": 62080.82,
-        "pe": 20.3,
-        "pb": 3.21,
-        "divYield": 1.32
+        "date": "21-12-2026",
+        "close": 26400.9,
+        "changePct": -0.72,
+        "turnoverCr": 53198.04,
+        "pe": 20.15,
+        "pb": 3.19,
+        "divYield": 1.33
       },
       {
         "name": "Nifty 500",
-        "date": "18-12-2026",
-        "close": 24122.05,
-        "changePct": 0.38,
-        "turnoverCr": 118744.99,
-        "pe": 22.53,
-        "pb": 3.38,
-        "divYield": 1.17
+        "date": "21-12-2026",
+        "close": 23916.5,
+        "changePct": -0.85,
+        "turnoverCr": 98265.78,
+        "pe": 22.34,
+        "pb": 3.35,
+        "divYield": 1.18
       },
       {
         "name": "NIFTY Midcap 100",
-        "date": "18-12-2026",
-        "close": 62459.7,
-        "changePct": 0.57,
-        "turnoverCr": 30140.15,
-        "pe": 28.05,
-        "pb": 3.98,
-        "divYield": 0.87
+        "date": "21-12-2026",
+        "close": 61653.45,
+        "changePct": -1.29,
+        "turnoverCr": 19523.99,
+        "pe": 27.69,
+        "pb": 3.93,
+        "divYield": 0.88
       },
       {
         "name": "NIFTY Smallcap 100",
-        "date": "18-12-2026",
-        "close": 20004.2,
-        "changePct": 0.83,
-        "turnoverCr": 13451.05,
-        "pe": 35.65,
-        "pb": 3.9,
+        "date": "21-12-2026",
+        "close": 19822.5,
+        "changePct": -0.91,
+        "turnoverCr": 16011.9,
+        "pe": 35.33,
+        "pb": 3.86,
         "divYield": 0.61
       },
       {
         "name": "Nifty Auto",
-        "date": "18-12-2026",
-        "close": 28396.55,
-        "changePct": -0.14,
-        "turnoverCr": 4589.63,
-        "pe": 31,
-        "pb": 4.44,
+        "date": "21-12-2026",
+        "close": 28242.4,
+        "changePct": -0.54,
+        "turnoverCr": 3624.99,
+        "pe": 30.83,
+        "pb": 4.41,
         "divYield": 1.03
       },
       {
         "name": "Nifty Bank",
-        "date": "18-12-2026",
-        "close": 63909.6,
-        "changePct": 0.52,
-        "turnoverCr": 10506.01,
-        "pe": 14.13,
-        "pb": 1.92,
-        "divYield": 0.98
+        "date": "21-12-2026",
+        "close": 62906.95,
+        "changePct": -1.57,
+        "turnoverCr": 7722.7,
+        "pe": 13.9,
+        "pb": 1.89,
+        "divYield": 1
       },
       {
         "name": "Nifty Energy",
-        "date": "18-12-2026",
-        "close": 36566.4,
-        "changePct": 0.31,
-        "turnoverCr": 7845.67,
-        "pe": 13.12,
-        "pb": 2,
-        "divYield": 2.4
+        "date": "21-12-2026",
+        "close": 36309.1,
+        "changePct": -0.7,
+        "turnoverCr": 5854.18,
+        "pe": 13.03,
+        "pb": 1.99,
+        "divYield": 2.41
       },
       {
         "name": "Nifty FMCG",
-        "date": "18-12-2026",
-        "close": 49103.9,
-        "changePct": 0.45,
-        "turnoverCr": 3527,
-        "pe": 34.48,
-        "pb": 8.15,
-        "divYield": 2.35
+        "date": "21-12-2026",
+        "close": 48556.65,
+        "changePct": -1.11,
+        "turnoverCr": 2358.29,
+        "pe": 34.1,
+        "pb": 8.06,
+        "divYield": 2.38
       },
       {
         "name": "Nifty IT",
-        "date": "18-12-2026",
-        "close": 32692.7,
-        "changePct": 1.35,
-        "turnoverCr": 4854.08,
-        "pe": 19.95,
-        "pb": 5.71,
+        "date": "21-12-2026",
+        "close": 32741.8,
+        "changePct": 0.15,
+        "turnoverCr": 2829.91,
+        "pe": 19.98,
+        "pb": 5.72,
         "divYield": 3.51
       },
       {
         "name": "Nifty Metal",
-        "date": "18-12-2026",
-        "close": 11638.2,
-        "changePct": 0.41,
-        "turnoverCr": 7729.84,
-        "pe": 13.77,
-        "pb": 2.47,
-        "divYield": 1.56
+        "date": "21-12-2026",
+        "close": 11450.3,
+        "changePct": -1.61,
+        "turnoverCr": 19593.49,
+        "pe": 13.55,
+        "pb": 2.43,
+        "divYield": 1.59
       },
       {
         "name": "Nifty Pharma",
-        "date": "18-12-2026",
-        "close": 31693.9,
-        "changePct": 1.48,
-        "turnoverCr": 7132.7,
-        "pe": 50.98,
-        "pb": 5.97,
-        "divYield": 0.48
+        "date": "21-12-2026",
+        "close": 31227.5,
+        "changePct": -1.47,
+        "turnoverCr": 4998.98,
+        "pe": 50.23,
+        "pb": 5.88,
+        "divYield": 0.49
       },
       {
         "name": "Nifty Realty",
-        "date": "18-12-2026",
-        "close": 929.7,
-        "changePct": -1.83,
-        "turnoverCr": 1544.09,
-        "pe": 39.06,
+        "date": "21-12-2026",
+        "close": 929.05,
+        "changePct": -0.07,
+        "turnoverCr": 821.28,
+        "pe": 39.03,
         "pb": 4.06,
         "divYield": 0.45
       },
       {
         "name": "India VIX",
-        "date": "18-12-2026",
-        "close": 13.39,
-        "changePct": -5.44,
+        "date": "21-12-2026",
+        "close": 13.62,
+        "changePct": 1.66,
         "turnoverCr": null,
         "pe": null,
         "pb": null,
         "divYield": null
       }
     ],
-    "oiDate": "2026-12-18",
+    "oiDate": "2026-12-21",
     "participantOI": [
       {
         "type": "Client",
-        "futIdxLong": 171363,
-        "futIdxShort": 72725,
-        "futIdxNet": 98638,
-        "futIdxLongPct": 70.21,
-        "futStkLong": 3363476,
-        "futStkShort": 295019,
-        "futStkNet": 3068457,
-        "optIdxCallNet": -15363,
-        "optIdxPutNet": -417083,
-        "totalLong": 14112319,
-        "totalShort": 10139305
+        "futIdxLong": 183229,
+        "futIdxShort": 71151,
+        "futIdxNet": 112078,
+        "futIdxLongPct": 72.03,
+        "futStkLong": 3416299,
+        "futStkShort": 294819,
+        "futStkNet": 3121480,
+        "optIdxCallNet": 278174,
+        "optIdxPutNet": -499408,
+        "totalLong": 15521218,
+        "totalShort": 11194202
       },
       {
         "type": "DII",
-        "futIdxLong": 45936,
-        "futIdxShort": 28938,
-        "futIdxNet": 16998,
-        "futIdxLongPct": 61.35,
-        "futStkLong": 371840,
-        "futStkShort": 4485671,
-        "futStkNet": -4113831,
-        "optIdxCallNet": 6069,
-        "optIdxPutNet": 51597,
-        "totalLong": 562960,
-        "totalShort": 5092100
+        "futIdxLong": 42095,
+        "futIdxShort": 28926,
+        "futIdxNet": 13169,
+        "futIdxLongPct": 59.27,
+        "futStkLong": 371554,
+        "futStkShort": 4514869,
+        "futStkNet": -4143315,
+        "optIdxCallNet": 6511,
+        "optIdxPutNet": 50160,
+        "totalLong": 555070,
+        "totalShort": 5121111
       },
       {
         "type": "FII",
-        "futIdxLong": 46339,
-        "futIdxShort": 141284,
-        "futIdxNet": -94945,
-        "futIdxLongPct": 24.7,
-        "futStkLong": 3490070,
-        "futStkShort": 2767288,
-        "futStkNet": 722782,
-        "optIdxCallNet": -126040,
-        "optIdxPutNet": 216199,
-        "totalLong": 5671458,
-        "totalShort": 5052179
+        "futIdxLong": 45190,
+        "futIdxShort": 145279,
+        "futIdxNet": -100089,
+        "futIdxLongPct": 23.73,
+        "futStkLong": 3483973,
+        "futStkShort": 2781522,
+        "futStkNet": 702451,
+        "optIdxCallNet": -222334,
+        "optIdxPutNet": 293966,
+        "totalLong": 5849459,
+        "totalShort": 5305948
       },
       {
         "type": "Pro",
-        "futIdxLong": 25916,
-        "futIdxShort": 46607,
-        "futIdxNet": -20691,
-        "futIdxLongPct": 35.73,
-        "futStkLong": 832655,
-        "futStkShort": 510063,
-        "futStkNet": 322592,
-        "optIdxCallNet": 135335,
-        "optIdxPutNet": 149287,
-        "totalLong": 5332356,
-        "totalShort": 5395509
+        "futIdxLong": 27227,
+        "futIdxShort": 52385,
+        "futIdxNet": -25158,
+        "futIdxLongPct": 34.2,
+        "futStkLong": 851727,
+        "futStkShort": 532343,
+        "futStkNet": 319384,
+        "optIdxCallNet": -62351,
+        "optIdxPutNet": 155282,
+        "totalLong": 5639949,
+        "totalShort": 5944435
       },
       {
         "type": "TOTAL",
-        "futIdxLong": 289554,
-        "futIdxShort": 289554,
+        "futIdxLong": 297741,
+        "futIdxShort": 297741,
         "futIdxNet": 0,
         "futIdxLongPct": 50,
-        "futStkLong": 8058041,
-        "futStkShort": 8058041,
+        "futStkLong": 8123553,
+        "futStkShort": 8123553,
         "futStkNet": 0,
         "optIdxCallNet": 0,
         "optIdxPutNet": 0,
-        "totalLong": 25679093,
-        "totalShort": 25679093
+        "totalLong": 27565696,
+        "totalShort": 27565696
       }
     ],
     "foBanDate": "22-DEC-2026",
@@ -2293,11 +2293,52 @@
         },
         "pledgePct": null
       },
-      "news": [],
+      "news": [
+        {
+          "title": "ZYDUSLIFE Share Price Today - Zydus Life Science on NSE/BSE",
+          "source": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NOXN1OEJYUDFTdWRXV050b25lcnEtZEhhZ2Nzc1VTcnpBYWZwLWQtWEMxSXE2T00zQzVGSEwwbnZMZUlvU0s3dEhGc2J1VUVONGZ5Zk1fZldFOEhRdVE?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797572689000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Zydus Lifesciences - NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month",
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOR0NjcUZfb2lOVndsaG9PN0tLZkkyZGwxd0d1dldrTm5ZMnpEd3piaVNOU3hFaVZ4azNlYlZrVjQ2YUpXN3J1YjhwQmt0aDZQYTd0QkwzNGYzcEFFdVdNRzNtazRPV01DZmd1aFlUWkhrUkRRRFE5Szg4aTZOV0FpQ0dPODFHRGZrbjZSWXVEbEtLeVl6aUtaWHZIRlc1ZUtMaWt0MGEtWE9yenBqbEpmek15QmlXb3N6cFVOSDlMYWZWbzRIZlR6MjFsMm9PTVljVFJ6czdvVkQ4bVR6djNhMkZ4U2kwaGJQVXNnMUpwNkpiN1NPYl9R?oc=5",
+          "date": "2026-12-17",
+          "ts": 1797508809000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Zydus Lifesciences shares rally over 8% to hit 52-week high on Health Canada nod for Keytruda biosimilar r",
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPamxhMGVxa2dCUlNIWkw0eHI4OXlTd1Nwb2lwUVppQTdvZ2FYTXdjQUotT3BIczhENlJ6cnotLVJFSHVZbDgtLVlJcVZaZGE4UnJlckFXMnZrS1RpWGhyX0ZsbGRyLU5yR3g0UW8wem9tTExQWEFXUS1pcjZyczM2X25OZm9HUzlmUzZlcjc2UlhjRFNKZkZDMFBzbkJRSEQ4bUdkYTFaS0huSUZkaHVHenRfZ3F3a19HSFk1Skx6UGxvdjI1WkZ2ajFkY09IT3htVl9lVGEzYm1IVzBkbGJGb2MwVlRFYjBLcGhacnR1UTdDZmVzeWZRaDRyTm5yZGlqSTVSUFJBSzg5OTJuMEU0QmNn0gGXAkFVX3lxTE10SDd3eEg0TXNhQ3J5N1dITnF3WU5ObDRaN1ktOVBnMERxZ1RKNjdTc3ZSbDVFa3M4ZXcyNEw0VDFLb0g5V0VEYXZwVTVZUldQdFk4ZG1aeWY0YldoRzdYMUQwOEpyTXNDYTM5cVoyS3lHYi1qQzk0empxdU5DZDBJMEpaTHg5YnVLNXJFLXdsanBZb1lWcmV2cHZwRmFWd0dOQTJxcFczazB6MXlTTEVPRzZNek1RQmVOVDNqZks5MEtIU3lqWHQyQ0x4aGxSLXFKWmFpZDd4eHJqT2dNa2lZOXVKT0JmNUs0NUlSdHI0TGpySzl0UjBkSEJWRlNMRGVmYkFrVGNtWFB3QkFxbDIwWkU2NU00Zw?oc=5",
+          "date": "2026-12-17",
+          "ts": 1797499676000,
+          "sentiment": "positive"
+        },
+        {
+          "title": "Stocks to Watch Today: Mphasis, SAIL, Zydus Lifesciences, Encube Ethicals, NTPC Green Energy, Coal India,...",
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObl9ZWjUtam1mbkdqaDhLZ0ZIV0w0ejl5eHU3Y3dQUzM2X0htOG9IZ3lsTlVDMzl2ZVBuaFBGa0ZtUTNxRzEydVFkTnQ4VzBHVlJlbWVOcmJmeG5Md2dCM1BwNHRpWUI3UGc1UmF1cC05aUtfVVg5U3M0ZHBYdWZGVHhieEJRLVBMalV5VG9QTUdWNDdrVjJXclptMGtwUmw0MTdwc0tjLXF5U0Zaa250SVJIOHcyLTc4NkNTMG5XY3RoaVQ3N055NFQzTXlJMTRiMEhMMXlhSnZwNWVObEF6SzBhbll3dV9QdnA5SU1xRWdTLTF4c0JoZVJqWEUtOWc4SW1rNjBJUk1LRERmN0JJeXBRZ2ptUWdSWGU2VTVrYVdLOWwwZEVaUHNrVVd1eUwxWmZvTjQ2YWJUZXdZ0gHCAkFVX3lxTE9JdGZRRVJJWk9ZdG9seERqTkZHTUMza0FDUmxReG83Z2hIV2RvMVp2eGNScHB5Z09ZVm01N0xMSkVGWTBOczM3Y1FaZVBxUG01WWpac2NTMXZmNm1ZZ01oQ294R2xIVHd2M3puMjZjal96b291NnBDU2dHWUNCTjZwSDJkV2xSNUJVdmpLMlNiaWVBbmc4MlBPSEh2VFlyQlp0QnZVRlhtc0s4SDJrS2FPZ0stYzBkR1dSSmlPVy1aQWdBU2xIcnRUdDNoTDhhZnFnbm5ucWlfNjk3RlIxZ0NXcWo2TlBRNWlueGRxbjYtTWhuM0o1R1NDMzhEbjJKSlVoalctSlA2cWhyTlFfajFPeVZ3dkRpTzF4Vnp2c0RtdnhSNmdNVmdjalVQMnoyNW9BZF9BZHM2UHppQ0NzeU55c0E?oc=5",
+          "date": "2026-12-10",
+          "ts": 1796889600000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Zydus Lifesciences gains 2%, hits 52-week high in weak market; here's why",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUkdrb0d3cUM4NVZZdDFGanAxVHVfSUJCcGJZRHBRNkZ2V0ZLcnpkZHZuZE5pR0ZLZkZ5N0ppRmd5VmJEZHZiTVJPMVRqb2dUakRHLUszelBJTkl1azdzTkZXbXQzLW8ycHRpaWROdV9vb21qWGE2OFpuaFIxY2lIcFFpVklSdnVXeERwN2RNMjRtZnNpRjhxVFdUZ0NqRkMxSFZyYm5lUEVXNnh1aDNLN0dxaXdxLVN3cjhiaDRLcnJpUlNIR2ZLcy1TdElGN1lveWpjR0hjZXdxcHFxM0hzSGVaTWVLOUxHYmF1WGNR0gHzAUFVX3lxTE11UFdNaVRlOTVoN2R6akkyZUxzUzBCVktuRDNLWU9ydklYTFUybVVVMWhWak1Kb3ZUZ0hhYmlyMlRjWlJONnNnSUl5bU9HQ3JvZWhnZGNrSmxtVjU3UUdQRVpaNkFZdkpsZWN4ZHZKYV92LVViS1VSYnlabFpRbm1RcnVMbl9fZmNGeGlpRW1sejI1aVlGVWVlTmxEMDdGVTBiV0xJdFNDc3hKTWxhZ1BhRVdmODVpb3ZkQjhOWVl6M1NyT1ZqR0R2RVZKMElTVmZqS0xFbV9jYUJxa3U1VWhNSm9xZGhOOUtKT2lnSERvLWxEMA?oc=5",
+          "date": "2026-09-28",
+          "ts": 1790578800000,
+          "sentiment": "negative"
+        }
+      ],
       "newsSentiment": {
-        "pos": 0,
-        "neg": 0,
-        "neu": 0
+        "pos": 1,
+        "neg": 1,
+        "neu": 3
       },
       "links": {
         "screener": "https://www.screener.in/company/ZYDUSLIFE/consolidated/",
@@ -2624,14 +2665,6 @@
       },
       "news": [
         {
-          "title": "Craftsman Automation Share Price",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2MjhiVVFJU3Z1d0QtMFFvR2VMUFdEZXZJLUc0UThTZkxlWlphVFo0WmFBcUJSMEs3S1A2QnZEbXVUaUEycVBGOTVoWEhvWi16a0lybnhDYWluWkpVc2R3cC0yODBZRDIxLXZ6cDMzMWQ?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797580800000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "Craftsman Automation Limited (NSE:CRAFTSMAN) Announces 4.27% Promoter Group Share Transmission",
           "source": "Kalkine Media",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM05XaVpOSklodWVGU1Y0Yy1ZZUN4NXlMbjJNNFNfSjBkQXpGalhWN3MzU25jMlk1b2FCblExOEVUczFMd2x4VC1iaUx6UERXd0hRaTJhOGhJaG1wOVk1UTVzS2FYOVlBNVpNVzJhWkdHU2lSdEwxUFdXQ1BDelEyb0pQZHJZTVl4blRyRWVUbmVCXzgyZWQ1MmVRREZOWmo0aFRiOUEtTzRhVkZzbzdhemR0UmszR3hwOHViRUlYcjBlU0ZVeEhORVJUZmtweEhUWVE?oc=5",
@@ -2648,19 +2681,27 @@
           "sentiment": "neutral"
         },
         {
-          "title": "Craftsman Automation (NSEI:CRAFTSMAN) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmhrNDN1ckRCUnVNem92bHZVTjZ0Yy1iREFPakVoMFo4TDVIZVd4VGlCMlllYkhKczRZd01JNlBRSWZhQmxuMFJoU3JaQ05rc2cxWWR2bC1vdEZKYmdQQ3pLS1J4R3dfSkFENS1EVTZQU0VZSllCT1d1dW82aFg1bkF6MU84Y1ZrbHVBVE9Wd0RpVHdYTG5FSkRn?oc=5",
-          "date": "2026-11-29",
-          "ts": 1795939200000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "Craftsman Automation Share Price, Stock Price Today - NSE/BSE Live",
           "source": "NDTV Profit",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2RNU2Vra1NJM2lZTVp6ZlozVUtEa2dlMFZjUjB4ZG9BU21Tal9DRVdDdm9pemQ4ZzhvbldtaVh6MFoxTm1leVpVSXlQc3ZIN0tCbjdYOUNFUFV0VmNNaWtoeEJhZE4yVDBaNVdLanM1bllZeDdnNmtMczNpMmlxMHBNMHVaSUk?oc=5",
           "date": "2026-05-20",
           "ts": 1779298470000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Craftsman Automation Share Price",
+          "source": "Upstox",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2MjhiVVFJU3Z1d0QtMFFvR2VMUFdEZXZJLUc0UThTZkxlWlphVFo0WmFBcUJSMEs3S1A2QnZEbXVUaUEycVBGOTVoWEhvWi16a0lybnhDYWluWkpVc2R3cC0yODBZRDIxLXZ6cDMzMWQ?oc=5",
+          "date": "1970-01-01",
+          "ts": 0,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Craftsman Automation (NSEI:CRAFTSMAN) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmhrNDN1ckRCUnVNem92bHZVTjZ0Yy1iREFPakVoMFo4TDVIZVd4VGlCMlllYkhKczRZd01JNlBRSWZhQmxuMFJoU3JaQ05rc2cxWWR2bC1vdEZKYmdQQ3pLS1J4R3dfSkFENS1EVTZQU0VZSllCT1d1dW82aFg1bkF6MU84Y1ZrbHVBVE9Wd0RpVHdYTG5FSkRn?oc=5",
+          "date": "1970-01-01",
+          "ts": 0,
           "sentiment": "neutral"
         }
       ],
@@ -4859,14 +4900,6 @@
           "sentiment": "neutral"
         },
         {
-          "title": "Bharat Heavy Electricals Share Price, Stock Price Today - NSE/BSE Live",
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MZGFUUDYwenhCTUxEQ2Q2c3ZBd2xWbzFlN1h0RmNFVGVTdEFhQmdXTVZfWkYwbWt3dzNYSG1fVjRBZ1JBdkhxZ2c5MTFJWE8weGRkSm5iRWtvNlNJd2VlOWhveWRBOXRsLUE?oc=5",
-          "date": "2026-12-11",
-          "ts": 1796976000000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "BHEL fined ₹14.47 lakh by BSE and NSE for director vacancies",
           "source": "scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQazdNNTBGNVlpenlJWnZqYlNkSl9kTEhJLW1ldlRzaWxDM2ZqdWZscktSc1R2MEJZaTZXenBlMWt4RHA3U2tkX0xOTmFSaEU1S2lPTzVFOXpKQ2FNZzh1alhkSVJHQUhPWTRNeXoxc1RRdjlRS1ZHbGRrRUtzZDVvWFhOTTh4dUYxamdVXzBJWUFUSmlDU3JiNjNYUlRtclphcHF4VFR1eVc?oc=5",
@@ -4880,6 +4913,14 @@
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSmRyOVp0c2d5N21YcXE0eEVDOGRJVWt6dUMyMlFPb3FvaFRCXzNIODVOX0cxaFM0UDQ5QVlINjFaWC1JZW9NYWpiVlJqVjhYVEt0V0s3cWZzRmFSeFNlVkM4Z1N4b1dYWFFOeE9kSnRVVnI5OXBSSGFNV2t5TE83aEZrZ3IxRmVSSW43TkZHb3BOaTIxMmtJc1MyYmQ2eTJCNVY2eU9RSWdHTktSeEZ6Mm82SDd5Z2duaFZWbFJ1M0Vpczhib2ZkRWd30gHPAUFVX3lxTE5xRmJyY1JURDlVempuNVlZdV9IREJhdXBHZjVtazhLZ2RNTzlJWkJ5b0hRc05DbzliNjhqeVAxcGw1VXpCSk1nZ25rMGFKLTRBRFppa2Y5Y0Y5aFA5dWsxVEhaRk8yTW1HVU9EczhDbVZUQkstMGFFNVRwWk52YVVMOEpGM2FIRE5rWkFSRnlud3ZhbkItR1d4a01TbDNXMkY5NEt3QzdBWEFpeG5aU3MxUFFXc3dCMFVJSWxIRXJJQXBPUjVqUEJZYU8tTWZYNA?oc=5",
           "date": "2026-11-04",
           "ts": 1793779200000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "BHEL Forecast — Price Target — Prediction for 2027",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5S3FTOWJfVGgwQVRTUDlyYnFTMTRXdi1HQzNWMlk5QmF3REtnbVJRbWwyWW5iNTZTR2swUHVDdG1zcmdwUmdCYjQ2NkFITjFvd1dhd0tLVGk1cUI1N0wwT3pfa1ZGR0w2U0JsdlBPclJ5SThLUHc?oc=5",
+          "date": "2026-06-25",
+          "ts": 1782400209000,
           "sentiment": "neutral"
         }
       ],
@@ -5961,6 +6002,14 @@
           "sentiment": "neutral"
         },
         {
+          "title": "Market News: Share Market Today, NIFTY, BSE/NSE LIVE, Sensex Today, Latest Share Market News Live Updates",
+          "source": "Livemint",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2eURra0RNN0hZR0ZxYmMxV00ycGZkVS14M1JaTGFnc2lGeVdLS3NUaDQ0Q0pKSkpLbDcwMUhQN1lwcHJNbmc?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797580800000,
+          "sentiment": "neutral"
+        },
+        {
           "title": "TIPCO ENGINEERING INDIA LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes",
           "source": "Equitymaster",
           "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPb0ZlVVo1Q3dhLW5jTDhsMFhYMGFLSHlGaVZjLTJ3NGp0OTd3M1NiMlRxLVdlNHU1c1h1dWZJUmVjWEZVTndsNVE1MWk4emFPRHZqb1UycFFheUVvdjFNcHdLd2RkMWVCcmhYci1xTllOUTZHYmJGaG5MdElHajM0V0l3RURWelljaVBpMTBnQmFZTE8xZTlydnBuX0N6dUlENlcxM0c0VHZhQVJSRUN3Z0o2cWU2MlhBcC1yWHVwX2lPRjc0bU9sZDFOZm1TSmFwSXpDRkRFNk9teldVcnBpR2dGdFdJdUFUTEZuTTN4SGJUeTZPMlZqbmZHZjJ4ZUt5UVdpUUQ5Q1YwSXMzZXZlRE1nSExFSE9MeW5oQXFLa0w4V192WUxMMTlkZmJtZU9ZeS1YYlV5M21QZjBRaDlPS0VIU01Za1gyQU1SR3A5Ylo?oc=5",
@@ -5982,14 +6031,6 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMHh4WjFtbUpsbmJ1Nm5NT1gyS1FQTUYxa1dlOENMSEdJa2lreGFJaVUzcTlLVmdJY25TZzU2Q3VEZTdzVkcxd3g1YkZzSVVTY3ZQUmZLam5PTVNHY05GbDVhNkcxczRCWkJLdlF0MFpkMEZ4dFp3WWhIU0d2RHNGRkVsNl9YUEMzSS1QallnOFFyeE5Y?oc=5",
           "date": "2026-12-17",
           "ts": 1797494400000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Core4 Engineers Share Price Today Live NSE/BSE Graph & Chart",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84UWp3Y0l2RkFXaWhmY0JhRzVmcHpLeUwwb01sQkc3dGxtQm9VSFhfQm5rMFljMjE3T2lHLWhhVG1xbko1b09wY2lGc2RHVDBGa3NtWU5vYXE0ay0wSXVuemFLWkRZd19rcGNqNA?oc=5",
-          "date": "2026-10-30",
-          "ts": 1793348931000,
           "sentiment": "neutral"
         }
       ],
@@ -7079,12 +7120,12 @@
           "sentiment": "neutral"
         },
         {
-          "title": "Stock Picks Today: HUL, TVS Motor, NSE, Meesho, Pidilite, And More On Brokerages' Radar",
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTTBRNE5nWmd1OUg2czROclN4VkFLMFBGM0dWLXB2WDl5WDJERmE2dmRCRlhNT3dzSVVDNElUTm95WUJ6bFh3X2N0bXZUZl9uYUVmSnA1SjhhVzcxT2ZDTTdRdU9VX1JOeVlzWFNWQnBqN2FGVnJqRWZRY0pMb19FZ1FUNzByNHhKXzRmb1ZZSW1XR1JXeHBXTUpBOUZhR3NIeXNMcVk0ZWV3cXJXSWxvMWpvNVVYWFY1ckRGeGp0eFhnZUd3SDZfVm11LXNYOXBhOVRqQnV6QWU2LTZkRjk3andILVdzazNYcEdYbVRwWEFWRWVab1gxYkNUeEJ2VTNZeUt1MFhCaExlMDRFN1NGUWxwYUxaYnU5OE5NUXJ1UdIBpwJBVV95cUxPZGV0LXZrYzFNZG1xLWVlOWtpc1p5VVlmc2prdlZrbHZmd1NYeDNiSmtwYURtZVpFRzdFQTd0ZXFJOEZkUEFETE5ENUR4T2JjVW91YURWNXJVRUdLSkpudlR3TDkwb1RIMHpWY3RBYlBrb0NWY3NjcWNlSTFFZ01EZHFkWFdTLTFuZG10aDRqdXVPNHF1QXFEaUxNaEVfLVVFdGV4eU9wVmsteUN3YjFVNXZiRXRkS2VsVThzYnItX051RnhKaDkzWkpUMHZ1cTdabGtFTFBvbGhNZjRuSVAxUl9RaHZ3X3FraHNKckV2VXAtMzI5a2hUWktKVGtMUFVoakt6Sm8zTDI4RGJwNFNzTTV1cS1iaWRSUTJBeFAxcWJ3bF90NXJJ?oc=5",
+          "title": "Adani Ports shares gain 2% after Q2 profit rises 18%; Emkay, Jefferies raise targets, what brokerages say",
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNVdwUkI0WXhiUS03UnlQWW5TaTFQNE5Fb1Rxd3dwMVRmR0NVTGd6a1JGTWIyRWdpbTcyX2lhLXhwNXhUN0I2V2p5SUxqVHltbHBiTnZDYThFX2tVN0JaNXNNRlZ6V1NJMDFIaW0tdWpXNHVlZkVQVWJ0UWdkbU4xZWJ2U0R0RWNXMkN3N0FWejB3bG8tQS00SG0yUzlodVF6M2QtSlVvYUxuTzhhRllTRll0OG5WMlg2RFhoNWZpaXN0aE9xc0hBdkxUVGRmcVFaSkZyMThabmhKYmxQZkRrYklXeXNqb0l0RHV2by1iRC1GNDgxcEk40gH8AUFVX3lxTFB4Rk1MdFpmS3AwOE1ick9kcWZOR05rSGdubWo0Nkw4NG43bEJUM1BIdXppOW53X2Flc3RTQmdpWHV0MktpdnBRaDRSWXdrN1RDZlpENkZFME5DTXo5a2ZSNlRtampGTEFHa1AwTF80YVpJVWVhUzByUGU0bHpMek9MV0dKMEw1VUQwT25FWUIxYTc2dGYtcURBX3M1ZUozWHlpamtKOU1oVnNCc0psTG1SQlhjNlFocEcwbVlRMElhZWF4RFkxVkRYemFkRTdpYlg0eTNPNkZnbnVvQ0o4WUZaeDc1QkNjaDd3WDhERFlfZ3plWWV5SnN1LS1rTg?oc=5",
           "date": "2026-10-29",
           "ts": 1793257200000,
-          "sentiment": "neutral"
+          "sentiment": "positive"
         },
         {
           "title": "Adani Ports and Special Economic Zone Ltd (ADANIPORTS) Share Price Today, Live Chart and News",
@@ -7095,18 +7136,18 @@
           "sentiment": "neutral"
         },
         {
-          "title": "Adani Group stocks decline: Adani Enterprises down nearly 10%, Adani Ports slips over 6%; key developments",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY3ZzNHFMRUNFU0ppbHhESHNNUGNMTzRPV0w1Q3NGRE8xR2V1Y1VhU3YtMURkeFMxX2lpY0dNYUZyWGxkUlN2VFVEUWsxclRfenNXTXk4NndXUHlJUGljbUZOSGFqWkpMOXdoeEVscG9MMmtsOUpzQXdreDU4SGs5aUJhOVVnbUpiT1FxZ2dmX3dCOXZEV1Jpb29hV1VDVGhWeThQcGVneUVoRWo1UlBQTVdQTTc4QU5FaE1BNTBWNER4MWIzM3Z0OGlyaW1Kcm9rQUZWbVFyazdPNHplWlhnSUpn?oc=5",
-          "date": "2026-08-31",
-          "ts": 1788159600000,
-          "sentiment": "negative"
+          "title": "Adani Ports Q1 FY27 Beat Fails to Impress; Shares Slide Despite Strong Results",
+          "source": "NiftyTrader",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fTGxHdmZaVFBIS21qekZNQ3pHZ09XQzJ0TnFGQ29XLXYzaHZpWkJ5QjhkOWtsbHhPT0gwTGNzelc0YWNmT3VFajRib3JIVlh4UFd6ZU5neHJXbVJuR2FsbmRnWlN2LTlwdVJ4bUNMbFpDazhld0RWR3NueWd5QQ?oc=5",
+          "date": "2026-07-29",
+          "ts": 1785308400000,
+          "sentiment": "positive"
         }
       ],
       "newsSentiment": {
-        "pos": 0,
-        "neg": 1,
-        "neu": 4
+        "pos": 2,
+        "neg": 0,
+        "neu": 3
       },
       "links": {
         "screener": "https://www.screener.in/company/ADANIPORTS/consolidated/",

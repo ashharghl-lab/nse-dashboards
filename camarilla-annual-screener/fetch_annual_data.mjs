@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { fetchMissingBhavcopyDays, patchMonthlyRecordsWithBhavcopy } from "../nse_bhavcopy_patch.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, "data");
@@ -501,6 +502,13 @@ async function main() {
   });
 
   const valid = records.filter(Boolean);
+  // Patch current month OHLC with latest Official NSE Bhavcopy (fixes Yahoo null/stale latest bar)
+  const bhavDays = await fetchMissingBhavcopyDays(null, 4);
+  if (bhavDays.length) {
+    const latestBhav = [bhavDays.at(-1)];
+    const added = patchMonthlyRecordsWithBhavcopy(valid, latestBhav);
+    console.log(`NSE Bhavcopy gap-fill updated ${added} monthly bar(s) through: ${latestBhav[0].date}`);
+  }
   const yearSet = new Set();
   for (const r of valid) for (const b of r.bars) yearSet.add(b.key.slice(0, 4));
   const sortedYears = Array.from(yearSet).sort();

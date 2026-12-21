@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { fetchMissingBhavcopyDays, patchDailyRecordsWithBhavcopy } from "../nse_bhavcopy_patch.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, "data");
@@ -528,8 +529,12 @@ async function main() {
   });
 
   const valid = records.filter(Boolean);
+  // Patch any recent completed NSE trading day where Yahoo Finance returned null/lagged bars
+  const maxYahooDate = valid.reduce((m, r) => (r.bars.at(-1)?.date > m ? r.bars.at(-1).date : m), "");
+  const bhavDays = await fetchMissingBhavcopyDays(maxYahooDate, 7);
   const monthSet = new Set();
   for (const r of valid) for (const b of r.bars) monthSet.add(b.date.slice(0, 7));
+  for (const d of bhavDays) monthSet.add(d.date.slice(0, 7));
   const sortedMonths = Array.from(monthSet).sort();
   const activeMonth = sortedMonths.at(-1);
   const targetMonths = sortedMonths.slice(-2);
@@ -542,6 +547,10 @@ async function main() {
     }
   }
   const nseDelByDate = await loadNseDeliveryForDates(Array.from(targetDates).sort());
+  if (bhavDays.length) {
+    const added = patchDailyRecordsWithBhavcopy(valid, bhavDays, nseDelByDate);
+    console.log(`NSE Bhavcopy gap-fill appended ${added} bar(s) for: ${bhavDays.map((d) => d.date).join(", ")}`);
+  }
 
   // Track newly triggered stocks
   const prevActivePath = path.join(ARCHIVE_DIR, `${activeMonth}.json`);

@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { fetchMissingBhavcopyDays, patchDailyRecordsWithBhavcopy } from "../nse_bhavcopy_patch.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, "data");
@@ -619,6 +620,12 @@ async function main() {
   });
 
   const valid = rawRecords.filter(Boolean);
+  const maxYahooDate = valid.reduce((m, r) => (r.bars.at(-1)?.date > m ? r.bars.at(-1).date : m), "");
+  const bhavDays = await fetchMissingBhavcopyDays(maxYahooDate, 7);
+  if (bhavDays.length) {
+    const added = patchDailyRecordsWithBhavcopy(valid, bhavDays);
+    console.log(`   NSE Bhavcopy gap-fill appended ${added} bar(s) for: ${bhavDays.map((d) => d.date).join(", ")}`);
+  }
   console.log(`   Valid price histories: ${valid.length}/${universe.length}`);
 
   const stocks = valid.map((r) => analyzeStock(r, niftyBars)).filter(Boolean);

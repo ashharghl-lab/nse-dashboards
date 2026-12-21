@@ -3,7 +3,7 @@
   "label": "CY 2026",
   "sourceYear": "2025",
   "archived": false,
-  "generatedAt": "2026-12-21T18:31:41.252Z",
+  "generatedAt": "2026-12-21T18:39:25.658Z",
   "dataAsOf": "2026-12-21",
   "activeMonths": [
     "2026-01",
@@ -19456,7 +19456,7 @@
         "rrRatio": 0.57
       },
       "tech": {
-        "sma10": 311.64,
+        "sma10": 311.63,
         "aboveTrend": true,
         "sma10Rising": true,
         "rsi": 54.44,
@@ -19952,7 +19952,7 @@
         "rrRatio": 0.07
       },
       "tech": {
-        "sma10": 378.99,
+        "sma10": 378.98,
         "aboveTrend": true,
         "sma10Rising": true,
         "rsi": 64.12,
@@ -32583,7 +32583,7 @@
         "rrRatio": 0
       },
       "tech": {
-        "sma10": 514.01,
+        "sma10": 514.02,
         "aboveTrend": true,
         "sma10Rising": true,
         "rsi": 61.92,
@@ -42687,7 +42687,7 @@
         "rrRatio": 3.41
       },
       "tech": {
-        "sma10": 797,
+        "sma10": 796.99,
         "aboveTrend": false,
         "sma10Rising": false,
         "rsi": 48.56,
@@ -52522,7 +52522,7 @@
         "rrRatio": 3.36
       },
       "tech": {
-        "sma10": 671.15,
+        "sma10": 671.16,
         "aboveTrend": false,
         "sma10Rising": false,
         "rsi": 40.62,
@@ -64798,7 +64798,7 @@
         "addOnAtPivot": 34.18,
         "target1": 34.8,
         "target2": 40.15,
-        "rrRatio": 2.91
+        "rrRatio": 2.92
       },
       "tech": {
         "sma10": 24.52,
