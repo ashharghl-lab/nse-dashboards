@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-21T23:11:49.450Z",
+  "dataAsOf": "2026-12-21",
+  "summary": {
+    "totalPicks": 5,
+    "todayCount": 5,
+    "totalDays": 1,
+    "winRatePct": 0,
+    "avgRetPct": 0,
+    "avgAlphaPct": 0,
+    "bestPick": {
+      "symbol": "WELCORP",
+      "retPct": 0
+    },
+    "worstPick": {
+      "symbol": "WELCORP",
+      "retPct": 0
+    },
+    "qualifiedPool": 0,
+    "minConviction": 68,
+    "maxPerDay": 5,
+    "cooldownDays": 14,
+    "note": "Found full 5 high-conviction setups (≥ 68/100)."
+  }
+}

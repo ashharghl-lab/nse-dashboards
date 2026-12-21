@@ -44,10 +44,15 @@ jobs:
         continue-on-error: true
         run: node market-intel-dashboard/fetch_intel.mjs
 
-      - name: 4/4 Refresh Multibagger + Dual Camarilla Cockpit
+      - name: 4/5 Refresh Multibagger + Dual Camarilla Cockpit
         id: multibagger
         continue-on-error: true
         run: node multibagger-camarilla-dashboard/fetch_multibagger.mjs
+
+      - name: 5/5 Generate & Track Daily Top-5 Picks
+        id: top5
+        continue-on-error: true
+        run: node daily-top5-picks/generate_top5.mjs
 
       - name: Print run summary
         run: |
@@ -55,12 +60,13 @@ jobs:
           echo "Monthly:     ${{ steps.monthly.outcome }}"
           echo "MarketIntel: ${{ steps.intel.outcome }}"
           echo "Multibagger: ${{ steps.multibagger.outcome }}"
+          echo "DailyTop5:   ${{ steps.top5.outcome }}"
 
       - name: Commit & push updated dashboard data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add camarilla-annual-screener/data camarilla-s3-screener/data market-intel-dashboard/data multibagger-camarilla-dashboard/data
+          git add camarilla-annual-screener/data camarilla-s3-screener/data market-intel-dashboard/data multibagger-camarilla-dashboard/data daily-top5-picks/data
           if git diff --cached --quiet; then
             echo "No data changes to commit."
           else
