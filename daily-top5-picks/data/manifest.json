@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-21T23:34:55.583Z",
-  "dataAsOf": "2026-12-21",
+  "generatedAt": "2026-12-22T09:54:23.961Z",
+  "dataAsOf": "2026-12-22",
   "summary": {
-    "totalPicks": 5,
-    "todayCount": 5,
-    "totalDays": 1,
+    "totalPicks": 8,
+    "todayCount": 3,
+    "totalDays": 2,
     "winRatePct": 0,
-    "avgRetPct": 0,
-    "avgAlphaPct": 0,
+    "avgRetPct": -0.95,
+    "avgAlphaPct": -0.22,
     "bestPick": {
-      "symbol": "AJANTPHARM",
+      "symbol": "TIPSMUSIC",
       "retPct": 0
     },
     "worstPick": {
-      "symbol": "AJANTPHARM",
-      "retPct": 0
+      "symbol": "WELCORP",
+      "retPct": -3.31
     },
-    "qualifiedPool": 7,
+    "qualifiedPool": 3,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,
-    "note": "Found full 5 high-conviction setups (≥ 68/100)."
+    "note": "Only 3 stocks cleared the 68/100 conviction bar — never forcing weak picks."
   }
 }
