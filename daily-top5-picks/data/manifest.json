@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-22T19:44:21.805Z",
-  "dataAsOf": "2026-12-22",
+  "generatedAt": "2026-12-23T09:39:26.198Z",
+  "dataAsOf": "2026-12-23",
   "summary": {
-    "totalPicks": 8,
-    "todayCount": 3,
-    "totalDays": 2,
+    "totalPicks": 12,
+    "todayCount": 4,
+    "totalDays": 3,
     "winRatePct": 25,
-    "avgRetPct": -0.96,
-    "avgAlphaPct": -0.75,
+    "avgRetPct": 0.13,
+    "avgAlphaPct": 0.6,
     "bestPick": {
-      "symbol": "HCLTECH",
-      "retPct": 0.47
+      "symbol": "TIPSMUSIC",
+      "retPct": 4.72
     },
     "worstPick": {
       "symbol": "WELCORP",
-      "retPct": -2.89
+      "retPct": -1.87
     },
-    "qualifiedPool": 2,
+    "qualifiedPool": 4,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,
-    "note": "Only 3 stocks cleared the 68/100 conviction bar — never forcing weak picks."
+    "note": "Only 4 stocks cleared the 68/100 conviction bar — never forcing weak picks."
   }
 }

@@ -23582,7 +23582,7 @@
           "hitR4": false,
           "triggerDate": "2025-04-01",
           "triggerTouchDate": "2025-04-01",
-          "triggerReclaimDate": "2025-04-30"
+          "triggerReclaimDate": "2025-04-01"
         },
         "2025-05": {
           "state": "above_s3",
@@ -23717,7 +23717,7 @@
       "readyRank": 93,
       "triggerDate": "2025-04-01",
       "triggerTouchDate": "2025-04-01",
-      "triggerReclaimDate": "2025-04-30"
+      "triggerReclaimDate": "2025-04-01"
     },
     {
       "symbol": "MRPL",
