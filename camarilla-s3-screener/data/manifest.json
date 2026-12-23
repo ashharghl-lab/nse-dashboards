@@ -1,9 +1,9 @@
 {
   "activeMonth": "2026-12",
-  "generatedAt": "2026-12-23T09:38:21.163Z",
+  "generatedAt": "2026-12-23T19:23:16.009Z",
   "universeTotal": 500,
   "universeValid": 499,
-  "enrichedCount": 248,
+  "enrichedCount": 256,
   "deliverySource": "Official NSE Bhavcopy",
   "manifest": [
     {
@@ -11,22 +11,22 @@
       "label": "December 2026",
       "archived": false,
       "dataAsOf": "2026-12-23",
-      "totalTracked": 256,
-      "touchCount": 184,
+      "totalTracked": 257,
+      "touchCount": 185,
       "crossCount": 72,
       "s4SpringBonusCount": 24,
-      "confluenceCount": 89,
-      "greenCount": 40,
+      "confluenceCount": 87,
+      "greenCount": 42,
       "trapCount": 215,
-      "approachingCount": 38,
-      "holdingS3": 112,
-      "holdingPct": 43.75,
-      "winRatePct": 29.69,
+      "approachingCount": 39,
+      "holdingS3": 113,
+      "holdingPct": 43.97,
+      "winRatePct": 31.52,
       "hitR3Count": 47,
-      "avgRetPct": -1.55,
+      "avgRetPct": -1.41,
       "topPerformer": {
         "symbol": "SJVN",
-        "retPct": 30.68
+        "retPct": 30.16
       }
     },
     {

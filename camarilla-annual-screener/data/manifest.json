@@ -1,6 +1,6 @@
 {
   "activeYear": "2026",
-  "generatedAt": "2026-12-23T09:38:17.216Z",
+  "generatedAt": "2026-12-23T19:23:11.462Z",
   "universeTotal": 500,
   "universeValid": 491,
   "manifest": [
@@ -10,22 +10,22 @@
       "archived": false,
       "sourceYear": "2025",
       "dataAsOf": "2026-12-23",
-      "totalTracked": 309,
-      "touchCount": 150,
+      "totalTracked": 311,
+      "touchCount": 152,
       "crossCount": 159,
-      "s4SpringBonusCount": 75,
-      "greenCount": 89,
-      "trapCount": 229,
-      "approachingCount": 7,
-      "holdingS3": 183,
-      "holdingPct": 59.22,
-      "winRatePct": 48.54,
+      "s4SpringBonusCount": 74,
+      "greenCount": 86,
+      "trapCount": 235,
+      "approachingCount": 4,
+      "holdingS3": 185,
+      "holdingPct": 59.49,
+      "winRatePct": 48.23,
       "hitR3Count": 148,
       "hitR4Count": 93,
-      "avgRetPct": 16.55,
+      "avgRetPct": 7.92,
       "topPerformer": {
-        "symbol": "BOSCHLTD",
-        "retPct": 2941.26
+        "symbol": "CUPID",
+        "retPct": 409.04
       }
     },
     {
