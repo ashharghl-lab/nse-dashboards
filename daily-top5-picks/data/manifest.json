@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-24T01:51:41.931Z",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T09:55:50.245Z",
+  "dataAsOf": "2026-12-24",
   "summary": {
-    "totalPicks": 12,
-    "todayCount": 4,
-    "totalDays": 3,
-    "winRatePct": 50,
-    "avgRetPct": 0.17,
-    "avgAlphaPct": 0.14,
+    "totalPicks": 17,
+    "todayCount": 5,
+    "totalDays": 4,
+    "winRatePct": 35.29,
+    "avgRetPct": -0.27,
+    "avgAlphaPct": 0.53,
     "bestPick": {
       "symbol": "TIPSMUSIC",
-      "retPct": 4.44
+      "retPct": 4.42
     },
     "worstPick": {
       "symbol": "WELCORP",
-      "retPct": -1.9
+      "retPct": -3.28
     },
-    "qualifiedPool": 3,
+    "qualifiedPool": 6,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,
-    "note": "Only 4 stocks cleared the 68/100 conviction bar — never forcing weak picks."
+    "note": "Found full 5 high-conviction setups (≥ 68/100)."
   }
 }
