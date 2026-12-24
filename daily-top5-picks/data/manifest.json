@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:24:05.069Z",
+  "generatedAt": "2026-12-24T01:51:41.931Z",
   "dataAsOf": "2026-12-23",
   "summary": {
     "totalPicks": 12,
@@ -16,7 +16,7 @@
       "symbol": "WELCORP",
       "retPct": -1.9
     },
-    "qualifiedPool": 2,
+    "qualifiedPool": 3,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,
