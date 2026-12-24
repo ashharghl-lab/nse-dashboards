@@ -73,21 +73,21 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 1188.9,
-      "retPct": 0,
-      "niftyRetPct": 0,
-      "alphaPct": 0,
+      "latestPrice": 1187,
+      "retPct": -0.16,
+      "niftyRetPct": 1.02,
+      "alphaPct": -1.18,
       "peakPrice": 1188.9,
       "peakRetPct": 0,
-      "troughPrice": 1188.9,
-      "maxDrawdownPct": 0,
+      "troughPrice": 1187,
+      "maxDrawdownPct": -0.16,
       "daysHeld": 0,
       "exitAlert": "Fresh Entry",
       "history": [
         {
           "date": "2026-12-24",
-          "c": 1188.9,
-          "retPct": 0
+          "c": 1187,
+          "retPct": -0.16
         }
       ],
       "liveMomStage": "Pullback Buy Zone",
@@ -97,7 +97,7 @@
         "100 DMA",
         "Mon S3"
       ],
-      "liveSma200": 1050.52,
+      "liveSma200": 1050.51,
       "liveAnnS4": 786.71,
       "liveAnnR3": 1193.01,
       "liveTrail25": 891.68,
@@ -170,21 +170,21 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 1188.3,
-      "retPct": 0,
-      "niftyRetPct": 0,
-      "alphaPct": 0,
+      "latestPrice": 1188.2,
+      "retPct": -0.01,
+      "niftyRetPct": 1.02,
+      "alphaPct": -1.03,
       "peakPrice": 1188.3,
       "peakRetPct": 0,
-      "troughPrice": 1188.3,
-      "maxDrawdownPct": 0,
+      "troughPrice": 1188.2,
+      "maxDrawdownPct": -0.01,
       "daysHeld": 0,
       "exitAlert": "Fresh Entry",
       "history": [
         {
           "date": "2026-12-24",
-          "c": 1188.3,
-          "retPct": 0
+          "c": 1188.2,
+          "retPct": -0.01
         }
       ],
       "liveSma200": 1133.75,
@@ -260,12 +260,12 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 1379.1,
-      "retPct": 0,
-      "niftyRetPct": 0,
-      "alphaPct": 0,
-      "peakPrice": 1379.1,
-      "peakRetPct": 0,
+      "latestPrice": 1385.8,
+      "retPct": 0.49,
+      "niftyRetPct": 1.02,
+      "alphaPct": -0.53,
+      "peakPrice": 1385.8,
+      "peakRetPct": 0.49,
       "troughPrice": 1379.1,
       "maxDrawdownPct": 0,
       "daysHeld": 0,
@@ -273,17 +273,17 @@
       "history": [
         {
           "date": "2026-12-24",
-          "c": 1379.1,
-          "retPct": 0
+          "c": 1385.8,
+          "retPct": 0.49
         }
       ],
       "liveMomStage": "Pulling Back — Wait",
       "liveMomHorizon": "3Y Leader",
       "liveMomSupports": [],
-      "liveSma200": 1124.45,
+      "liveSma200": 1124.48,
       "liveAnnS4": 530.58,
       "liveAnnR3": 914.22,
-      "liveTrail25": 1034.32,
+      "liveTrail25": 1039.35,
       "taxBand": "STCG (366d)"
     },
     {
@@ -363,21 +363,21 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 784,
-      "retPct": 0,
-      "niftyRetPct": 0,
-      "alphaPct": 0,
+      "latestPrice": 783.55,
+      "retPct": -0.06,
+      "niftyRetPct": 1.02,
+      "alphaPct": -1.08,
       "peakPrice": 784,
       "peakRetPct": 0,
-      "troughPrice": 784,
-      "maxDrawdownPct": 0,
+      "troughPrice": 783.55,
+      "maxDrawdownPct": -0.06,
       "daysHeld": 0,
       "exitAlert": "Fresh Entry",
       "history": [
         {
           "date": "2026-12-24",
-          "c": 784,
-          "retPct": 0
+          "c": 783.55,
+          "retPct": -0.06
         }
       ],
       "liveMomStage": "Pullback Buy Zone",
@@ -469,21 +469,21 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 5303.5,
-      "retPct": 0,
-      "niftyRetPct": 0,
-      "alphaPct": 0,
+      "latestPrice": 5300,
+      "retPct": -0.07,
+      "niftyRetPct": 1.02,
+      "alphaPct": -1.09,
       "peakPrice": 5303.5,
       "peakRetPct": 0,
-      "troughPrice": 5303.5,
-      "maxDrawdownPct": 0,
+      "troughPrice": 5300,
+      "maxDrawdownPct": -0.07,
       "daysHeld": 0,
       "exitAlert": "Fresh Entry",
       "history": [
         {
           "date": "2026-12-24",
-          "c": 5303.5,
-          "retPct": 0
+          "c": 5300,
+          "retPct": -0.07
         }
       ],
       "liveMomStage": "Pullback Buy Zone",
@@ -493,7 +493,7 @@
         "100 DMA",
         "Mon S3"
       ],
-      "liveSma200": 4926.23,
+      "liveSma200": 4926.21,
       "liveAnnS4": 3797.71,
       "liveAnnR3": 5690.39,
       "liveTrail25": 3977.63,
@@ -565,10 +565,10 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 2749.4,
-      "retPct": 0.53,
-      "niftyRetPct": -0.66,
-      "alphaPct": 1.19,
+      "latestPrice": 2749.3,
+      "retPct": 0.52,
+      "niftyRetPct": 0.36,
+      "alphaPct": 0.16,
       "peakPrice": 2749.4,
       "peakRetPct": 0.53,
       "troughPrice": 2734.3,
@@ -583,8 +583,8 @@
         },
         {
           "date": "2026-12-24",
-          "c": 2749.4,
-          "retPct": 0.53
+          "c": 2749.3,
+          "retPct": 0.52
         }
       ],
       "liveSma200": 2548.39,
@@ -663,14 +663,14 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 80.14,
-      "retPct": -0.82,
-      "niftyRetPct": -0.66,
-      "alphaPct": -0.16,
+      "latestPrice": 80.13,
+      "retPct": -0.83,
+      "niftyRetPct": 0.36,
+      "alphaPct": -1.19,
       "peakPrice": 81,
       "peakRetPct": 0.25,
-      "troughPrice": 80.14,
-      "maxDrawdownPct": -0.82,
+      "troughPrice": 80.13,
+      "maxDrawdownPct": -0.83,
       "daysHeld": 1,
       "exitAlert": "Hold Trend",
       "history": [
@@ -681,8 +681,8 @@
         },
         {
           "date": "2026-12-24",
-          "c": 80.14,
-          "retPct": -0.82
+          "c": 80.13,
+          "retPct": -0.83
         }
       ],
       "liveSma200": 77.01,
@@ -760,10 +760,10 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 424.1,
-      "retPct": -2.55,
-      "niftyRetPct": -0.66,
-      "alphaPct": -1.89,
+      "latestPrice": 424.5,
+      "retPct": -2.46,
+      "niftyRetPct": 0.36,
+      "alphaPct": -2.82,
       "peakPrice": 435.25,
       "peakRetPct": 0.01,
       "troughPrice": 424.1,
@@ -778,11 +778,11 @@
         },
         {
           "date": "2026-12-24",
-          "c": 424.1,
-          "retPct": -2.55
+          "c": 424.5,
+          "retPct": -2.46
         }
       ],
-      "liveSma200": 471.29,
+      "liveSma200": 471.3,
       "liveAnnS4": 330.1,
       "liveAnnR3": 510.87,
       "liveTrail25": 326.44,
@@ -860,10 +860,10 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 647,
-      "retPct": 0.64,
-      "niftyRetPct": -0.66,
-      "alphaPct": 1.3,
+      "latestPrice": 646.9,
+      "retPct": 0.62,
+      "niftyRetPct": 0.36,
+      "alphaPct": 0.26,
       "peakPrice": 647,
       "peakRetPct": 0.64,
       "troughPrice": 642.3,
@@ -878,8 +878,8 @@
         },
         {
           "date": "2026-12-24",
-          "c": 647,
-          "retPct": 0.64
+          "c": 646.9,
+          "retPct": 0.62
         }
       ],
       "liveMomStage": "Prime Pullback Entry",
@@ -966,10 +966,10 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 774.3,
-      "retPct": 4.42,
-      "niftyRetPct": -0.64,
-      "alphaPct": 5.06,
+      "latestPrice": 775.3,
+      "retPct": 4.56,
+      "niftyRetPct": 0.37,
+      "alphaPct": 4.19,
       "peakPrice": 776.5,
       "peakRetPct": 4.72,
       "troughPrice": 739.4,
@@ -989,8 +989,8 @@
         },
         {
           "date": "2026-12-24",
-          "c": 774.3,
-          "retPct": 4.42
+          "c": 775.3,
+          "retPct": 4.56
         }
       ],
       "liveMomStage": "Pullback Buy Zone",
@@ -1078,10 +1078,10 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 1390.7,
-      "retPct": -3.18,
-      "niftyRetPct": -0.64,
-      "alphaPct": -2.54,
+      "latestPrice": 1394,
+      "retPct": -2.95,
+      "niftyRetPct": 0.37,
+      "alphaPct": -3.32,
       "peakPrice": 1443.1,
       "peakRetPct": 0.47,
       "troughPrice": 1390.7,
@@ -1101,8 +1101,8 @@
         },
         {
           "date": "2026-12-24",
-          "c": 1390.7,
-          "retPct": -3.18
+          "c": 1394,
+          "retPct": -2.95
         }
       ],
       "liveMomStage": "Pullback Buy Zone",
@@ -1113,7 +1113,7 @@
         "Mon S3",
         "Ann S3"
       ],
-      "liveSma200": 1280.15,
+      "liveSma200": 1280.17,
       "liveAnnS4": 1198.96,
       "liveAnnR3": 1727.86,
       "liveTrail25": 1082.32,
@@ -1191,10 +1191,10 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 1312.8,
-      "retPct": 0.54,
-      "niftyRetPct": -0.64,
-      "alphaPct": 1.18,
+      "latestPrice": 1314.1,
+      "retPct": 0.64,
+      "niftyRetPct": 0.37,
+      "alphaPct": 0.27,
       "peakPrice": 1319.7,
       "peakRetPct": 1.07,
       "troughPrice": 1305.7,
@@ -1214,8 +1214,8 @@
         },
         {
           "date": "2026-12-24",
-          "c": 1312.8,
-          "retPct": 0.54
+          "c": 1314.1,
+          "retPct": 0.64
         }
       ],
       "liveMomStage": "Pullback Buy Zone",
@@ -1226,7 +1226,7 @@
         "200 DMA",
         "Mon S3"
       ],
-      "liveSma200": 1299.27,
+      "liveSma200": 1299.28,
       "liveAnnS4": 889.8,
       "liveAnnR3": 1344.36,
       "liveTrail25": 989.78,
@@ -1297,10 +1297,10 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 3312.4,
-      "retPct": -0.55,
-      "niftyRetPct": -1.79,
-      "alphaPct": 1.24,
+      "latestPrice": 3312.8,
+      "retPct": -0.54,
+      "niftyRetPct": -0.79,
+      "alphaPct": 0.25,
       "peakPrice": 3331.7,
       "peakRetPct": 0.03,
       "troughPrice": 3281.5,
@@ -1325,8 +1325,8 @@
         },
         {
           "date": "2026-12-24",
-          "c": 3312.4,
-          "retPct": -0.55
+          "c": 3312.8,
+          "retPct": -0.54
         }
       ],
       "liveSma200": 3240.36,
@@ -1405,10 +1405,10 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 1940.8,
-      "retPct": -0.77,
-      "niftyRetPct": -1.79,
-      "alphaPct": 1.02,
+      "latestPrice": 1941.2,
+      "retPct": -0.75,
+      "niftyRetPct": -0.79,
+      "alphaPct": 0.04,
       "peakPrice": 1955.9,
       "peakRetPct": 0,
       "troughPrice": 1937.2,
@@ -1433,8 +1433,8 @@
         },
         {
           "date": "2026-12-24",
-          "c": 1940.8,
-          "retPct": -0.77
+          "c": 1941.2,
+          "retPct": -0.75
         }
       ],
       "liveMomStage": "Near Highs (Don't Chase)",
@@ -1518,12 +1518,12 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 42.03,
-      "retPct": 0.02,
-      "niftyRetPct": -1.79,
-      "alphaPct": 1.81,
-      "peakPrice": 42.03,
-      "peakRetPct": 0.02,
+      "latestPrice": 42.09,
+      "retPct": 0.17,
+      "niftyRetPct": -0.79,
+      "alphaPct": 0.96,
+      "peakPrice": 42.09,
+      "peakRetPct": 0.17,
       "troughPrice": 41.28,
       "maxDrawdownPct": -1.76,
       "daysHeld": 3,
@@ -1546,14 +1546,14 @@
         },
         {
           "date": "2026-12-24",
-          "c": 42.03,
-          "retPct": 0.02
+          "c": 42.09,
+          "retPct": 0.17
         }
       ],
       "liveSma200": 38.58,
       "liveAnnS4": 36.83,
       "liveAnnR3": 53.33,
-      "liveTrail25": 31.52,
+      "liveTrail25": 31.57,
       "taxBand": "STCG (363d)"
     },
     {
@@ -1623,10 +1623,10 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 26885,
-      "retPct": 0.47,
-      "niftyRetPct": -1.79,
-      "alphaPct": 2.26,
+      "latestPrice": 26900,
+      "retPct": 0.52,
+      "niftyRetPct": -0.79,
+      "alphaPct": 1.31,
       "peakPrice": 26925,
       "peakRetPct": 0.62,
       "troughPrice": 26525,
@@ -1651,11 +1651,11 @@
         },
         {
           "date": "2026-12-24",
-          "c": 26885,
-          "retPct": 0.47
+          "c": 26900,
+          "retPct": 0.52
         }
       ],
-      "liveSma200": 26314.93,
+      "liveSma200": 26315,
       "liveAnnS4": 22173.1,
       "liveAnnR3": 31455.46,
       "liveTrail25": 20193.75,
@@ -1735,10 +1735,10 @@
       },
       "status": "OPEN",
       "latestDate": "2026-12-24",
-      "latestPrice": 2285,
-      "retPct": -3.28,
-      "niftyRetPct": -1.79,
-      "alphaPct": -1.49,
+      "latestPrice": 2286.8,
+      "retPct": -3.2,
+      "niftyRetPct": -0.79,
+      "alphaPct": -2.41,
       "peakPrice": 2362.4,
       "peakRetPct": 0,
       "troughPrice": 2284.2,
@@ -1763,8 +1763,8 @@
         },
         {
           "date": "2026-12-24",
-          "c": 2285,
-          "retPct": -3.28
+          "c": 2286.8,
+          "retPct": -3.2
         }
       ],
       "liveMomStage": "Pullback Buy Zone",
@@ -1774,7 +1774,7 @@
         "100 DMA",
         "Mon S3"
       ],
-      "liveSma200": 1801.12,
+      "liveSma200": 1801.13,
       "liveAnnS4": 629.67,
       "liveAnnR3": 902.71,
       "liveTrail25": 1771.8,
@@ -1784,6 +1784,6 @@
   "lastPickDate": "2026-12-24",
   "lastPickCount": 5,
   "lastNote": "Found full 5 high-conviction setups (≥ 68/100).",
-  "updatedAt": "2026-12-24T09:55:50.245Z",
+  "updatedAt": "2026-12-24T19:20:05.967Z",
   "dataAsOf": "2026-12-24"
 }

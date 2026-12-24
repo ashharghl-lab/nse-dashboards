@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:55:49.899Z",
+  "generatedAt": "2026-12-24T19:20:05.751Z",
   "dataAsOf": "2026-12-24",
   "counts": {
     "scanned": 728,
-    "totalTracked": 188,
+    "totalTracked": 189,
     "fresh10d": 46,
     "vcpCount": 42,
     "pocketCount": 34,
     "bo52Count": 100,
     "coilingCount": 42,
-    "accumCount": 18,
-    "deliveryDays": 30
+    "accumCount": 23,
+    "deliveryDays": 31
   }
 }

@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-24T09:55:43.609Z",
+  "generatedAt": "2026-12-24T19:20:00.949Z",
   "dataAsOf": "2026-12-24",
   "counts": {
     "scanned": 749,
-    "totalLeaders": 278,
-    "primeEntry": 12,
-    "buyZone": 66,
-    "watchWait": 98,
+    "totalLeaders": 277,
+    "primeEntry": 7,
+    "buyZone": 71,
+    "watchWait": 97,
     "extended": 89,
     "broken": 13,
-    "h3y": 196,
+    "h3y": 195,
     "h2y": 88,
-    "h1y": 149,
-    "h6m": 100
+    "h1y": 150,
+    "h6m": 101
   }
 }

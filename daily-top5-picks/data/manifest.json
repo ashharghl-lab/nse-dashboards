@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-24T09:55:50.245Z",
+  "generatedAt": "2026-12-24T19:20:05.967Z",
   "dataAsOf": "2026-12-24",
   "summary": {
     "totalPicks": 17,
     "todayCount": 5,
     "totalDays": 4,
-    "winRatePct": 35.29,
-    "avgRetPct": -0.27,
-    "avgAlphaPct": 0.53,
+    "winRatePct": 41.18,
+    "avgRetPct": -0.21,
+    "avgAlphaPct": -0.42,
     "bestPick": {
       "symbol": "TIPSMUSIC",
-      "retPct": 4.42
+      "retPct": 4.56
     },
     "worstPick": {
       "symbol": "WELCORP",
-      "retPct": -3.28
+      "retPct": -3.2
     },
-    "qualifiedPool": 6,
+    "qualifiedPool": 3,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,
