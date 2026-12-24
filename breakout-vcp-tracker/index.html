@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Breakout, VCP &amp; Pocket Pivot Scanner — NSE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">BV</div>
+        <div>
+          <h1>Breakout, VCP &amp; Pocket Pivot Scanner</h1>
+          <div class="brand-sub">
+            <span class="pill-tag emerald">VCP 21.8% Post-Tax · Pocket Pivot -14.7% DD</span>
+            <span class="pill-tag violet">Official NSE Delivery % Overlay</span>
+            <span id="asOfBadge" class="as-of">Loading…</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a class="btn btn-link hub" href="../index.html">Hub ⌂</a>
+        <a class="btn btn-link amber" href="../daily-top5-picks/index.html">Top-5 Picks ↗</a>
+        <a class="btn btn-link cyan" href="../momentum-pullback-tracker/index.html">Mom Pullback ↗</a>
+        <a class="btn btn-link emerald" href="../multibagger-camarilla-dashboard/index.html">Multibagger ↗</a>
+        <a class="btn btn-link violet" href="../camarilla-annual-screener/index.html">Annual S3 ↗</a>
+        <a class="btn btn-link orange" href="../camarilla-s3-screener/index.html">Monthly S3 ↗</a>
+        <a class="btn btn-link teal" href="../market-intel-dashboard/index.html">Intel ↗</a>
+        <button id="exportBtn" class="btn btn-secondary" type="button">Export CSV</button>
+        <button id="guideBtn" class="btn btn-secondary" type="button">Guide</button>
+        <button id="themeBtn" class="btn btn-icon" type="button" title="Toggle theme">☀</button>
+      </div>
+    </header>
+
+    <nav class="nav-tabs">
+      <button class="nav-tab active" data-tab="fresh" type="button">1. Fresh Signals (≤10d) <span class="tab-count" id="cntFresh">0</span></button>
+      <button class="nav-tab" data-tab="matrix" type="button">2. Active Tracking Matrix <span class="tab-count" id="cntMatrix">0</span></button>
+      <button class="nav-tab" data-tab="coil" type="button">3. Coiling Pre-Breakout <span class="tab-count" id="cntCoil">0</span></button>
+      <button class="nav-tab" data-tab="accum" type="button">4. Delivery Accumulation <span class="tab-count" id="cntAccum">0</span></button>
+      <button class="nav-tab" data-tab="journal" type="button">5. My Watchlist &amp; Journal <span class="tab-count" id="cntJournal">0</span></button>
+    </nav>
+
+    <section class="kpi-strip">
+      <div class="kpi accent-emerald"><span class="k">Fresh (≤10d)</span><strong class="emerald" id="kFresh">—</strong><span class="sub">Actionable breakouts</span></div>
+      <div class="kpi accent-cyan"><span class="k">VCP Tight-Base</span><strong class="cyan" id="kVcp">—</strong><span class="sub">21.8% post-tax · -17.6% DD</span></div>
+      <div class="kpi accent-violet"><span class="k">Pocket Pivot</span><strong class="violet" id="kPkt">—</strong><span class="sub">-14.7% DD · 1.66 Calmar</span></div>
+      <div class="kpi accent-amber"><span class="k">52WH Breakout</span><strong class="amber" id="kBo">—</strong><span class="sub">22.8% post-tax (>365d)</span></div>
+      <div class="kpi"><span class="k">Coiling Watch</span><strong id="kCoil">—</strong><span class="sub">Pre-breakout ≤13% base</span></div>
+      <div class="kpi"><span class="k">Smart Delivery</span><strong class="emerald" id="kAccum">—</strong><span class="sub" id="kDelDays">— NSE days</span></div>
+    </section>
+
+    <section class="filters-bar" id="filterBar">
+      <div class="filter-group">
+        <div class="pill-group" id="typeFilter">
+          <button class="pill active" data-val="all" type="button">All Signals</button>
+          <button class="pill" data-val="VCP_BO" type="button">🟢 VCP BO</button>
+          <button class="pill" data-val="POCKET_PIVOT" type="button">🟣 Pocket Pivot</button>
+          <button class="pill" data-val="BO_52WH" type="button">🟡 52WH BO</button>
+        </div>
+
+        <div class="pill-group compact" id="tierFilter">
+          <button class="pill active" data-val="all" type="button">All Caps</button>
+          <button class="pill" data-val="Smallcap 250" type="button">Small</button>
+          <button class="pill" data-val="Microcap 250" type="button">Micro</button>
+          <button class="pill" data-val="Midcap 150" type="button">Mid</button>
+          <button class="pill" data-val="Largecap 100" type="button">Large</button>
+        </div>
+      </div>
+
+      <div class="filter-right">
+        <select id="industrySelect" class="select-input compact"><option value="all">All Industries</option></select>
+        <label class="toggle-chip"><input type="checkbox" id="chkDeliv" /><span>Smart Deliv Only</span></label>
+        <label class="toggle-chip"><input type="checkbox" id="chkMulti" /><span>2+ Signals</span></label>
+        <select id="sortSelect" class="select-input compact">
+          <option value="newest">Sort: Signal Date (Newest)</option>
+          <option value="score">Sort: Setup Score</option>
+          <option value="retDesc">Sort: Return % (High→Low)</option>
+          <option value="relVol">Sort: Rel Volume</option>
+          <option value="delNow">Sort: Delivery %</option>
+          <option value="tight">Sort: Tightest 20D Base</option>
+        </select>
+        <input id="searchInput" class="search-input" type="search" placeholder="Search symbol / sector…" />
+      </div>
+    </section>
+
+    <main id="viewContainer"></main>
+
+    <footer class="footer">
+      <div class="disclaimer">
+        <strong>Disclaimer:</strong> Automated breakout &amp; NSE delivery research tracker for educational use only — not investment advice. Tapetide is not a SEBI-registered research analyst or investment adviser. Always verify fundamentals, pledges, RPTs, and auditor notes before investing.
+      </div>
+    </footer>
+  </div>
+
+  <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
+  <aside id="drawer" class="drawer hidden"><div id="drawerContent"></div></aside>
+
+  <div id="guideBackdrop" class="modal-backdrop hidden">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="drawer-head">
+        <h2>Backtest-Proven Breakout Rules (2022–2026)</h2>
+        <button id="closeGuideBtn" class="btn btn-icon" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="info-box">
+          <h3>Why These 3 Signals? (Exact 5-Year Backtest Results)</h3>
+          <ul>
+            <li><b>🟢 VCP Tight-Base BO</b> (<code>≤14%</code> 20D base, within 15% of 52WH, vol contraction, <code>≥1.5×</code> vol breakout): <b>23.5% pre / 21.8% post-tax · -17.6% DD</b> with <code>-25%</code> trail.</li>
+            <li><b>🟣 Pocket Pivot</b> (<code>≤12%</code> 20D base, <code>≥1.8×</code> vol, breaks 10D high in uptrend): <b>24.4% pre / -14.7% DD / 1.66 Calmar</b> — lowest drawdown of all tested strategies!</li>
+            <li><b>🟡 52WH Breakout</b> (breaks 252D high on <code>≥1.5×</code> vol): <b>24.2% pre / 22.8% post-tax</b> when holding <code>&gt;365d</code> and exiting on <code>&lt;200 DMA</code>.</li>
+            <li><b>Exit Rule:</b> Avoid tight <code>&lt;50 DMA</code> exits (cut returns from 24.2% → 15.3%). Use <b><code>-25%</code> trailing stop</b> or <b><code>&gt;365d + &lt;200 DMA</code></b> (12.5% LTCG).</li>
+            <li><b>Smart-Money Delivery Overlay:</b> Flags <code>Deliv % ≥ 1.35×</code> its 15D average or <code>≥ 55%</code> using official NSE Bhavcopy.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var src = location.protocol.startsWith("http")
+        ? "data/breakout_data.js?v=" + Math.floor(Date.now() / 60000)
+        : "data/breakout_data.js";
+      document.write('<script src="' + src + '"><\/script>');
+    })();
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

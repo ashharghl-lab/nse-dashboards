@@ -33,6 +33,7 @@ function main() {
   const intBundle = loadGlobal(path.join(ROOT, "market-intel-dashboard", "data", "intel_data.js"), "MARKET_INTEL_DATA");
   const mbBundle  = loadGlobal(path.join(ROOT, "multibagger-camarilla-dashboard", "data", "multibagger_data.js"), "MULTIBAGGER_DATA");
   const mpBundle  = loadGlobal(path.join(ROOT, "momentum-pullback-tracker", "data", "momentum_data.js"), "MOMENTUM_DATA");
+  const bvBundle  = loadGlobal(path.join(ROOT, "breakout-vcp-tracker", "data", "breakout_data.js"), "BREAKOUT_DATA");
 
   if (!monBundle && !mbBundle && !annBundle) {
     throw new Error("No upstream dashboard data found.");
@@ -62,8 +63,9 @@ function main() {
   const intBySym = new Map((intBundle?.stocks || []).map((r) => [r.symbol, r]));
   const mbBySym  = new Map((mbBundle?.stocks || []).map((r) => [r.symbol, r]));
   const mpBySym  = new Map((mpBundle?.stocks || []).map((r) => [r.symbol, r]));
+  const bvBySym  = new Map((bvBundle?.stocks || []).map((r) => [r.symbol, r]));
 
-  const allSyms = new Set([...annBySym.keys(), ...monBySym.keys(), ...intBySym.keys(), ...mbBySym.keys(), ...mpBySym.keys()]);
+  const allSyms = new Set([...annBySym.keys(), ...monBySym.keys(), ...intBySym.keys(), ...mbBySym.keys(), ...mpBySym.keys(), ...bvBySym.keys()]);
 
   // Load persistent ledger (never wipes past picks!)
   const ledger = fs.existsSync(LEDGER_FILE)
@@ -85,8 +87,9 @@ function main() {
     const intel = intBySym.get(sym) || null;
     const mb = mbBySym.get(sym) || null;
     const mp = mpBySym.get(sym) || null;
+    const bv = bvBySym.get(sym) || null;
 
-    const price = mb?.price ?? mp?.price ?? m?.latestClose ?? a?.latestClose ?? intel?.latestClose ?? null;
+    const price = mb?.price ?? mp?.price ?? bv?.price ?? m?.latestClose ?? a?.latestClose ?? intel?.latestClose ?? null;
     if (!price || price <= 0) continue;
 
     // --- HARD SAFETY KILL SWITCHES ---
@@ -161,6 +164,12 @@ function main() {
       const r1Txt = mp.ret1y != null ? `1Y ${mp.ret1y > 0 ? "+" : ""}${mp.ret1y}%` : "";
       reasons.push(`Mom Pullback: ${mp.stageLabel} — ${mp.primaryHorizon} (${r3Txt}${r1Txt}), @ ${mp.supports.join(" + ") || "support"}, RSI ${mp.rsi}`);
     }
+
+    if (bv?.latestSig && bv.latestSig.daysAgo <= 12) {
+      alignPts += bv.latestSig.type === "VCP_BO" || bv.latestSig.type === "POCKET_PIVOT" ? 8 : 5;
+      dashboards.push("Breakout/VCP");
+      reasons.push(`Breakout/VCP: ${bv.latestSig.label} on ${bv.latestSig.date} (${bv.latestSig.relVol}x vol, ${bv.latestSig.baseRange20Pct}% base${bv.latestSig.delAccum ? `, Deliv ${bv.latestSig.trigDelPct}%` : ""})`);
+    }
     alignPts = Math.min(35, alignPts);
 
     // Need confirmation from AT LEAST 2 dashboards!
@@ -176,6 +185,7 @@ function main() {
     if (above200) timePts += s200Rising ? 6 : 3;
     if (mp?.stage === "PRIME_ENTRY") timePts += 4;
     else if (mp?.stage === "BUY_ZONE") timePts += 2;
+    if (bv?.latestSig && bv.latestSig.daysAgo <= 10) timePts += 3;
     if (m?.triggerType === "touch" || a?.triggerType === "touch") timePts += 4;
     if (mb?.dd52h != null && mb.dd52h >= -28 && mb.dd52h <= -6) {
       timePts += 3;

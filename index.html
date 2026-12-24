@@ -51,7 +51,7 @@
     <header>
       <div>
         <h1>NSE Dashboards Suite</h1>
-        <div class="sub">All 6 cross-linked Indian equity research dashboards — accessible from any device.</div>
+        <div class="sub">All 7 cross-linked Indian equity research dashboards — accessible from any device.</div>
       </div>
       <div class="sched">Auto-updates Mon–Fri · 8:30 AM &amp; 6:30 PM IST</div>
     </header>
@@ -60,8 +60,15 @@
       <a class="card" style="--accent: linear-gradient(135deg,#f59e0b,#10b981)" href="daily-top5-picks/index.html">
         <div class="mark">T5</div>
         <h2>Daily Top-5 Picks &amp; Tracker</h2>
-        <p>Up to 5 highest-conviction stocks daily combining all 5 dashboards, with full reasons &amp; live outcome tracking.</p>
+        <p>Up to 5 highest-conviction stocks daily combining all 6 dashboards, with full reasons &amp; live outcome tracking.</p>
         <div class="meta"><span id="m-t5">Loading…</span><span class="open" style="color:var(--amber)">Open ↗</span></div>
+      </a>
+
+      <a class="card" style="--accent: linear-gradient(135deg,#10b981,#a78bfa,#f59e0b)" href="breakout-vcp-tracker/index.html">
+        <div class="mark">BV</div>
+        <h2>Breakout, VCP &amp; Pocket Pivot</h2>
+        <p>Tight-base VCP breakouts, Pocket Pivots (-14.7% DD), 52WH breakouts, coiling watch &amp; NSE delivery spikes.</p>
+        <div class="meta"><span id="m-bv">Loading…</span><span class="open" style="color:var(--emerald)">Open ↗</span></div>
       </a>
 
       <a class="card" style="--accent: linear-gradient(135deg,#22d3ee,#3b82f6)" href="momentum-pullback-tracker/index.html">
@@ -118,6 +125,7 @@
       }
     }
     loadMeta("m-t5", "daily-top5-picks/data/manifest.json", (j) => `As of ${j.dataAsOf || "—"} · ${j.summary?.todayCount ?? 0} today · ${j.summary?.totalPicks ?? 0} tracked`);
+    loadMeta("m-bv", "breakout-vcp-tracker/data/manifest.json", (j) => `As of ${j.dataAsOf || "—"} · ${j.counts?.fresh10d ?? 0} fresh · ${j.counts?.coilingCount ?? 0} coiling`);
     loadMeta("m-mp", "momentum-pullback-tracker/data/manifest.json", (j) => `As of ${j.dataAsOf || "—"} · ${j.counts?.primeEntry ?? 0} prime · ${j.counts?.totalLeaders ?? 0} leaders`);
     loadMeta("m-mb", "multibagger-camarilla-dashboard/data/manifest.json", (j) => `As of ${j.dataAsOf || "—"} · ${j.counts?.total || ""} stocks`);
     loadMeta("m-ann", "camarilla-annual-screener/data/manifest.json", (j) => `CY ${j.activeYear || "—"} · ${j.universeValid || ""} stocks`);

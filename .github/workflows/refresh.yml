@@ -29,32 +29,37 @@ jobs:
           node-version: "22"
 
       # Dependency order matters: Annual exports annual_zones.json -> Monthly uses it -> Market Intel reads both
-      - name: 1/4 Refresh Annual Camarilla S3 Screener
+      - name: 1/7 Refresh Annual Camarilla S3 Screener
         id: annual
         continue-on-error: true
         run: node camarilla-annual-screener/fetch_annual_data.mjs
 
-      - name: 2/4 Refresh Monthly Camarilla S3 Screener
+      - name: 2/7 Refresh Monthly Camarilla S3 Screener
         id: monthly
         continue-on-error: true
         run: node camarilla-s3-screener/fetch_data.mjs
 
-      - name: 3/4 Refresh Market Intel & Fundamentals
+      - name: 3/7 Refresh Market Intel & Fundamentals
         id: intel
         continue-on-error: true
         run: node market-intel-dashboard/fetch_intel.mjs
 
-      - name: 4/5 Refresh Multibagger + Dual Camarilla Cockpit
+      - name: 4/7 Refresh Multibagger + Dual Camarilla Cockpit
         id: multibagger
         continue-on-error: true
         run: node multibagger-camarilla-dashboard/fetch_multibagger.mjs
 
-      - name: 5/6 Refresh 3Y Momentum Pullback Tracker
+      - name: 5/7 Refresh 3Y Momentum Pullback Tracker
         id: mompb
         continue-on-error: true
         run: node momentum-pullback-tracker/fetch_momentum_pullback.mjs
 
-      - name: 6/6 Generate & Track Daily Top-5 Picks
+      - name: 6/7 Refresh Breakout, VCP & Pocket Pivot Scanner
+        id: breakout
+        continue-on-error: true
+        run: node breakout-vcp-tracker/fetch_breakout_vcp.mjs
+
+      - name: 7/7 Generate & Track Daily Top-5 Picks
         id: top5
         continue-on-error: true
         run: node daily-top5-picks/generate_top5.mjs
@@ -65,14 +70,15 @@ jobs:
           echo "Monthly:     ${{ steps.monthly.outcome }}"
           echo "MarketIntel: ${{ steps.intel.outcome }}"
           echo "Multibagger: ${{ steps.multibagger.outcome }}"
-          echo "DailyTop5:   ${{ steps.top5.outcome }}"
           echo "MomPullback: ${{ steps.mompb.outcome }}"
+          echo "BreakoutVCP: ${{ steps.breakout.outcome }}"
+          echo "DailyTop5:   ${{ steps.top5.outcome }}"
 
       - name: Commit & push updated dashboard data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add camarilla-annual-screener/data camarilla-s3-screener/data market-intel-dashboard/data multibagger-camarilla-dashboard/data daily-top5-picks/data momentum-pullback-tracker/data
+          git add camarilla-annual-screener/data camarilla-s3-screener/data market-intel-dashboard/data multibagger-camarilla-dashboard/data momentum-pullback-tracker/data breakout-vcp-tracker/data daily-top5-picks/data
           if git diff --cached --quiet; then
             echo "No data changes to commit."
           else

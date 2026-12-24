@@ -13,7 +13,7 @@
   };
 
   function dbBadge(name) {
-    const cls = /Annual/i.test(name) ? "ann" : /Monthly/i.test(name) ? "mon" : /Multi/i.test(name) ? "mb" : /Mom/i.test(name) ? "mp" : "int";
+    const cls = /Annual/i.test(name) ? "ann" : /Monthly/i.test(name) ? "mon" : /Multi/i.test(name) ? "mb" : /Mom/i.test(name) ? "mp" : /Break/i.test(name) ? "bv" : "int";
     return `<span class="db-pill ${cls}">✓ ${esc(name)}</span>`;
   }
 

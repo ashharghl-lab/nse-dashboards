@@ -115,6 +115,7 @@ code { background: var(--surface-3); padding: 1px 5px; border-radius: 4px; font-
 .db-pill.mb { background: var(--emerald-soft); color: var(--emerald); }
 .db-pill.int { background: var(--teal-soft); color: var(--teal); }
 .db-pill.mp { background: var(--cyan-soft); color: var(--cyan); }
+.db-pill.bv { background: rgba(16,185,129,0.22); color: var(--emerald); }
 .tag { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 5px; }
 .tag.ok { background: var(--emerald-soft); color: var(--emerald); }
 .tag.warn { background: var(--amber-soft); color: var(--amber); }
