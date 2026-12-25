@@ -1,8 +1,8 @@
 {
   "monthKey": "2026-12",
   "label": "December 2026",
-  "dataAsOf": "2026-12-24",
-  "generatedAt": "2026-12-25T09:57:29.241Z",
+  "dataAsOf": "2026-12-25",
+  "generatedAt": "2026-12-25T19:06:43.978Z",
   "macro": [
     {
       "group": "indices",
@@ -2374,11 +2374,11 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Indian Market Weekly Wrap: Nifty Ends Eight-Week Losing Streak As TCS, RBI And Oil Drive Volatility",
-      "source": "Dalal Street Investment Journal",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSkY0aFRJZzVzQUdibU82QVdOLWlST1kwWXdFanZ2c0dSSnhjTTExYUNFZWNfc0VjU2ZOR2hIQWpmUHBxY0F6b3dobGd3OUZUSTNKMjNEUjZ3bVUyMEpEVzV0ZWQybEwwb1dpTmtUSk9FMUlHRlBnOFYyWkkyNGZSZFE2LWR2QXlZQUpBMWs1SkhHY2k4YmJMTEZGM3pBNDllUkFuNGdGQnEwMk1fQ2JmY016OThPMER2R1lzZEI2dnRyQmc2LUxyRmVQdHRvcUJJZmhGZnhKOWo5QnRNT2V1dldFUm9VbzQ?oc=5",
-      "date": "2026-10-10",
-      "ts": 1791615600000,
+      "title": "Share Market News: Nifty 50 Outlook & Prediction",
+      "source": "Liquide Blog",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYWl3bzY2TEl0WEJaRWtLS0ZfV1l4NU5pdzJFbTl0NDgwZ2VEWHBBYzdBUGFXYnFYRGdRZm1UMHhPZjA0Y1VHSXowUkROclY5cDNwZ2VYMURJN0kxV0ZzSHpFcEI0TWtLMlpKd2ZwVlRMQm02S1hiRVFnVjQzaFNFenRXZC1KVm9KbTdrd29MWUh2blh6Z3dvU1Nn?oc=5",
+      "date": "2026-10-18",
+      "ts": 1792306800000,
       "sentiment": "neutral"
     },
     {
@@ -2390,11 +2390,11 @@
       "sentiment": "neutral"
     },
     {
-      "title": "First RBI Rate Hike in 3.5 Years? Why a Falling Rupee Is Forcing the Issue",
+      "title": "Saudi Pipeline Shut, Houthis Advance: Why Nifty Faces Fresh Oil Risk",
       "source": "NiftyTrader",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCbnp4X3pZZ1VZdFFJcHI2elVJNmMweFdIMEdJUEV2OVFRUG5WR3lZclgzX2lacUpMSGVPSlNGTnhVRWJXZUlfRmJfUGhlMktpUlhQMERYZlhpSmY2M2d2Nk93aVBIMFlNdXBIWEdaQVV0a2Fjd1JV?oc=5",
-      "date": "2026-10-07",
-      "ts": 1791356400000,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNUNiQjJ0dmNtbDhvV3ljSXd0aG1pX2IycHF0WDdEMmd6c1dqYWcyZEpaeGdlbkJPdVJDRlp6aFpCamt0TnlxeDFYallKUTYyWEJfbGNYTmVFZEhuM2o3MXRVQVc4N1p6LU5DRmpSMy1INzF3TEdRSzNnTTRBRnZSeTJkSHNxMDF6?oc=5",
+      "date": "2026-09-12",
+      "ts": 1789196400000,
       "sentiment": "neutral"
     },
     {
@@ -2416,7 +2416,7 @@
       "latestClose": 5300,
       "retPct": -2.08,
       "peakPct": 1.79,
-      "readinessScore": 58.73,
+      "readinessScore": 59.51,
       "delPct": 62.2,
       "latestDelPct": 41.29,
       "hasGoldenConfluence": true,
@@ -2426,7 +2426,7 @@
       "s4": 5151.85,
       "r3": 5890.23,
       "rsi": 37.94,
-      "rsVsNifty": -5.26,
+      "rsVsNifty": -3.69,
       "sectorRank": 9,
       "status": "Below S3",
       "scope": "monthly",
@@ -2546,8 +2546,16 @@
           "title": "Interglobe Aviation Share Price - Live NSE: INDIGO Stock Price & Chart",
           "source": "Upstox",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjamxKNHRzV3pMT2NjN2IxVlE3SmI1Rk56SEczNl92RXJ2Z1JQSVZuVzMwdW93MjJUU1JSbHVsUG1oeVBOMFUzOEdRdVQyYU9YV2Q5UFVVYjhIUTlVWGJVUFR6MmNZR3dnLUNRb0JXNA?oc=5",
-          "date": "2026-12-24",
-          "ts": 1798139956000,
+          "date": "2026-12-25",
+          "ts": 1798175073000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "InterGlobe Aviation Limited (INDIGO.NS) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RZVJkQmFBVnZqMmlrNjFnZ3NUb2ZveTJsaWlQOXdkUDZQSVlBV1JjMV82TWo0aVA4bGtGd3drMnRXWXZTR1BmS0c4LVhBcV9DLW82MVpsR0Y?oc=5",
+          "date": "2026-12-23",
+          "ts": 1798025375000,
           "sentiment": "neutral"
         },
         {
@@ -2573,14 +2581,6 @@
           "date": "2026-12-08",
           "ts": 1796716800000,
           "sentiment": "neutral"
-        },
-        {
-          "title": "IndiGo Share Price Falls Over 2% as Adani Group Eyes Investment in India's Aviation Sector",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNXVKdmFFdG9ZbXd3MHJ2c2FYb1Byd2pCVFRmQ3UxcU0xLTE5U0tJcFhWU2pGTHhpWEZPMmowVTZBbnQ0M2N2N0VlbkFLaHlmNEpoT0V3NmdKejlaeEJvQlFGcC0xVmo4ampvWURIRTQ2azJiREt6VmtBZTBuVGpSTS1BUWdaLURrUnVuZEl3b1JUc3JfcFRtWW9oUmdYWnpaWU5VbmNlUjRaYThlc3J1el9KbHdRZw?oc=5",
-          "date": "2026-11-30",
-          "ts": 1796025600000,
-          "sentiment": "neutral"
         }
       ],
       "newsSentiment": {
@@ -2603,7 +2603,7 @@
       "latestClose": 2749.3,
       "retPct": -0.11,
       "peakPct": 1.53,
-      "readinessScore": 75.86,
+      "readinessScore": 74.66,
       "delPct": 63.66,
       "latestDelPct": 62.15,
       "hasGoldenConfluence": true,
@@ -2613,7 +2613,7 @@
       "s4": 2613.56,
       "r3": 2940.92,
       "rsi": 45.31,
-      "rsVsNifty": 3.39,
+      "rsVsNifty": 0.99,
       "sectorRank": 1,
       "status": "Holding S3",
       "scope": "monthly",
@@ -2782,41 +2782,41 @@
       }
     },
     {
-      "symbol": "BALRAMCHIN",
-      "companyName": "Balrampur Chini Mills Ltd.",
-      "industry": "Fast Moving Consumer Goods",
+      "symbol": "TBOTEK",
+      "companyName": "TBO Tek Ltd.",
+      "industry": "Consumer Services",
       "triggerDate": "2026-12-21",
-      "triggerClose": 641.9,
-      "latestClose": 646.9,
-      "retPct": 0.78,
-      "peakPct": 1.76,
-      "readinessScore": 57.89,
-      "delPct": 56.93,
-      "latestDelPct": 45.98,
-      "hasGoldenConfluence": false,
-      "annualZone": "Above Ann R3",
-      "rrRatio": 1.36,
-      "s3": 638.66,
-      "s4": 608.21,
-      "r3": 699.54,
-      "rsi": 45.23,
-      "rsVsNifty": 7.82,
-      "sectorRank": 11,
-      "status": "Holding S3",
+      "triggerClose": 1518.8,
+      "latestClose": 1476.4,
+      "retPct": -2.79,
+      "peakPct": 0.62,
+      "readinessScore": 58.02,
+      "delPct": 41.9,
+      "latestDelPct": 51.54,
+      "hasGoldenConfluence": true,
+      "annualZone": "Ann S3–P Zone",
+      "rrRatio": 2.65,
+      "s3": 1484.91,
+      "s4": 1437.23,
+      "r3": 1580.28,
+      "rsi": 38.96,
+      "rsVsNifty": 1.64,
+      "sectorRank": 3,
+      "status": "Below S3",
       "scope": "monthly",
       "inFoBan": false,
       "deals": [],
       "fundamentals": {
         "basis": "consolidated",
-        "url": "https://www.screener.in/company/BALRAMCHIN/consolidated/",
-        "marketCapCr": 13691,
-        "pe": 32.6,
-        "bookValue": 224,
-        "divYield": 0.62,
-        "roce": 9.27,
-        "roe": 9.52,
-        "high52": 781,
-        "low52": 393,
+        "url": "https://www.screener.in/company/TBOTEK/consolidated/",
+        "marketCapCr": 16032,
+        "pe": 56.5,
+        "bookValue": 160,
+        "divYield": 0,
+        "roce": 18.3,
+        "roe": 17.5,
+        "high52": 1772,
+        "low52": 1004,
         "latestQuarter": "Sep 2026",
         "quarterLabels": [
           "Sep 2025",
@@ -2826,51 +2826,51 @@
           "Sep 2026"
         ],
         "sales": {
-          "latest": 1876,
-          "qoqPct": 14.6,
-          "yoyPct": 12.27,
+          "latest": 866,
+          "qoqPct": -6.48,
+          "yoyPct": 52.46,
           "trend5": [
-            1671,
-            1454,
-            1604,
-            1637,
-            1876
+            568,
+            784,
+            814,
+            926,
+            866
           ]
         },
         "netProfit": {
-          "latest": 102,
-          "qoqPct": 131.82,
-          "yoyPct": 88.89,
+          "latest": 76,
+          "qoqPct": -8.43,
+          "yoyPct": 11.76,
           "trend5": [
+            68,
             54,
-            113,
-            160,
-            44,
-            102
+            60,
+            83,
+            76
           ]
         },
         "opm": {
-          "latest": 9,
-          "qoqPct": 28.57,
-          "yoyPct": 28.57,
+          "latest": 16,
+          "qoqPct": 6.67,
+          "yoyPct": 0,
           "trend5": [
-            7,
-            14,
-            18,
-            7,
-            9
+            16,
+            13,
+            13,
+            15,
+            16
           ]
         },
         "eps": {
-          "latest": 4.83,
-          "qoqPct": 131.1,
-          "yoyPct": 80.9,
+          "latest": 7,
+          "qoqPct": -8.85,
+          "yoyPct": 12.54,
           "trend5": [
-            2.67,
-            5.62,
-            7.9,
-            2.09,
-            4.83
+            6.22,
+            4.94,
+            5.53,
+            7.68,
+            7
           ]
         },
         "shareholdingQ": {
@@ -2881,91 +2881,90 @@
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 42.79,
-          "promoterChg": -0.07,
-          "fii": 8.96,
-          "fiiChg": -0.37,
-          "dii": 30.92,
-          "diiChg": 1.83,
-          "public": 17.32,
-          "publicChg": -1.39,
-          "fiiYoY": -2.24,
-          "diiYoY": 3.33,
-          "promoterYoY": -0.07
+          "promoter": 44.4,
+          "promoterChg": 0,
+          "fii": 22.52,
+          "fiiChg": -6.41,
+          "dii": 27.21,
+          "diiChg": 6.12,
+          "public": 4.43,
+          "publicChg": 0.41,
+          "fiiYoY": -8.21,
+          "diiYoY": 8.31,
+          "promoterYoY": 0
         },
         "shareholdingY": {
           "periods": [
-            "Mar 2024",
             "Mar 2025",
             "Mar 2026",
             "Sep 2026"
           ],
           "latestPeriod": "Sep 2026",
-          "promoter": 42.79,
-          "promoterChg": -0.07,
-          "fii": 8.96,
-          "fiiChg": -1.47,
-          "dii": 30.92,
-          "diiChg": 3.25,
-          "public": 17.32,
-          "publicChg": -1.71,
-          "fiiYoY": -4.56,
-          "diiYoY": 10.01,
-          "promoterYoY": -0.1
+          "promoter": 44.4,
+          "promoterChg": 0,
+          "fii": 22.52,
+          "fiiChg": -7.19,
+          "dii": 27.21,
+          "diiChg": 6.87,
+          "public": 4.43,
+          "publicChg": 0.56,
+          "fiiYoY": null,
+          "diiYoY": null,
+          "promoterYoY": null
         },
         "pledgePct": null
       },
       "news": [
         {
-          "title": "Balrampur Chini Mills Ltd Market Cap – NSE:BALRAMCHIN",
+          "title": "TBO Tek Ltd. Market Cap – NSE:TBOTEK",
           "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91TFFrWXVJQzIzbDVFOEs4RjhUdjBjZGpMaE1tblRTSTdGUGVpYlpTYjJnaGdWMVpfUTBvalgzdnFRSkJMZC00d3hkeW5IT0VGbVcwMF9NbW13em1xakZkY2hEMU96U203cmRfVGx4TE1aTW5sbzJtU3JuTEtwZw?oc=5",
-          "date": "2026-12-24",
-          "ts": 1798114588000,
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Bc1Q0c0tDTW5HdGlhUm51TXBNVzh0UTZYWEd6dUJxTXl4WS12WV9TUVpYa1o0bXRqRDNWRU1SNXAzXzUxVGp6VmpXVHNWZVQwaEZQUnJoQjh2b2E2RlU2ZGdDZ2VLanJFdWVCYnN6MXVvUURkZmVLUg?oc=5",
+          "date": "2026-12-22",
+          "ts": 1797959702000,
           "sentiment": "neutral"
         },
         {
-          "title": "Trade Spotlight: How should you trade Balrampur Chini Mills, Canara Bank, PNB Housing Finance, Meesho,...",
+          "title": "TBO Tek shares gain 3%; Nuvama initiates 'Buy' with Rs 2,200 target",
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUJKMTVLeG5ER1I5VnBzQ2wwd0ZMZzd5WFBkUmpmMmhfMGR3SmJlZUVvdkZNTTk2Yng0MTEzQzdJTHR1blJwRUVPSkFBT1Z4MHFNNFA2a0thTEd4ZU9hanVFZmF2cUpWczAwVEw5WVRqRkJXM0t3S1Z0TWp6ZVFFLW90TTkta19fcTVyZGhsWXRvS2RUZU1IQW94cGVKTlNNZm0ybkhVY1NnbF9EcEV3Z2FGWUloYVRQUU5zSGt3am1HU2REcGtyT0dWcGVMWGvSAdQBQVVfeXFMTlVacWJxb2tFekwtN3lXcDZkczJqMDdHYTF2THBMTFg5em1rWHRhWXZrQm5MUWdLeWRyNmVkcmhUTnhqRGxCbDB3bHV0a210c0NqcGtMdUFyQVE0MVFjTnl5c2E5YWhvby1FdnhTYXNVZzlmbjViZ0xoWUxvQy1KMUFUaXhPa2wtNVFkaU1iQWQzazVlRlR4ZTVJVFZnX2EwWlJPb0t0M1l5TmpzLVBTTGh6NVM4QlYwYmlxZFVyX2ZNT1B3X1NwV1o2RGR1SU5yMnFFQ1E?oc=5",
+          "date": "2026-10-01",
+          "ts": 1790838000000,
+          "sentiment": "positive"
+        },
+        {
+          "title": "TBO Tek Ltd Share Price Today NSE/BSE Charts",
+          "source": "Alice Blue",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZMWVpMEZjY1FfY1gxN1hVRk53dk8xOU5ScjZ6S1cyVHhEaTF3YVR3d1hRZGswSy1MazQ5ZVJ6TEF3VzZ6YjJtblNqN2IxazVrZEMxVkhJX0hQUU50bm1JVmx0TjlKNEcy?oc=5",
+          "date": "2026-08-25",
+          "ts": 1787681711000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Buy TBO Tek; target of Rs 1850: Motilal Oswal",
           "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNOGhwQm5DY0lQTXNJcEIwLVVMY29ZMUU4WHlReE1CWDlycmlPZkRYSXpqUEpEQms5ZXdMSWdpM2xZZjFhMWc3T2Fpaml1NnA2NE10Sy1CYmVTLVJwbnhycUktejFuamJXUWp2cFVTWldPVEpmZUdfUFd2Z3BWWEVvRGI2TXI4UDhZMDF0VnlZdHdLMGFRYkJqSElSZXR2bWctc3Q3RWZCdkhoeFEzZllNanNEWDBRUmg4cmFTbEcycVJyTmVZNEhCcHRZTXR0WGlnT0pPMWdWVjVydGVRT1FmQjZuOXhIaVNCRzk1Y1BYMWtKaVh5ci1UMzNoYWwyTjJ0T1Nqd2U5dGdHWmdGeXk4ejZaWFh0d0FrQWRHaWw2UkbSAaYCQVVfeXFMUGE5MXUxcVp0czFVOENFdU13WXB6dGYzaWtEV1pNamVmUEFueGNXVkx0NTZ2emNIQk9IU1ZGNTlYcHdFWi0zd3MyTGlmWE5IclhwMzloc3I5YlJqWXh4alV1ZzNVdGd6Rjgzc3NweWhYbVotckl1WUNFaW01eC1vR0w2eU44OWRIdm0wTlYzTXdKc0dsdUdzenh0aEFnSVlmN09CcW50VEo2NHdiZ3l1YmxETy15ZS1pQlVmVXBVZWJoRzBPTWttTEVSVVo0RFJoaGE3bW9CY3JPcUpheHBQaWNyRW9kY3hxSjNaUmZiQmJ2cW9XWHBuTzFXc1lCdkZHclFONkZSM1FfWFREUWhDbVhnTVp5djRWdHllU3NnNkppc3NGUFd3?oc=5",
-          "date": "2026-10-14",
-          "ts": 1791961200000,
-          "sentiment": "neutral"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHdqdC16NExQeEJGSFlVeWNQQnk5Qm9RT0xSTXNlbmg3TFBHUy1kR2NPclRuS29tdUN1SjZ4REdRNV9aa05lQXR1dVRhaktYREhNUjBvbWxxOW4wQW0zRGNTc0pId0doc3NSQWh5b29Kdy1mMUJ1d09oLUExd184U3llY3JNamdBYnlKT1UyZk9jczZmbEpwb2RoMFhVUHNKQlHSAacBQVVfeXFMTW10b3d3dE9LUzRiU1hiVjVaWlhQU2taY1ppYnpxLXRfY2ZQS3kwbVItdjh4YWVKcDBobUpURmFIY3BySzVTQUxZXzJtWmoxRks3Q1FvaGlBSVQ2allBZ3pNZFpValFuQW55R2Z5akpJc2V4TGl3LVI2ZVVaNmx4dDFMNWo2SVFhYlQ5dllZZElScW9jaTFJSFRwdlROUTktaTg0VnhEeDg?oc=5",
+          "date": "2026-07-31",
+          "ts": 1785481200000,
+          "sentiment": "positive"
         },
         {
-          "title": "Stock Alert: RCF, SAIL, JSW Energy, Augmont Enterprises, Balrampur Chini Mills",
+          "title": "Motilal Oswal initiates coverage on TBO Tek with 'Buy', sees 28% upside",
           "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOelFJTzNzTEY1OWNlUFA0RkJDT3NNRHBwT2Q3UGJqYjJYX0NzRF92NTdzWFRfc0tLUk9OTDdkMktLa3B1eUpYMEg4TXJOQnZiQVJPRjVyRkgtcEtzQ0FaM19YcjNKbmlCTzNoQkRjd2xUb0tQY3NtYk1lSDdyMlJlM2FZdGsxbVprOF9aZHJyaG5NTjRGT3N0X1Iza1RMUks2Y1E3TEpIakZfazd4dkM2RzFXbFI0TW9IeW1RZGhudkJtdjB6TVBaSjZVMEpwTlFsTUJfNzAwcm40RGhkR0NsQldXQ1hMa3hZUDNF0gHwAUFVX3lxTE5uaUpqa1hfZDV1MWRNb2xMZTRlT1NST2hwUHFzNlh1MmIxWmZfY3h5dmdlTXFOMFZadHY3eXdONWZ6ODVDUHlCNUI2U1d1U0VvMll0Vk41WjZERTk4a1NjcE80TFJfYk1lbGNmWWVTZWN0WFlYSTU3RWQ0ZWYtc0tPWmpybHBxeUVkcFB1TTdCeFVhMUJ4c1JlTmpSQmZlN2J3Z2Z6cUJpRUg4UzhjMHJKWGNXdTFzQkJ2X28xU2RRU3NRdG14QVJmaGRHemtEWDNuZk85UDkyUVRCRFFKa0M5cE8tZTh3dlFMcExJSi1IaA?oc=5",
-          "date": "2026-09-28",
-          "ts": 1790578800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Balrampur Chini Mills share price up over 10% in 5 days - What's sweetening up stock investors | Explained",
-          "source": "Livemint",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQUZzUUxsTjduNWVOa011djRqYTFXUXYwX082Z2pDc3I2NFZUOWY2VmNNdlNXU2RvaDVaZ25ES3lXaTdPUllzcUtSYlhjRTlvZ0hZWmF0M3lTWjROTjZWOHRvNHFOVDh4dDdQRXpocm8zX1ZpR0xzSkRaeDlTaDFSR2lMUDc5U2lneG1CSVlhMl96QkdpdFkwbWViYnNUY1NZTlZYQmV0TlU2dFBjVVY4ZE00MllFaHJwNTltR3VGaHBKRGZBV0pHMWVOLXBzcTJ6ZGoyYUlJSjBpSXJ1OHpxWU5iNjJJS250a0RMb0pneWc2WUd5RUg3cko0UXJGQknSAYQCQVVfeXFMUF8tNzBHYkFoYUl3aUFDS0hMTlB0ci1lQVNIY1ZrdVF6MVlGSS1VenhzRHVEbEpEcElkTkpBc0trRWJLNHZ1Y1FRYXFmOTlIX2tYWkNINHN2el9NdHVMZzhSb2tteDdBdEdYUmdKSGRjallZaDBmcHlULWFvZmUyY1pkM3ctWVp6SGxZak9YM2JRNHZtVmdWeEtVMmhSSlBfUXJsaFYxczR4dG44aGd3cmNsUTcyVnlqak1LNnpFcXF0ZnU4TWNyam1iM1M5bm8zT3EtMjJRekpmOXZLbEx4UnFnaEZ3QWhtVy16QWhUWUxmZUltVXpkZnlTMk93cEZ3cVhPc0w?oc=5",
-          "date": "2026-08-24",
-          "ts": 1787554800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Balrampur Chini Mills receives ESG rating of 72 from NSE Sustainability",
-          "source": "ChiniMandi",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd1J2ZWxuenpXRzdxbFU5RUxBNVhTSXNNSUpjd2UyZGZ0Y28zdXRvME91cmdKVXpKcEVxUG1vamJ3cnlXOWZmWFRWVndpWk1XU0JWdU5nalhwb1BxNUlpV3I0QnozbHE2S3lnWFZFOG5fbXhPaG00UHFGUEdqX3lubzI3dVA2VTlvY1VqT2gtc0JsdDV5ZVBwVGswUFY4c1o0?oc=5",
-          "date": "2026-05-08",
-          "ts": 1778223600000,
-          "sentiment": "neutral"
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFRFR1g5MWJNMFYyemtuUGVmQzAzM1BEVjc4eE41ZzBkaHFLcV8za1k2TzhIMVVWV1Nva2NBUEdac2NOWDdVYlpuMS1hQ3M3bU9sRzAxdmZabzNpNVAwcTh5R0ktRGZ6VWVUWWgwaVpRSzZ6ekpuZzFWbWxaOFBuU2lMdXpFamF1TlI4THBZZnJ0QjFMSmlQMXpqYkVUQ3I4R1lGTFFpclBEaHhXalAwNWJobzNxWm02WVVidWhucHhUdXZ4NHFXU0JrWmota0nSAdQBQVVfeXFMTUtJZGVEVTRRTmVQRWhYWjNWdGh6QW5hQzNwdE9icXVUMmg0VkVuTmZQWXJhZ3BCdF9WZV81dkJ3bF9fOFJsNzhEdHlOdE04d1phalpOWUl6QWZvRU5sS3hwNVRNbEhxWTR2dkxoUFVrTzNPSVk0QmthZUQyMng5amswV25tVTJPbl9teXd0SFlyYzREdVF2WHNnajU3Mm9sVTZ5U0pEWmdxNU9oRF9Wa0d0OFYtdlpGMS10LUlRM05vc0JEQkEwYjl1cS1FMjJ5d05CbXY?oc=5",
+          "date": "2026-03-25",
+          "ts": 1774422000000,
+          "sentiment": "positive"
         }
       ],
       "newsSentiment": {
-        "pos": 0,
+        "pos": 3,
         "neg": 0,
-        "neu": 5
+        "neu": 2
       },
       "links": {
-        "screener": "https://www.screener.in/company/BALRAMCHIN/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=BALRAMCHIN",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/BALRAMCHIN/"
+        "screener": "https://www.screener.in/company/TBOTEK/consolidated/",
+        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=TBOTEK",
+        "trendlynePledge": "https://trendlyne.com/equity/share-holding/TBOTEK/"
       }
     },
     {
@@ -2977,7 +2976,7 @@
       "latestClose": 1258,
       "retPct": -2.75,
       "peakPct": 2.04,
-      "readinessScore": 57.11,
+      "readinessScore": 57.07,
       "delPct": 48.63,
       "latestDelPct": 44.49,
       "hasGoldenConfluence": false,
@@ -2987,7 +2986,7 @@
       "s4": 1210.54,
       "r3": 1373.23,
       "rsi": 41.31,
-      "rsVsNifty": -0.55,
+      "rsVsNifty": -0.62,
       "sectorRank": 12,
       "status": "Below S3",
       "scope": "monthly",
@@ -3156,192 +3155,6 @@
       }
     },
     {
-      "symbol": "TBOTEK",
-      "companyName": "TBO Tek Ltd.",
-      "industry": "Consumer Services",
-      "triggerDate": "2026-12-21",
-      "triggerClose": 1518.8,
-      "latestClose": 1476.4,
-      "retPct": -2.79,
-      "peakPct": 0.62,
-      "readinessScore": 55.98,
-      "delPct": 41.9,
-      "latestDelPct": 51.54,
-      "hasGoldenConfluence": true,
-      "annualZone": "Ann S3–P Zone",
-      "rrRatio": 2.65,
-      "s3": 1484.91,
-      "s4": 1437.23,
-      "r3": 1580.28,
-      "rsi": 38.96,
-      "rsVsNifty": -2.45,
-      "sectorRank": 3,
-      "status": "Below S3",
-      "scope": "monthly",
-      "inFoBan": false,
-      "deals": [],
-      "fundamentals": {
-        "basis": "consolidated",
-        "url": "https://www.screener.in/company/TBOTEK/consolidated/",
-        "marketCapCr": 16032,
-        "pe": 56.5,
-        "bookValue": 160,
-        "divYield": 0,
-        "roce": 18.3,
-        "roe": 17.5,
-        "high52": 1772,
-        "low52": 1004,
-        "latestQuarter": "Sep 2026",
-        "quarterLabels": [
-          "Sep 2025",
-          "Dec 2025",
-          "Mar 2026",
-          "Jun 2026",
-          "Sep 2026"
-        ],
-        "sales": {
-          "latest": 866,
-          "qoqPct": -6.48,
-          "yoyPct": 52.46,
-          "trend5": [
-            568,
-            784,
-            814,
-            926,
-            866
-          ]
-        },
-        "netProfit": {
-          "latest": 76,
-          "qoqPct": -8.43,
-          "yoyPct": 11.76,
-          "trend5": [
-            68,
-            54,
-            60,
-            83,
-            76
-          ]
-        },
-        "opm": {
-          "latest": 16,
-          "qoqPct": 6.67,
-          "yoyPct": 0,
-          "trend5": [
-            16,
-            13,
-            13,
-            15,
-            16
-          ]
-        },
-        "eps": {
-          "latest": 7,
-          "qoqPct": -8.85,
-          "yoyPct": 12.54,
-          "trend5": [
-            6.22,
-            4.94,
-            5.53,
-            7.68,
-            7
-          ]
-        },
-        "shareholdingQ": {
-          "periods": [
-            "Dec 2025",
-            "Mar 2026",
-            "Jun 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 44.4,
-          "promoterChg": 0,
-          "fii": 22.52,
-          "fiiChg": -6.41,
-          "dii": 27.21,
-          "diiChg": 6.12,
-          "public": 4.43,
-          "publicChg": 0.41,
-          "fiiYoY": -8.21,
-          "diiYoY": 8.31,
-          "promoterYoY": 0
-        },
-        "shareholdingY": {
-          "periods": [
-            "Mar 2025",
-            "Mar 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 44.4,
-          "promoterChg": 0,
-          "fii": 22.52,
-          "fiiChg": -7.19,
-          "dii": 27.21,
-          "diiChg": 6.87,
-          "public": 4.43,
-          "publicChg": 0.56,
-          "fiiYoY": null,
-          "diiYoY": null,
-          "promoterYoY": null
-        },
-        "pledgePct": null
-      },
-      "news": [
-        {
-          "title": "TBO Tek Ltd. Market Cap – NSE:TBOTEK",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Bc1Q0c0tDTW5HdGlhUm51TXBNVzh0UTZYWEd6dUJxTXl4WS12WV9TUVpYa1o0bXRqRDNWRU1SNXAzXzUxVGp6VmpXVHNWZVQwaEZQUnJoQjh2b2E2RlU2ZGdDZ2VLanJFdWVCYnN6MXVvUURkZmVLUg?oc=5",
-          "date": "2026-12-22",
-          "ts": 1797959702000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "TBO Tek Limited (TBOTEK.NS) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3Q3BsUVdZUnc0bXZ2ZnNSMWZKeWF2V0NRbWlNLV9uMDByMkNCUUtMMjlETkJzbVFKSEdFdGp6amVTMTV0X2VfN01DY0cwY213MHhMc09PSEw?oc=5",
-          "date": "2026-12-18",
-          "ts": 1797588002000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "TBO Tek shares gain 3%; Nuvama initiates 'Buy' with Rs 2,200 target",
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUJKMTVLeG5ER1I5VnBzQ2wwd0ZMZzd5WFBkUmpmMmhfMGR3SmJlZUVvdkZNTTk2Yng0MTEzQzdJTHR1blJwRUVPSkFBT1Z4MHFNNFA2a0thTEd4ZU9hanVFZmF2cUpWczAwVEw5WVRqRkJXM0t3S1Z0TWp6ZVFFLW90TTkta19fcTVyZGhsWXRvS2RUZU1IQW94cGVKTlNNZm0ybkhVY1NnbF9EcEV3Z2FGWUloYVRQUU5zSGt3am1HU2REcGtyT0dWcGVMWGvSAdQBQVVfeXFMTlVacWJxb2tFekwtN3lXcDZkczJqMDdHYTF2THBMTFg5em1rWHRhWXZrQm5MUWdLeWRyNmVkcmhUTnhqRGxCbDB3bHV0a210c0NqcGtMdUFyQVE0MVFjTnl5c2E5YWhvby1FdnhTYXNVZzlmbjViZ0xoWUxvQy1KMUFUaXhPa2wtNVFkaU1iQWQzazVlRlR4ZTVJVFZnX2EwWlJPb0t0M1l5TmpzLVBTTGh6NVM4QlYwYmlxZFVyX2ZNT1B3X1NwV1o2RGR1SU5yMnFFQ1E?oc=5",
-          "date": "2026-10-01",
-          "ts": 1790838000000,
-          "sentiment": "positive"
-        },
-        {
-          "title": "TBO Tek Ltd Share Price Today NSE/BSE Charts",
-          "source": "Alice Blue",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZMWVpMEZjY1FfY1gxN1hVRk53dk8xOU5ScjZ6S1cyVHhEaTF3YVR3d1hRZGswSy1MazQ5ZVJ6TEF3VzZ6YjJtblNqN2IxazVrZEMxVkhJX0hQUU50bm1JVmx0TjlKNEcy?oc=5",
-          "date": "2026-08-25",
-          "ts": 1787681711000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Buy TBO Tek; target of Rs 1850: Motilal Oswal",
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHdqdC16NExQeEJGSFlVeWNQQnk5Qm9RT0xSTXNlbmg3TFBHUy1kR2NPclRuS29tdUN1SjZ4REdRNV9aa05lQXR1dVRhaktYREhNUjBvbWxxOW4wQW0zRGNTc0pId0doc3NSQWh5b29Kdy1mMUJ1d09oLUExd184U3llY3JNamdBYnlKT1UyZk9jczZmbEpwb2RoMFhVUHNKQlHSAacBQVVfeXFMTW10b3d3dE9LUzRiU1hiVjVaWlhQU2taY1ppYnpxLXRfY2ZQS3kwbVItdjh4YWVKcDBobUpURmFIY3BySzVTQUxZXzJtWmoxRks3Q1FvaGlBSVQ2allBZ3pNZFpValFuQW55R2Z5akpJc2V4TGl3LVI2ZVVaNmx4dDFMNWo2SVFhYlQ5dllZZElScW9jaTFJSFRwdlROUTktaTg0VnhEeDg?oc=5",
-          "date": "2026-07-31",
-          "ts": 1785481200000,
-          "sentiment": "positive"
-        }
-      ],
-      "newsSentiment": {
-        "pos": 2,
-        "neg": 0,
-        "neu": 3
-      },
-      "links": {
-        "screener": "https://www.screener.in/company/TBOTEK/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=TBOTEK",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/TBOTEK/"
-      }
-    },
-    {
       "symbol": "JUBLINGREA",
       "companyName": "Jubilant Ingrevia Ltd.",
       "industry": "Chemicals",
@@ -3360,7 +3173,7 @@
       "s4": 542.32,
       "r3": 596.36,
       "rsi": 69.71,
-      "rsVsNifty": 22.02,
+      "rsVsNifty": 20.48,
       "sectorRank": 10,
       "status": "Hit R3",
       "scope": "monthly",
@@ -3558,7 +3371,7 @@
       "latestClose": 3211,
       "retPct": -0.43,
       "peakPct": 1.9,
-      "readinessScore": 77.95,
+      "readinessScore": 78.8,
       "delPct": 46.31,
       "latestDelPct": 54.37,
       "hasGoldenConfluence": true,
@@ -3568,7 +3381,7 @@
       "s4": 3108.03,
       "r3": 3409.48,
       "rsi": 50.03,
-      "rsVsNifty": -1.18,
+      "rsVsNifty": 0.51,
       "sectorRank": 3,
       "status": "Holding S3",
       "scope": "monthly",
@@ -3685,19 +3498,19 @@
       },
       "news": [
         {
-          "title": "Trent (NSEI:TRENT) - Stock Analysis",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10ZXFSWWpaSGJlTFBzbEU2LV80WTlaX3lnU3JmVl9ET0d3V3owdEY0RF91UU1VR1poQWhaWVNfekIzTjBJR0NtMTRJeFpSVXhqdFh0TzN5WHFWZ1RXNF92elF1dG5EVno4UWJuTUJ3?oc=5",
-          "date": "2026-12-21",
-          "ts": 1797840000000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "Trent Share Price, Stock Price Today - NSE/BSE Live",
           "source": "NDTV Profit",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yVllBUmVFWk9TZ1hSSENZWE5BaWJjZ1VCUzlzMS11MmcyZ2F5SG5jYUF1emNuTTExUUFhOHowYWUxU3N3NnpiMEdiNllacVpRaEY1XzktUU8yT3V0cmhaQWVUbktLcmg5VXRLR3dn?oc=5",
           "date": "2026-12-19",
           "ts": 1797667200000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Trent (NSEI:TRENT) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WLTVEVEpDZFFUb0RRbUpkZGY0ZFZTeUxUQ18zNktXcGJPeWMzUFlXN0dMTUVka2Jtcm8zVmxXN0xUUG5oY2lzZXQyUVpRQ3lZMU1xT2tBZDJoSDdYRVFvcHRHWkVvWmZyWTdRS1ItdjJ2aDg2SGVz?oc=5",
+          "date": "2026-12-11",
+          "ts": 1796976000000,
           "sentiment": "neutral"
         },
         {
@@ -3745,7 +3558,7 @@
       "latestClose": 424.5,
       "retPct": -3.3,
       "peakPct": 4.77,
-      "readinessScore": 60.11,
+      "readinessScore": 58.68,
       "delPct": 77,
       "latestDelPct": 50.37,
       "hasGoldenConfluence": true,
@@ -3755,7 +3568,7 @@
       "s4": 424.07,
       "r3": 465.81,
       "rsi": 38.83,
-      "rsVsNifty": -3.39,
+      "rsVsNifty": -6.24,
       "sectorRank": 12,
       "status": "Below S3",
       "scope": "monthly",
@@ -3872,6 +3685,14 @@
       },
       "news": [
         {
+          "title": "Usha Martin Limited Market Cap – NSE:USHAMART",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kaVVoVENvVUpaVWZDMGxGamRWY3FmYkVDN1o3Vlc3aU9kcjFsOFkzQnc1cEtaa0hjcVRuYmFwMndpNWwxNVkwT0FCUkZSTjV6X3gzVkJIVVJBUTdtM2VnbHZkOHlaWjBieGl3SHQzUDE3Q2pTVjczZC1Bbw?oc=5",
+          "date": "2026-12-24",
+          "ts": 1798121357000,
+          "sentiment": "neutral"
+        },
+        {
           "title": "Usha Martin promoter Umil acquires 5,000 shares on Dec 15",
           "source": "scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd09XSTRabDBVenMwWjdhRWgyRlR6aFp2dEJ4YTlfblg4YVNqWEVlaW9DNFFnME9GSFFidmJJd0VWbFQ1NW5oTkVyYlNUV0VIMWpTc3o0UmE1SllvQzFxZ2FvekRQeVFPY0RhNEJhbW9DQnRmR1ZTZ0Z5WUoyemdZSVhaUmIyWGc1bnZ5aVBxcnpNUERVamhndWNtOVowZHB5LWJBX2NMZk5ZT3l6d0t2N1pHSWlsa2c?oc=5",
@@ -3881,10 +3702,10 @@
         },
         {
           "title": "Should You Be Adding Usha Martin (NSE:USHAMART) To Your Watchlist Today?",
-          "source": "Webull",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tbjJiNm5aQko4bzI2T0d3aHU0VzBubHMwVHdnNzJFTFphR2lTM2Z1VE9oX1lwaEFRa3NDVkNPVXZfWXdVYnVmcE11aS1DYWtEaThTY2lpeVc?oc=5",
-          "date": "2026-11-21",
-          "ts": 1795248000000,
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOajRQclRXMlhTTFlkMEFhMzM4dFRZRTk4Z1drZVdKeDJ4aF9kMk8wUkdCSmJ2azdsbFJNNWJEV1ZGZXZzaFVlVDh4cFFRSlcxRTdKdmYzNmhiNlUzQ010SnMtQVBoX0JvcHVKQ3VMNWJrMmVWOHo3ZmY5X3ZOZU9iY0kwUXo2c1V3Uzl1ZjNTU1pVUjRkNGI5U0NFcHM3dmEyOE5wTjE2RGJ3NDFEd0RxLVY1VmJUV05RZkJpYzV0bWxsTFRlVUdueHJXLUUtWU9zZVRKZDl30gHbAUFVX3lxTFB2YS1LQUMxTXJCU1FkeWFXOE1XSVlVSjZmRnBnX3oxTDdDT1hkdjVEMU5EMlM5SzNkS0ZVWWhPaXZZTTNybW1yTzBEcU9WU3VBT1FVbHM0dlVtbjNTUFhLdGlVX3o2QmZ0N2xwM283WXlMNF9sY29UblFwM0ZfLVhkWEI1TWZWLUhvd0VHMWk3RGRvd0JkUjQwODVULVNMYnpFVUVYZXpXNWhpQnF3bXVCdTlJZ0J4aUVLbzZsN2F0aDd2eWxiN2hnUHphRkRDZlgwVGlCcXhkMXJjRQ?oc=5",
+          "date": "2026-11-22",
+          "ts": 1795334400000,
           "sentiment": "neutral"
         },
         {
@@ -3893,14 +3714,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOcGRDN3NaOFkwX1BoV0R2N0EwWkpiUjdOUldtYXBid0FfTHdsVlVCTGZUYmFPdnJhTk9ObV9uUVJwWk95MDFGSUJiQkdFS1BBRFBTLWJ3dENaaTVvN1UtYXQ2ZWpqZjJ5TmJIWnJNOGVrR1VrUTFvbDhQbWJRMHctOWYzUXgwZXZPci1TWFczRVFONklvZW1sZlBpZnpmLUhUREttekl2dGNqVzVmaVo1V1hGcTBaTHFlV1E0V3hxWXVqYW05b3hKRU9sR0U3Y3B6bmVnbDg5UWtvX05HMzQ0NDBFLXhXY3BDclYzQVBZU2V4bFU4eDhPUDBUTVdNeDB1WmxpRkF3UkxRaWV1TTdoX2ttcVhRRFhDbHZ0WWJDTW42VW5SRkRLM2tCNNIBsAJBVV95cUxPNV9mVS1XdllpWnFGMGxVbmwzdGZWSl8zeTRqMnNqaGhPTUMwbURPejdIMDNUa2E0Q0dmTGlkMlFOeE0yU1BlcERKX21VaS02MndtR0s1VXVPeGY1bVd0RGd5LUdUNEc3cXFDQzBuWVI5WWU2TVl0RVd3d2xVWmFSVFFuS0hpYjRkTWpvWXRWYXVUenpMQTNoR3I0NEotMFdUaGUwWFk5bHQ3NFNXa2p2UFRjcTRwMVk1ZjdqQ3BHYXJfUk1DbGhPaWd5X0tJT0xOalJodkFxWUZUZTUzV2dLSTNJal9lNVNpTUluLU8xYlZScnI1eHdCanB6Nk05VDFFOXl3Y0xzN2toZk1hUXc1S1FKbUhKQmJabHNJVUlhaFJIZXd1cmdFb3VHam0tN1VF?oc=5",
           "date": "2026-09-23",
           "ts": 1790146800000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "USHAMART Forecast — Price Target — Prediction for 2027",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVSW9DMnJxX1lXZmFWUTU5cmRXdmVkWVJIT014RXVZNEswdmhhMko0Wm45ZW9VVVBEWU90UE5HTnFhWkNrUExfYVV5ZDlvRnJTMmFRcVRWdnF2ZGFRaXItMDc3Y0ZScFZmSWZrTGEyWjJOQ3YySHI1bUpvbw?oc=5",
-          "date": "2026-06-25",
-          "ts": 1782393044000,
           "sentiment": "neutral"
         },
         {
@@ -3932,7 +3745,7 @@
       "latestClose": 322.8,
       "retPct": -7.4,
       "peakPct": 1.32,
-      "readinessScore": 68.82,
+      "readinessScore": 68.65,
       "delPct": 48.22,
       "latestDelPct": 66.07,
       "hasGoldenConfluence": false,
@@ -3942,7 +3755,7 @@
       "s4": 327.35,
       "r3": 371.07,
       "rsi": 40.94,
-      "rsVsNifty": -7.66,
+      "rsVsNifty": -9.63,
       "sectorRank": 9,
       "status": "Below S3",
       "scope": "monthly",
@@ -4129,7 +3942,7 @@
       "s4": 4027.66,
       "r3": 4334.47,
       "rsi": 56.69,
-      "rsVsNifty": 8.7,
+      "rsVsNifty": 9.94,
       "sectorRank": 2,
       "status": "Hit R3",
       "scope": "monthly",
@@ -4254,14 +4067,6 @@
           "sentiment": "neutral"
         },
         {
-          "title": "Shriram Pistons & Rings renamed SPR Auto Technologies Limited",
-          "source": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOejhjeXBsQk5RN0lYeHY4cmFiWFhSNjZZVDI1dTVLQjlhR2x0anE2QTNHT3RZR3dEQTFtbzdlVU9Kb004WW1fOWVEdVU5WWVmR054cU1hN2VFRC1fNnlfMWRPTHd2S2tuaS0tRFpIdWFXaGJKZ2ktX0JkQzViZ0hMaWNuMEloVXRDeHpPcXBBZnloT1NBOU5lQWlqeXV0cEl4ZUNlNkZMYWRVMzNBQ1h0NHZZbnB6QUk?oc=5",
-          "date": "2026-12-23",
-          "ts": 1798066321000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "SPR Auto Technologies SHRIPISTON Trading Window Closed Q3 FY27",
           "source": "Kalkine India",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT0g5YURORWJ5bWhRRGdIVXhleG5vdm5Ld1NMZVRWWGhOMEFUSVoza0hSZmFsMTRBWUJEY090NkhEbTdkZnBVVVFzeVM3WnZBZ0o0VGI5T1BHZDhPcjhnYjZkWF8xRkpMcl91bG1WUjZvaW96QVNjdHdXWTFQX19NNUx2VklxTGNhbWc4Yl80QUducFZLSG5RVXpHNmwxTTJIVm1hY05jeGJWOUxkX1ZPX1laTkE5SDJxWmFCdEotbGJoZmxfc1Mzbjdjc3hrVTdCS0FIZk9hUQ?oc=5",
@@ -4273,9 +4078,17 @@
           "title": "SPR Auto Technologies Share Price, Stock Price Today - NSE/BSE Live",
           "source": "NDTV Profit",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNTU4NWpsNUlSdHg2RXpLbVZ3ZTVyVU9CbHJHbG56Y09sYmFsZmhvbjYweUM0cllaWURuQXA2YnM4aDBGcklLZEdjQ1pJLVdER2d5TF8zYWZ4QUVYemstQmNIR0xiWk1wenZoS3BEVGY1bWRxcDh1TjJGWGRYVDRyTlNaWm0?oc=5",
-          "date": "2026-12-22",
-          "ts": 1797926400000,
+          "date": "2026-12-23",
+          "ts": 1798012800000,
           "sentiment": "neutral"
+        },
+        {
+          "title": "SPR Auto Technologies fixes Dec 16 record date for NCD interest payment",
+          "source": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWFZZGh6Q09YTDVrZ1E3SGxHSHZkVWFEN0tPWHhHMDRrdGNsbmMwTVlWR1VHVlk1UEZmZFNtSmhhbnJ3VVlsLUxTd21Ga1BOV2ZrbEl6M043X2JwNlVfNWRqbl9ZbXpydWFWcjk3dkc0Rm02eDdFR3V5LVdEYU9wU1R2ZmEwRGJGQllwa21TZnBDYVdET2lidmFoZk9YWWNQRVNGQ1FMUUs0cG9Vc3EwWDBKZ1o4QkkzeHZGTERnUkdpZw?oc=5",
+          "date": "2026-12-07",
+          "ts": 1796630400000,
+          "sentiment": "positive"
         },
         {
           "title": "SPR Auto Technologies Ltd. Share Price Live Today",
@@ -4287,9 +4100,9 @@
         }
       ],
       "newsSentiment": {
-        "pos": 0,
+        "pos": 1,
         "neg": 0,
-        "neu": 5
+        "neu": 4
       },
       "links": {
         "screener": "https://www.screener.in/company/SHRIPISTON/consolidated/",
@@ -4316,7 +4129,7 @@
       "s4": 2376.05,
       "r3": 2738.22,
       "rsi": 59.03,
-      "rsVsNifty": 10.21,
+      "rsVsNifty": 8.02,
       "sectorRank": 2,
       "status": "Hit R3",
       "scope": "monthly",
@@ -4441,17 +4254,17 @@
           "sentiment": "neutral"
         },
         {
-          "title": "ENDURANCE Share Price Today - Endurance Technologies on NSE/BSE",
-          "source": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JMDZzdEpIVktHM1E0ZHJWV2VHUUpoR21mOWRzT3V3ZWplUlN3azhCTEZqM0JwdS1lWHQwQmZiR0ZqQWw2SHNMdEFNTXJ1RnNMZGpQTkMyY3pWLVhodlQyQUlGUms?oc=5",
-          "date": "2026-12-22",
-          "ts": 1797955343000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "Endurance soars 11%, nears record high; what's driving auto parts stock?",
           "source": "Business Standard",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN0lOemVRTG1pUXNVVERxc3V2WmZtVGk5ZFpVZ0wxRkhXbTBBeGJOUE1CcXpoREtybzBkQnJkZXprZWdQeThIY2FKTi0yY3djTlVpLWFoT3Z0ZjhTOTMxb3FrQXo4UVVERkZCMm9IZnlrWTBNUlNxbng0MUZneG9LY0pHVUg3a2VyaE45ajRGa085eTViZERIc0FxSEZ2WWJYUmIycUcwTDM1ZHFjRXRuaFB1eDRBdzNLcVFUcWZQX3FFaVlIaUg3N0tEbFZkUTZZ0gHWAUFVX3lxTFBUeEVfbXcxbDJrRlBqNkFtdURkOTltMXBScEJrSzhmTUVFQVIxZzEyYzBQUnBLcUdfZ0ZWQU8yMTh4MW1RcHBaYkFhVFdhU1R0WUlnazlqS3lXRG1EWmtEbDJpLV9FOUZqWV9iNUJSRnUxTmluTm1YZF9NT29UYVA0UlRBcXZMR190ejRKTDZxX2N3cmZ5RkZyQTZ1S3JPYWJPUFNuSXlSdmhaMzlFZzg5SEI4MHZxN2xMOFlVX0gyWFpKdDFFaTZ5bmZYaXJoSUpNempIVEE?oc=5",
+          "date": "2026-12-14",
+          "ts": 1797235200000,
+          "sentiment": "positive"
+        },
+        {
+          "title": "Endurance Technologies Shares Jump 11% After Promoter Anurang Jain Proposes Gift of 4 Lakh Shares to Family",
+          "source": "Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbDBPeUJCNFNFSC1UQjdCZnc3UzYwTEhybk0zQjhWaGpEdV9mT3VwOWZTZU1iNFExcmlQNE5pU2xaYU5LbWxTOXF1bEhjSjYxVnhtSGFaOUpwZFpTRUtycHEyMmJNRW04dk1ybmNnT0dkSXM4Z2FhRmhBV2YzZnpNYnBJV3hJVVpLMkxCTHZOYzNHU3pSdHhWQ3MxSHlJbHFGSXY1Ry1IbXJJSmJHblJscEdiUTlMWURuZHJqNDhxbzJWVmJCY2dDOWNMdEJhMGpReW5tOXlPMmQxTGxaOXcxUnZQS0tVSFk?oc=5",
           "date": "2026-12-14",
           "ts": 1797235200000,
           "sentiment": "positive"
@@ -4474,9 +4287,9 @@
         }
       ],
       "newsSentiment": {
-        "pos": 2,
+        "pos": 3,
         "neg": 0,
-        "neu": 3
+        "neu": 2
       },
       "links": {
         "screener": "https://www.screener.in/company/ENDURANCE/consolidated/",
@@ -4493,7 +4306,7 @@
       "latestClose": 712.3,
       "retPct": -1.07,
       "peakPct": 2.25,
-      "readinessScore": 61.21,
+      "readinessScore": 61.47,
       "delPct": 49.53,
       "latestDelPct": 48.62,
       "hasGoldenConfluence": false,
@@ -4503,7 +4316,7 @@
       "s4": 671.12,
       "r3": 765.67,
       "rsi": 48.01,
-      "rsVsNifty": 0.94,
+      "rsVsNifty": 1.46,
       "sectorRank": 3,
       "status": "Holding S3",
       "scope": "monthly",
@@ -4678,7 +4491,7 @@
       "latestClose": 1309.4,
       "retPct": 0.44,
       "peakPct": 4.37,
-      "readinessScore": 60.39,
+      "readinessScore": 60.37,
       "delPct": 54.3,
       "latestDelPct": 36.2,
       "hasGoldenConfluence": false,
@@ -4688,7 +4501,7 @@
       "s4": 1264.2,
       "r3": 1366.5,
       "rsi": 48.56,
-      "rsVsNifty": 2.62,
+      "rsVsNifty": 2.58,
       "sectorRank": 13,
       "status": "Holding S3",
       "scope": "monthly",
@@ -4813,6 +4626,14 @@
           "sentiment": "neutral"
         },
         {
+          "title": "JSWSTEEL Stock Price and Chart — NSE:JSWSTEEL",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FM01acEM5QklmZW0tU2Q0N1VCY1E3YUluYW1oRzZ3Skc5aWdZVlBhMVB5ZjVhNGZmWGtpZ3RKbEQtTl9BRkl6RjBUdHdZbWI3b3ZXRFFNcHh6LUhnNWc?oc=5",
+          "date": "2026-12-22",
+          "ts": 1797913975000,
+          "sentiment": "neutral"
+        },
+        {
           "title": "JSW Steel JSWSTEEL ESOP Postal Ballot Results December 2026",
           "source": "Kalkine India",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRFBmcjQtQVduZkgxcDNob0Nrd1hYLUlFZW9WLUJRNHcwTmN6c2k2bUZrUTNYYllXTnVBcF9DRko1VXBFRGRaVWVCZE9XM2FXTVRuVmpZeDJWcFN0QnhSelYyRm51UTF5MERPam5Ia1EyaVhBVzNfcDhDVXduVkJhNFRrQmR6VlhMTU82NHRpb2Q1Y0paQUhPN0E2enpoc3VibVVpaFRQRkYzejRxdGxOYXdxOFFkZw?oc=5",
@@ -4835,20 +4656,12 @@
           "date": "2026-12-15",
           "ts": 1797321600000,
           "sentiment": "neutral"
-        },
-        {
-          "title": "Nomura remains bullish on steel stocks as HRC hits four-year high; retains 'Buy' on Tata Steel,...",
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSFM1MDFsbEtnTGR4WE5IX29BcEgxTHk5bVc3WmtWdG1SWS1kUy1kVm1QMUdnRWI0Z3RFTmVJeWFtQ2JrV0gxelh4N1pxUWdLbG56Q1BMTFRwd2NRdWNHbENaMVhFVXRhQ0RfSFQzODI0eE52UEkzMUR0czdGSHRqZ21EQVRkTDR6cFd0TDF6LUJuWGpiNnVVS0NDV0NQZTBUeGNybVVhckdiRFJSZVU5UGRDOExkQzlBX1pkYzVaVDlHUk5TWHN5TjB6WFZWZUI4Tm1sSElOcUpzRVg4RDZLMzl6RkM3eW1WdWs1UnhCcWY0aEJkZmZVYl9RcVlMS2ZOdDlVcTl1emhUZ9IBjwJBVV95cUxOcHo2TWtYcmxjdllyT09iOGc3Q0xXbXpKSWFobklHUklyRzZCOFRZZDNSd2lpTE41a1FuRDlaUHhYZjdTUDRfQ25DSGw0amV2bHlmd1pvQldPa2VGNE5EdlIxa3ZoSTYxWENYcTQtck9zUnVBT1pwNXFHcXU3Zms3UGxqaUFmRGgwaUlRY0thbTlxSWZlQ21WU3ZPejF1b1dWRlI0M3k3Z1RGUHhqVEp3bFM3SzkyMFE5bHZGV2twd0RXTHdZeFZGMXI3YlJZYVZuRVRkSHlOX1ZSejI4b0NDLXlDOU52WFlFSEVTX0pGSkN4dF9LRHpYelYxaXhXZF9xbHJ5cFQ3Ui04U1pfaVQ0?oc=5",
-          "date": "2026-10-14",
-          "ts": 1791961200000,
-          "sentiment": "positive"
         }
       ],
       "newsSentiment": {
-        "pos": 1,
+        "pos": 0,
         "neg": 0,
-        "neu": 4
+        "neu": 5
       },
       "links": {
         "screener": "https://www.screener.in/company/JSWSTEEL/consolidated/",
@@ -4865,7 +4678,7 @@
       "latestClose": 310.65,
       "retPct": 0.15,
       "peakPct": 6.87,
-      "readinessScore": 59.8,
+      "readinessScore": 59.04,
       "delPct": 48.03,
       "latestDelPct": 44.09,
       "hasGoldenConfluence": true,
@@ -4875,7 +4688,7 @@
       "s4": 291.38,
       "r3": 344.14,
       "rsi": 43.31,
-      "rsVsNifty": -2.25,
+      "rsVsNifty": -3.78,
       "sectorRank": 9,
       "status": "Holding S3",
       "scope": "monthly",
@@ -5044,41 +4857,41 @@
       }
     },
     {
-      "symbol": "CEMPRO",
-      "companyName": "Cemindia Projects Ltd.",
-      "industry": "Construction",
+      "symbol": "NYKAA",
+      "companyName": "FSN E-Commerce Ventures Ltd.",
+      "industry": "Consumer Services",
       "triggerDate": "2026-12-04",
-      "triggerClose": 1281.6,
-      "latestClose": 1385.8,
-      "retPct": 8.13,
-      "peakPct": 11.72,
-      "readinessScore": 55.17,
-      "delPct": 42.36,
-      "latestDelPct": 47.92,
+      "triggerClose": 355.05,
+      "latestClose": 375.75,
+      "retPct": 5.83,
+      "peakPct": 9,
+      "readinessScore": 55.14,
+      "delPct": 52.25,
+      "latestDelPct": 49.5,
       "hasGoldenConfluence": false,
       "annualZone": "Above Ann R3",
       "rrRatio": 0,
-      "s3": 1261.46,
-      "s4": 1201.62,
-      "r3": 1381.14,
-      "rsi": 59.69,
-      "rsVsNifty": 0.04,
-      "sectorRank": 4,
+      "s3": 354.73,
+      "s4": 347.51,
+      "r3": 369.17,
+      "rsi": 55.33,
+      "rsVsNifty": 8.53,
+      "sectorRank": 3,
       "status": "Hit R3",
       "scope": "monthly",
       "inFoBan": false,
       "deals": [],
       "fundamentals": {
         "basis": "consolidated",
-        "url": "https://www.screener.in/company/CEMPRO/consolidated/",
-        "marketCapCr": 25557,
-        "pe": 40.9,
-        "bookValue": 152,
-        "divYield": 0.22,
-        "roce": 32.8,
-        "roe": 27.8,
-        "high52": 1650,
-        "low52": 481,
+        "url": "https://www.screener.in/company/NYKAA/consolidated/",
+        "marketCapCr": 107675,
+        "pe": 324,
+        "bookValue": 5.78,
+        "divYield": 0,
+        "roce": 17.2,
+        "roe": 15.3,
+        "high52": 389,
+        "low52": 219,
         "latestQuarter": "Sep 2026",
         "quarterLabels": [
           "Sep 2025",
@@ -5088,134 +4901,134 @@
           "Sep 2026"
         ],
         "sales": {
-          "latest": 2749,
-          "qoqPct": 1.03,
-          "yoyPct": 25.24,
+          "latest": 3006,
+          "qoqPct": 8.05,
+          "yoyPct": 28.13,
           "trend5": [
-            2195,
-            2315,
-            2973,
-            2721,
-            2749
+            2346,
+            2873,
+            2648,
+            2782,
+            3006
           ]
         },
         "netProfit": {
-          "latest": 131,
-          "qoqPct": -7.09,
-          "yoyPct": 21.3,
+          "latest": 101,
+          "qoqPct": 26.25,
+          "yoyPct": 206.06,
           "trend5": [
-            108,
-            111,
-            242,
-            141,
-            131
+            33,
+            68,
+            79,
+            80,
+            101
           ]
         },
         "opm": {
-          "latest": 10,
-          "qoqPct": 0,
-          "yoyPct": 11.11,
+          "latest": 9,
+          "qoqPct": 12.5,
+          "yoyPct": 28.57,
           "trend5": [
-            9,
-            10,
-            12,
-            10,
-            10
+            7,
+            8,
+            8,
+            8,
+            9
           ]
         },
         "eps": {
-          "latest": 7.6,
-          "qoqPct": -7.32,
-          "yoyPct": 21.21,
+          "latest": 0.35,
+          "qoqPct": 25,
+          "yoyPct": 191.67,
           "trend5": [
-            6.27,
-            6.46,
-            14.1,
-            8.2,
-            7.6
+            0.12,
+            0.22,
+            0.27,
+            0.28,
+            0.35
           ]
         },
         "shareholdingQ": {
           "periods": [
+            "Dec 2025",
             "Mar 2026",
             "Jun 2026",
-            "Sep 2026",
-            "Oct 2026"
+            "Sep 2026"
           ],
-          "latestPeriod": "Oct 2026",
-          "promoter": 62.84,
-          "promoterChg": -4.62,
-          "fii": 6.23,
-          "fiiChg": -0.42,
-          "dii": 11.06,
-          "diiChg": 6.27,
-          "public": 19.87,
-          "publicChg": -1.23,
-          "fiiYoY": -1.96,
-          "diiYoY": 9.56,
-          "promoterYoY": -4.62
+          "latestPeriod": "Sep 2026",
+          "promoter": 52.07,
+          "promoterChg": 0,
+          "fii": 15.65,
+          "fiiChg": 1.92,
+          "dii": 22.35,
+          "diiChg": -1.73,
+          "public": 9.92,
+          "publicChg": -0.2,
+          "fiiYoY": 3.11,
+          "diiYoY": -2.64,
+          "promoterYoY": -0.05
         },
         "shareholdingY": {
           "periods": [
             "Mar 2024",
             "Mar 2025",
             "Mar 2026",
-            "Oct 2026"
+            "Sep 2026"
           ],
-          "latestPeriod": "Oct 2026",
-          "promoter": 62.84,
-          "promoterChg": -4.62,
-          "fii": 6.23,
-          "fiiChg": -1.08,
-          "dii": 11.06,
-          "diiChg": 9.12,
-          "public": 19.87,
-          "publicChg": -3.41,
-          "fiiYoY": -6,
-          "diiYoY": 5.99,
-          "promoterYoY": 16.2
+          "latestPeriod": "Sep 2026",
+          "promoter": 52.07,
+          "promoterChg": -0.02,
+          "fii": 15.65,
+          "fiiChg": 3.25,
+          "dii": 22.35,
+          "diiChg": -3,
+          "public": 9.92,
+          "publicChg": -0.23,
+          "fiiYoY": 3.39,
+          "diiYoY": 14.49,
+          "promoterYoY": -0.21
         },
         "pledgePct": null
       },
       "news": [
         {
-          "title": "CEMPRO Stock Price and Chart — NSE:CEMPRO",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5clowaWRtTEd2c2xUTTRBZk10clF6ODFhWDlwV24zd3VpeC1kajRLRnhnYkVsRlBTQXZtQTRoNnZtZXViT2lVUkZKZ0xvUmFrS0NDNENPNFJMalk?oc=5",
-          "date": "2026-11-18",
-          "ts": 1794988800000,
+          "title": "Nykaa pays ₹23,600 fine to NSE and BSE for delayed XBRL filing",
+          "source": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHBzUmxZOG1ZcEJkWEp0eUJUNE9QeGtCUGhOVlc4cUx4SXNzQmQ4QU9LR25oMUtmVXNnRFUxdkRVdGpvRjBYZnJzcFlYUl8ycnA0WEhPZGZmd28xVXRGcUFjdUNJRmFkei1hbkZMZDVoQ1M4MERieWpIRXpjX2NaTDZmaDBSNGlsUnNpSk1YNVcyZDFwc0o1cnJ5VGt5T3U0dkRuaU1sSWdESkU?oc=5",
+          "date": "2026-12-24",
+          "ts": 1798121313000,
           "sentiment": "neutral"
         },
         {
-          "title": "Cemindia Projects (NSEI:CEMPRO) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVl9wQ3V6ajVCSGNOSE0waC0xR3dXa21lNklHYXNnTzV1TjJNOEVZYjVsR0hLV2Z4SkVQTTRNU09Rck43UlUxTFY2Zzk5QXNGQk9YV0RDZ20yMDRhV1V2OXBaWjdCMDNJQmNQNDVnTFNLUmRwTFU5UjJhQnAtRVBlRHFNU2l1M3N2VzR1U1loMVEzQQ?oc=5",
-          "date": "2026-11-09",
-          "ts": 1794211200000,
+          "title": "Nykaa Trading Window Closure Dec 2026 | NSE:NYKAA",
+          "source": "Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMWl0UDk3VVYybGlKSDV2ZXRDQkpIeXQwcDBWc1gzSDI0UlVPZVA1SFk2b2h6OVJzVmU5R1VzSmtPcTI5emtIc0VkVUxCM2tGdUV1aUN5OHJsa3hXbjdJelBrME1nZ3c4eFhVMmw4LTNCbUpSYmJnSFowQm9oeFN6UjNLTXdZYlpGZG94U3FrczV4S2h5Sk5UZVlaYlhtR21KZktkenRGMU9lVklKMHFQR2dXX2RMV19KRkE4?oc=5",
+          "date": "2026-12-24",
+          "ts": 1798114560000,
           "sentiment": "neutral"
         },
         {
-          "title": "Is There Now An Opportunity In Cemindia Projects Limited (NSE:CEMPRO)?",
-          "source": "Webull",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wcTlYYnhBMENSTXI0Ni1jd0VWSlI2bHBTWHpVRTU0SzI0M1JSMHZDY2lVbXI2LUNiZ0NqR3pOSWZDMzJOUWp1YjRyMGh0TFZLWDRCdXI3ekw?oc=5",
-          "date": "2026-07-30",
-          "ts": 1785394800000,
+          "title": "Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPR2JYSnZaN1hqVFhOS20xYjRiZ3hBcThOWG5PbmxfNDdvQW5RLTJOckVSSk5rRGw3LUswYThZeWkzUnI0ZXBBRXU1eXBaS3UtakwwRW1YbFllLS15dUF0NFFWS2tCcXVrWmNiR0xOYU9FTUk4V1U1MU5XRkxkaEU2LXR0Mm4zSnVjS2tTVXlFVVh2NDA2RlhUUHB2Z3JhYWstWDFyaEZZS3JLU293NzEwaVpOTjVabjFtTEdMNEVzNXk5a3BWTDhKZmxJN29LT3hXNlU2ODBtZnljNkllQlRNOGxGSDhKYU9uSmFEamphRW9KNURmcDE1UXdudnNRNTJRdHdXbjl1b2hvcjhkMEhnVnNlQ2I3YXBMT3BuVGNTONIBpwJBVV95cUxNaXc3RU9pTmxuM0VtdTJNbVphOU5acTZ1aHVHcmdWTk1salhuQ3BwYnF5RzR6aUJqeVFudlFOY0pTTGY3MElfN0l4M2ptUTU1V1h2RnphWUVFeEVZNTFyVUFONkp0M1BBRWdDeU5Ec3hUN1RwWkZQcmhxNmtlT09YLTl2UkNtVW53VGVOYUltSW5ISFNlRmtfZEVmVC1ZVFB6SFcxUC1iLXh1MXMzZXNxZC1JcU1zNjJhVVBOTzZSVkRaX2lLbXBXT1FScUk1THdodmJTa2IzUnl0el90QlpYdkVJeXFVV2YxTXBNSjlDMTlxYThULWJuMnJkWVJXU3A1c0FZR2ZIMVRSYVBoVU5wcEtDcUpNU0hfbnd5M1hQdVhsQjA1WGJZ?oc=5",
+          "date": "2026-12-18",
+          "ts": 1797556627000,
           "sentiment": "neutral"
         },
         {
-          "title": "CEMPRO Forecast — Price Target — Prediction for 2027",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HNkxWSGJ5N3JhbzRGSXlYbVFZSFgtR1FTMDV6dDAzNlZFOFZ2aUtsR2l2bWtLNWN1Ql9KNnBZZlNoek9GekRlRFl1OFg4Tl9hSkpxQzNteVJLclBUUU1rZS16ZFdpRlpUanpHcnFuUGRjTDNocTFncA?oc=5",
-          "date": "2026-06-25",
-          "ts": 1782400326000,
+          "title": "Top stocks to watch today: BSE, Nykaa, NSE, SBI, IEX shares in focus on Wednesday, 4 Nov | Full list",
+          "source": "Livemint",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaU1sTTg0TG12czVRUmt6MmN5c2lKVmxSTmZSVkpHLU9SRy0tNjA3clVlR3dtRDUyQ1NTUlRhRThmMDZsWEhMaTYxNnhYOGJlcWNIdWtFM185VEJ2SWF5QlVBWWFYMk96aFp3dWJEaHNpZ1pMVm1KUF9mRXFTdUxyWVIteW9ObnpmZm5nNXlqRXV6dUpsM21fSDJBWkNVaTZ4Qi02TXdKSEhoRExvdlhSdDl4LUYzS1VJV2Y2NzVDSVMyc2lvc3pTeE5FUHRsazU3QXNkZnFaUHJ2QjBfb2s4emZ0blhNQmgwOGtDZlZjb2I4NE9s0gH6AUFVX3lxTE1UNkRhVElwdDg0RkpHeGtabVJrdDFXcXRtMk91QmdUM0FORlA0RHdPVW5NT2dPTndCWXk0ZHlvSlkzVTFvMWpQVXVNb082d1RIaFQ4aGpXc2dpSlEwLWZVOTBvdkJNMVdoTG1WU3BGZlVncUFtUVFuSm9yekhDam82X1VFNmNrTzFjNTdqX0hvVnNfRVlHSl9tU3k1RkNIUHc5TUZ5eTdqc01QT1p2U29tR2lrdzNaSnRpLVdYYTQ3Tlp3bHZydThxRFl2RUJDMFlyNGxxTWxmeVd2TFhNVzRlSXhfVXVVMVphMWw3SmZScVZVb0dqRjk5bkE?oc=5",
+          "date": "2026-11-04",
+          "ts": 1793779200000,
           "sentiment": "neutral"
         },
         {
-          "title": "ITD Cementation India Share Price - Live NSE: CEMPRO Stock Price & Chart",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZR1pub3BrSmFEMG92Tl9rUmNsSm1oc3pjY2FzVjA1UjMzQWZNUzhCbUl1QVQzVzZXRGI5dHBRZDdELTBwNnpKbUtta1pHRXhJX0dJQnNiU0w1c0FwYXQyY3NHRGkxdldDcVRfWUVCeTRLdw?oc=5",
-          "date": "2026-05-05",
-          "ts": 1777981089000,
+          "title": "Stocks to watch: NSE, Bata India, Hindustan Zinc, Nykaa, ASK Automotive",
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV2cxT1hiaEpBTWVNX0dmWVJtbWZuQmxZR3g0aWFGdHhpVTIyTDlNLXhtQ0tod2hVT19IREN1V2dJS01nb2gwM1d4bzE3M3pQdzNuNHRDQ1FzTF9icVRfYXEtSmc3dndLaU12VXBOWHFwYmMzcGl6Q2dZVFZERGU5OWRGSFVNcXRjNVFnLWN2amtmU1M4ZEI4WFF1WTdoRTI4S2htTXB5WjIxODRtTEhXeW5OVEdQSHp3NTlpMmo5ZzRtdGFGZFl1ZWN6UWZNUdIB0wFBVV95cUxQUHpiV3RJTkpFdk80MG1OMWtJNHlpNjlYMUQtTWpUaHdzZ0VJbmZMTXNoME5hRjJmMzd6eENVejE5bUxVQXEyYks5RGN5eURXRzNHa0ViS3RXVGJMY2JQZTNiUThrdzFYUUdkemlocmowdzhkb2MyVGU4aXpHUEVfN0d4Vm9jdndtZVM5Y2phTWQwVzQ4VXF4NThXenIwV1dXUGZiNTVhc0hLM3liMWpJcllsMi1jRTZKT0U1eE9HbWhBQkprYXF2MGo4bTRlT3BnMU13?oc=5",
+          "date": "2026-11-04",
+          "ts": 1793779200000,
           "sentiment": "neutral"
         }
       ],
@@ -5225,9 +5038,9 @@
         "neu": 5
       },
       "links": {
-        "screener": "https://www.screener.in/company/CEMPRO/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=CEMPRO",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/CEMPRO/"
+        "screener": "https://www.screener.in/company/NYKAA/consolidated/",
+        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=NYKAA",
+        "trendlynePledge": "https://trendlyne.com/equity/share-holding/NYKAA/"
       }
     },
     {
@@ -5249,7 +5062,7 @@
       "s4": 358.81,
       "r3": 393.29,
       "rsi": 62.97,
-      "rsVsNifty": 11.62,
+      "rsVsNifty": 12.82,
       "sectorRank": 3,
       "status": "Hit R3",
       "scope": "monthly",
@@ -5366,6 +5179,22 @@
       },
       "news": [
         {
+          "title": "Zomato Share Price - Live NSE: ETERNAL Stock Price & Chart",
+          "source": "Upstox",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WQzNEWlBxdEUyRW9HUDYwalMxLXRKX0dLSG1TU1pXbFlfUmxWTW9pVXlBZXhQTHFLWDNOemxxMUdtWWxMekNaNUZqWUhVTlVKR0dEeEh5S3p0dmNhcmFjd0dPMUM?oc=5",
+          "date": "2026-12-24",
+          "ts": 1798143800000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Eternal Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uUnRTU2ZoMFBvTjBPMW1PUTg3M1JZS0R6YXBTcFo0ZlY5eU5YczYyUHRVSXpLbVctbUtzNmE2eUhReThWMUVQTzI1cmE3aDM0WnVrQmo0M0R3LWJrVWllVWRSYjVTbjhNdUVlekFtQnpLRDQ?oc=5",
+          "date": "2026-12-23",
+          "ts": 1798012800000,
+          "sentiment": "neutral"
+        },
+        {
           "title": "Eternal (NSEI:ETERNAL) Stock Forecast & Analyst Predictions",
           "source": "Simply Wall St",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSlFfcnQ0SldFSlN6bi1fcjBlZ24xNE50YmdfY3VPdEh4aEkyd3U4a21RdGI4SEVLa0dheWV5Ni01N0JFM3dpc0N3NzR2dndBTWo1Wi12RDEyYk5OcVZYb1J6RV9rUUdNS2FKQWhkaXFCdzU3TWtPdUg3T21xU1lLbnp4V1lqS3dQRkpv?oc=5",
@@ -5387,22 +5216,6 @@
           "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUjN5WHhvaldLanVRcnJJMjRxazY0dmMwaWtEMlRudjRaa2g2dU9TaFlMelEzd25fRV9oSWoyd1lpUmZhVUx3T0dYdG9LUVB0VVd2a1hWRWlWZ2FLQWdkOGxfSTBQWjAxbzNjcElQU2ROb21TbVRxWDdROVFiOXFrR1QyTlZoajhOd0hfTTZ1WUJxUXlaVzE1UGRWdmpsaExUbHNTbHZhTGVDUTJ4dU1sUXJBYzJOb0ItQ3dQMTZwbm5mWUFHejExdFJiTVdaZ1BhWHBmaVJyUFRCT2puSnJSWDE2N2c0Ym9xa3ZMNjJhZngwZHVOeDFBZ3Zrai1xaEx4Y0tfQlVjYThzeXdFeGfSAZMCQVVfeXFMUHJuakVSOXpsbG13MjAyYmd5d0Z1bVh2WTZINHJNRlpGWk5YZHNQTDNNd3NHbGlUOVFUQ296NDJYR19VTzJiS0drVVpUcVc2Q0lnYXJzM01iUkx1SS1iZjYtY3RCeGNfZDVyRkxEY3cyNUhkTXBoQlB6ekZ4NzZNc2NzOXRXTnFDWlh0S2Y1cUl1dEdJOHZXa3RUWjh2ZlRBSDYzX3RHUFZvNm04aXdndGt5UC1BTGsxdDV5UjlSQTJfUmxZWDNLekNnemkweEhxUTVwcGNSWVpLX0lxOU5wdnZpN1FrSEk2M2RlSERlSXczeXEtV2N4S3JTYnU5eElfMm5HM3JOemItMjBhY3ExbmtrYVk?oc=5",
           "date": "2026-12-09",
           "ts": 1796803200000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "At new highs! Eternal, Groww, Adani Ports, Ather, 16 more NSE 500 stocks",
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORTR6T3NuWXFaZDhwbl9HcmhfREhRT29BZ3VqWWR5aTJpZkRlT1lxRlM1YThkM05iM0I5TF8xamlaT0RkcTNXNTFQUVZVUGxQak5UX1pSRkdQLXhJWnU5MlFtR0NhaVl2VXRJYnV5Z1Znai1GUzl1dXl1NUhiSDBMOGhRekI0XzRoRkRobFphb1lWVnFQZkVhakp2dlVjNV9WdFdxbXFfLVRYWVZJY3JQVUYyNlNTZWlBREdoa1E0VlZ1Z25YdTBxdGgxMzN3elnSAdQBQVVfeXFMUHlVbHZtdFRJOU1EWWc5S0hSNGdPVWFCcDdocVJuUnVmbzFIUmVlTlFlS0U5S2xTTXZtck9oQmNMYkVnQ1VYZXhZaVdKZHpOUDJUTTNwVzhaS09wNmdRdlVRVTluejVLQ251VEFRVXBkUVdua2hsRE43bzdZUW5tVWhVZlNiUjhXaGpzelFSQkNFTTZOQmFCLWY2bGlaNTV0U3JuQ3Nmbzg4MzhFQVVwRUsyRnZHR3dzRFZVbW9sWjVBWnRUZzdmRGRKSVJpZ29tZVFwNW8?oc=5",
-          "date": "2026-11-11",
-          "ts": 1794384000000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Zomato Share Price - Live NSE: ETERNAL Stock Price & Chart",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WQzNEWlBxdEUyRW9HUDYwalMxLXRKX0dLSG1TU1pXbFlfUmxWTW9pVXlBZXhQTHFLWDNOemxxMUdtWWxMekNaNUZqWUhVTlVKR0dEeEh5S3p0dmNhcmFjd0dPMUM?oc=5",
-          "date": "2026-05-05",
-          "ts": 1777980882000,
           "sentiment": "neutral"
         }
       ],
@@ -5436,7 +5249,7 @@
       "s4": 692.66,
       "r3": 800.57,
       "rsi": 65.85,
-      "rsVsNifty": 15.04,
+      "rsVsNifty": 15.98,
       "sectorRank": 1,
       "status": "Hit R3",
       "scope": "monthly",
@@ -5561,6 +5374,14 @@
           "sentiment": "neutral"
         },
         {
+          "title": "Aster DM Healthcare Ltd Share/Stock Price Live Today | The HinduBusinessLine",
+          "source": "BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aZUxFNHhkWVlYWFBmQVg5RlJGVW1tQlNCdm5mU25WLXVuTExlV3Byc1p4Y3Ffemo0RFlJNEVNUTY1YlV0UmVBMGw0REJjcW9vVlNRRF8yZUlad0JESGJqQzFqX0dSSTVydkQ0WFlpZ2NtQ3Y0TVhN?oc=5",
+          "date": "2026-12-22",
+          "ts": 1797926400000,
+          "sentiment": "neutral"
+        },
+        {
           "title": "Aster DM Quality Care shares soar 8% as Q2 PAT grows 34% YoY, patient volume surges 12% to 2.2 million",
           "source": "Upstox",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLW1ENmF1cGV6SENvcXhBc3BjRTFYUU1ERGI4Q1FfUTZFUkJ2WmJYQm5zY0Vnc0RMUkVFcGV3cGt6SFRDakJOWDZmdXFkLVB3UlRPMkpHT2pXMUVNRXJoMDBrUUZHc2cyUVNTbEJ3cm1HOVpYYXJZTzVYUkV1N0tTbTZmY3BNdmRQSGNMMU9hSlNKcDF4UDRzTW9UandSNmJzUjhuRE90aEtqZmdGcHlxVUFLcDVLWUFlS3VMNUZ6Ym1DdXRZMndmbEZndmlib095RWV1bUUwSHBLajVJa1VGYTA3S1djamJJNExPb0lEZw?oc=5",
@@ -5574,14 +5395,6 @@
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aUm91Z1FEd1FJT1JqQlZUSXZMdFFmbzZRakNRRXlxNUZNa0hTNzc1X0M1RVlDWmN5XzgzbW82TnhjUk1lQkhsSFl1b0FONmlnU3Z0M25qcXU0eWZBVUhOTHl0UzUycy1RRXg2eGFua2pfcURyYkdvbFNrbmg?oc=5",
           "date": "2026-07-31",
           "ts": 1785522975000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Aster DM Quality Care Ltd. Share Price Live Today",
-          "source": "CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3VIdUNkS3VQNTVKS2V4Vzl3YlB2N09HVENrRHpwelpfSW94Um5vR2JPRnI5RnJ1R0VyN2JBekpZekxyamZaZWhHNWRUbTNLM2dDY196dEFidGRpeFVibVFvNUQ2QnFDQU84Yzd6dTNwQm9EUUhvcGIzTFpWOTFORTBzbDdPdnps?oc=5",
-          "date": "2026-07-30",
-          "ts": 1785414415000,
           "sentiment": "neutral"
         },
         {
@@ -5613,7 +5426,7 @@
       "latestClose": 2267.3,
       "retPct": -2.6,
       "peakPct": 5.38,
-      "readinessScore": 60.47,
+      "readinessScore": 61.08,
       "delPct": 61.19,
       "latestDelPct": 64.01,
       "hasGoldenConfluence": true,
@@ -5623,7 +5436,7 @@
       "s4": 2223.02,
       "r3": 2524.64,
       "rsi": 42.78,
-      "rsVsNifty": -1.72,
+      "rsVsNifty": -0.51,
       "sectorRank": 2,
       "status": "Below S3",
       "scope": "monthly",
@@ -5756,11 +5569,11 @@
           "sentiment": "positive"
         },
         {
-          "title": "Balkrishna Industries Rights Issue: Check Rights History, Ratio, Face Value & Rights Date",
+          "title": "Balkrishna Industries Stock Splits: Check Stock Splits History, Ratio, Face Value & Split Date",
           "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUVkyYmFwOGphN3NUSUkzaHNYbWY0cHlHSmxfXzFObDR1TXBRTHh4NzQ5VEw3VTBvSkc5Tk41eWtJc09nMi02aW11bXRPVWZZaGRHZUZGQ1Z2V3BoSG9xeDR5TlJXdWExSHA4SENia2R2NmJmT0xoeFZCNlpiTjlUUUR3bk0tdw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTcxWGdDMnJTblRvamJtNVZwRHQ5amZmbDMwc2FjanN0QVRhTTZyQk5wcUxNckFPS2FvbGJnMXJMVlpqa0dyM3NGZ1lYMWJpbVhQYXBKaGRIRFlIOTE5c0Etel9zOXV3ZzBaSHJGOTRwMTBmMmoybjBvY1ZsbGw1RVJXeFktdw?oc=5",
           "date": "2026-12-18",
-          "ts": 1797635111000,
+          "ts": 1797559523000,
           "sentiment": "neutral"
         },
         {
@@ -5800,7 +5613,7 @@
       "latestClose": 1188.2,
       "retPct": -0.11,
       "peakPct": 9.83,
-      "readinessScore": 57.69,
+      "readinessScore": 57.33,
       "delPct": 54.42,
       "latestDelPct": 58.05,
       "hasGoldenConfluence": true,
@@ -5810,7 +5623,7 @@
       "s4": 1155.22,
       "r3": 1239.04,
       "rsi": 41.63,
-      "rsVsNifty": -0.52,
+      "rsVsNifty": -1.23,
       "sectorRank": 3,
       "status": "Hit R3",
       "scope": "monthly",
@@ -5927,28 +5740,20 @@
       },
       "news": [
         {
-          "title": "NAUKRI Futures – Live Price Quote, Chart, OI & Performance",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSzdsNWJvOXBYZDl0QVhxQW0wcG5Bdmo4eFd2RmtsS2FLS3JiUWZXcGxmbmVkM3RmSGxqcGhJdkFqNTFWdGowbHdTQnJzT0ZNUzZjQ2QwU185b0xfSFN4SFpVbURsTFBPak04Yl9adWhrQnVMdXd4TFFaQ0xYYU9JQW9fRWFUQUktWWx3QQ?oc=5",
-          "date": "2026-12-24",
-          "ts": 1798139826000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "NAUKRI Option Chain: Live NSE Option Chain Data, OI & Price",
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFg1TXdEQzFJeUNOX3RQX1J2ZnQxTWV0ejh0NVllMWJUV0ptWm8tTk9NR1pGQ3NmZjRPamZqME96NF9SZFozOUVjNXhYMG1qQmYzOFE0TnZKVUIwOEhqSVU4ZjhyVGdFc24yQ1Y1NWw1aGEyU2tZei0zSEF5TkRnblFtOTItMmI4eDRQcm1SWUFXMEE?oc=5",
-          "date": "2026-12-24",
-          "ts": 1798094537000,
-          "sentiment": "neutral"
-        },
-        {
           "title": "Info Edge India Ltd. Market Cap – NSE:NAUKRI",
           "source": "TradingView",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LYWJRcGtBNk40NkxCOWJaTE9ObW9HWUMwbGdkUTdfcG13VW1LMUh3amhXYWotUlRHRkxiWWNpSlA5R3F5NE4zVUVvb3YwLU9DOWRKRHAtTFJoNmJzRmJzT21YTFh6Qi1oWmM3cWxlb2RFYjdoOHh0UA?oc=5",
           "date": "2026-12-22",
           "ts": 1797960323000,
           "sentiment": "neutral"
+        },
+        {
+          "title": "Should Income Investors Look At Info Edge (India) Limited (NSE:NAUKRI) Before Its Ex-Dividend?",
+          "source": "Webull",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XTTQ4ZGNXX1VOWVBYM2g0T011WTVad28zY1pFTUlVbEdwaVMxTVVqTnRvcHVVN3Nrc1RseGxtcXZaVG4wRENlbElVX1VxN3RCS3ZvQWt6bzc?oc=5",
+          "date": "2026-11-01",
+          "ts": 1793516400000,
+          "sentiment": "positive"
         },
         {
           "title": "Info Edge Q1 results: Naukri operator’s profit soars 51% YoY to ₹446 crore, revenue jumps 11% ; shares jump 6%",
@@ -5965,204 +5770,25 @@
           "date": "2026-07-07",
           "ts": 1783407600000,
           "sentiment": "neutral"
+        },
+        {
+          "title": "NAUKRI Option Chain: Live NSE Option Chain Data, OI & Price",
+          "source": "Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFg1TXdEQzFJeUNOX3RQX1J2ZnQxTWV0ejh0NVllMWJUV0ptWm8tTk9NR1pGQ3NmZjRPamZqME96NF9SZFozOUVjNXhYMG1qQmYzOFE0TnZKVUIwOEhqSVU4ZjhyVGdFc24yQ1Y1NWw1aGEyU2tZei0zSEF5TkRnblFtOTItMmI4eDRQcm1SWUFXMEE?oc=5",
+          "date": "2026-04-26",
+          "ts": 1777167640000,
+          "sentiment": "neutral"
         }
       ],
       "newsSentiment": {
-        "pos": 1,
+        "pos": 2,
         "neg": 0,
-        "neu": 4
+        "neu": 3
       },
       "links": {
         "screener": "https://www.screener.in/company/NAUKRI/consolidated/",
         "nse": "https://www.nseindia.com/get-quotes/equity?symbol=NAUKRI",
         "trendlynePledge": "https://trendlyne.com/equity/share-holding/NAUKRI/"
-      }
-    },
-    {
-      "symbol": "AJANTPHARM",
-      "companyName": "Ajanta Pharmaceuticals Ltd.",
-      "industry": "Healthcare",
-      "triggerDate": "2026-12-02",
-      "triggerClose": 3329.6,
-      "latestClose": 3312.8,
-      "retPct": -0.5,
-      "peakPct": 2.56,
-      "readinessScore": 56.93,
-      "delPct": 58.19,
-      "latestDelPct": 67.01,
-      "hasGoldenConfluence": false,
-      "annualZone": "Above Ann R3",
-      "rrRatio": 2.37,
-      "s3": 3319.84,
-      "s4": 3255.38,
-      "r3": 3448.76,
-      "rsi": 48.38,
-      "rsVsNifty": 0.3,
-      "sectorRank": 1,
-      "status": "Below S3",
-      "scope": "monthly",
-      "inFoBan": false,
-      "deals": [],
-      "fundamentals": {
-        "basis": "consolidated",
-        "url": "https://www.screener.in/company/AJANTPHARM/consolidated/",
-        "marketCapCr": 41396,
-        "pe": 32.8,
-        "bookValue": 389,
-        "divYield": 0.97,
-        "roce": 34.5,
-        "roe": 27.1,
-        "high52": 3797,
-        "low52": 2652,
-        "latestQuarter": "Sep 2026",
-        "quarterLabels": [
-          "Sep 2025",
-          "Dec 2025",
-          "Mar 2026",
-          "Jun 2026",
-          "Sep 2026"
-        ],
-        "sales": {
-          "latest": 1794,
-          "qoqPct": 10.33,
-          "yoyPct": 32.5,
-          "trend5": [
-            1354,
-            1375,
-            1422,
-            1626,
-            1794
-          ]
-        },
-        "netProfit": {
-          "latest": 388,
-          "qoqPct": 16.17,
-          "yoyPct": 49.23,
-          "trend5": [
-            260,
-            274,
-            267,
-            334,
-            388
-          ]
-        },
-        "opm": {
-          "latest": 31,
-          "qoqPct": 19.23,
-          "yoyPct": 29.17,
-          "trend5": [
-            24,
-            28,
-            23,
-            26,
-            31
-          ]
-        },
-        "eps": {
-          "latest": 31.06,
-          "qoqPct": 16.11,
-          "yoyPct": 49.11,
-          "trend5": [
-            20.83,
-            21.91,
-            21.35,
-            26.75,
-            31.06
-          ]
-        },
-        "shareholdingQ": {
-          "periods": [
-            "Dec 2025",
-            "Mar 2026",
-            "Jun 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 63.47,
-          "promoterChg": -0.02,
-          "fii": 7.62,
-          "fiiChg": -0.06,
-          "dii": 21.94,
-          "diiChg": 0.14,
-          "public": 6.96,
-          "publicChg": -0.07,
-          "fiiYoY": -0.91,
-          "diiYoY": 4.04,
-          "promoterYoY": -2.78
-        },
-        "shareholdingY": {
-          "periods": [
-            "Mar 2024",
-            "Mar 2025",
-            "Mar 2026",
-            "Sep 2026"
-          ],
-          "latestPeriod": "Sep 2026",
-          "promoter": 63.47,
-          "promoterChg": -2.78,
-          "fii": 7.62,
-          "fiiChg": -0.64,
-          "dii": 21.94,
-          "diiChg": 3.58,
-          "public": 6.96,
-          "publicChg": -0.18,
-          "fiiYoY": -2.38,
-          "diiYoY": 6.42,
-          "promoterYoY": -2.64
-        },
-        "pledgePct": null
-      },
-      "news": [
-        {
-          "title": "Ajanta Pharma (NSEI:AJANTPHARM) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNm15WEcwVnp5d0tCZTRIc3FYandmVVNqckpJOW1FcmE5NjdhOUlqSUppUTA5d3V0aG1qdWJPSGk0UndGWU01UER1Y2lPR0hZdG14dkhkelNtQlExWi13ZnpIbDR5ZXdxc1J1YjlEOEFFUGZwcXc0aXlOOTRuc1dhM0NHM01mTkdYazVORU5JaHBxZHFQTVVUS2EwZnk2X0E?oc=5",
-          "date": "2026-11-02",
-          "ts": 1793606400000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "AJANTPHARM Forecast — Price Target — Prediction for 2027",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91S3Bpb1hmTkQxcEt3Nm1BWmliNnJxSUFZTHBVamlZVHJZazd5TnBQVkxJZm1vS1RqTGtUTzIyTVhiaWpBR2tBRXpiOXJWOGIxX1NITWJLQlFTSkhDekQ4OGhmNThEWGNGaWtHN0ZOSS1kYUlaamM5emlneVVUZw?oc=5",
-          "date": "2026-06-27",
-          "ts": 1782527398000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "We Think That There Are Some Issues For Ajanta Pharma (NSE:AJANTPHARM) Beyond Its Promising Earnings",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSFNhVEduSklmSG5lcElyQ3IxMVphODdTMlpsVVpvdndwa3k4VEhjYUtVa1RqeUl0T0NWTXdnelVIVUYxQU9fVmtfMld0Q1lCUEVObFBhaFhxc0lBRzduYzNVX0dOb3Z5NjBvZV8zUWFCQ2pyTDk0NUFRRUFmbm5DTC1wYlVXOXdjaGNtM0RKbDlZUXQ1b3ZVYmg3RnZ0aFBYY1BqWm5BZGVHMUNIS1VhejRETktnbjN1ZWd6VFpFc1FrWWdjSTZiTkRTOXV2ZEl6dFFxcWZWenFFTEd6czJoUV9JTndhZkZ5Z3JMMHNR0gHzAUFVX3lxTE9pNzZ2aVJzb0RhQ1hVSWs3TzllV3JNZzFOTTFSeWdfUXRRdi1tRWdYLTJvV2pmY2dtbDljOTFKS2FEazRtSktpQmRIVWZzbXk5cmltNUdrSFV0b2cxTEpCcUo1M2U1VjBleTlHcDI5blNTM250dHRfZDRzTkhFVEdFR0RRVEs4VzRQelhoSTJGSE9fZmhEbzg1ckFzSnprVUhpTzlsSnl5TjdyYzhPd0ZPekNzWXVNUVdYNE8tRlo5YWo4aTNRUVEzYVRXS2lKblN1UGpsNEdRT3lDVW1YZVZweHhDaHhnRWxkdFVzaVlTbkUybw?oc=5",
-          "date": "2026-05-13",
-          "ts": 1778655600000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Ajanta Pharma Ltd. Share Price Today | Ajanta Pharma Live NSE/BSE",
-          "source": "Value Research",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoX2NzZTdvcmlXTGlWOF8xSGlwLUJwa0xtWHE1cDhyRFJEa1B3UDhNanZFT1NkMTVVZVVHamU0cmZIemVYU1VoaVpEaFZpSG0xRF9uVmZtanFsa1R4Wm80bG1tRmstSlpRajFJMVlCU2laQnlOakE?oc=5",
-          "date": "2022-03-25",
-          "ts": 1648203838000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Ajanta Pharma Share Price - Live NSE: AJANTPHARM Stock Price & Chart",
-          "source": "Upstox",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56NW8wenZueXNiOWhpb28wWGI0RzlWd0xDeDd5ZlpMV1ZTNEtnSUxQcnNYVk9aMERrZDk2REY5dkRPLUFFYmVxdUR5Y0ZHVjR1QUM4Y3YtT3NWOWR2QklxUUdIT25ycGtncnBOSA?oc=5",
-          "date": "2021-10-22",
-          "ts": 1634911823000,
-          "sentiment": "neutral"
-        }
-      ],
-      "newsSentiment": {
-        "pos": 0,
-        "neg": 0,
-        "neu": 5
-      },
-      "links": {
-        "screener": "https://www.screener.in/company/AJANTPHARM/consolidated/",
-        "nse": "https://www.nseindia.com/get-quotes/equity?symbol=AJANTPHARM",
-        "trendlynePledge": "https://trendlyne.com/equity/share-holding/AJANTPHARM/"
       }
     },
     {
@@ -6184,7 +5810,7 @@
       "s4": 2362.66,
       "r3": 2679.22,
       "rsi": 68.68,
-      "rsVsNifty": 20.62,
+      "rsVsNifty": 18.49,
       "sectorRank": 1,
       "status": "Hit R3",
       "scope": "monthly",
@@ -6301,19 +5927,27 @@
       },
       "news": [
         {
+          "title": "Laurus Labs Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83Y2pNbUFDV0hEcElNTVJnRnI3TXdVZkRybHkxcDl6aUNfUHZJa1RtYmtIZGlXaERIaFpTVWVMRGpHU1NrQjJRWUZ5Y1otU1BiX1hJUDFFSjR2TzhpTFBrSXF2T2hMVU5mcjRWZDBFc2RYdHFvMWc?oc=5",
+          "date": "2026-12-23",
+          "ts": 1798012800000,
+          "sentiment": "neutral"
+        },
+        {
+          "title": "Laurus Labs (NSEI:LAURUSLABS) - Stock Analysis",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSnAwdTdPaWdtOFcxNlVmemdqWktxV01JYzh4c3F6X2k0b2kxX3IyaHg3TWhYVDZHU3ZicVZzdTRhVE9xUDVhcV82a20zamN4bllLN3RNNkFkYUxHRzQ0UGVsZG1UaU1wbDlmM3AtUTdpTXhGOGlobUNPVVZ3bGcxcGVHNjRsRGM5SFI2WDhVT2dqT0E?oc=5",
+          "date": "2026-12-23",
+          "ts": 1798012800000,
+          "sentiment": "neutral"
+        },
+        {
           "title": "Laurus Labs Share Price - Live NSE: LAURUSLABS Stock Price & Chart",
           "source": "Upstox",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwUkgyOV9sYnJhNVFYV2RkNkd2TmRHamNNMmV6NF83ajlvdU5QMmViUjI2d3RIbW5QZ01MQ2JMcF96ZnNNVEJhcms2ZHRFWWFPTDd4MnM3WUVFU29SX0lmMUNBTHZ4b0xLMWc?oc=5",
           "date": "2026-12-23",
           "ts": 1798000187000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Laurus Labs (NSEI:LAURUSLABS) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1BfME10RGxDZjFaWkZoT1dfVE9nSWVyY2V2TTliUUpXT3ZGb1JhdzFqZ25hbkhIMXVOeUFZZDR0SnRSOGtXMy1iQkZEbEJMOW04ODJHNElmVl93UmFZRmgzamZkYjNMRnpwS2c5NDZrWHNHRGpycnh3WjUyRk1Xb1NhRkxscTRIY2M3TXZnZy1rMVBrZVg0MFBNTno?oc=5",
-          "date": "2026-12-21",
-          "ts": 1797840000000,
           "sentiment": "neutral"
         },
         {
@@ -6328,14 +5962,6 @@
           "title": "Laurus rallies 19% in 4 days; zooms 111% YTD; what's driving CDMO stock?",
           "source": "Business Standard",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUGtCVmRnajdoNTVQZGVkemR6aFpjYTRZdzdxZUdVc1dsRkpQb0E4Y29qa3diRHRSclc2VFpnMDBWUFltdTJ1aTlLbGNPY3lFR3RqU3VyOU9QX0FpUy1oTUQ0TjI4QnJMaEZWcFlrVFBocWtjNFFQcnJWRjFFTTUtMFNRQ2hmWGQ2ZEJvYkV5cTE0QU16OWwyRFlQeE9kRG9rcEtNS21LTVNvWlhRNUppREMwakVsRlJNVm1pZVVkb3hJa2VYempJNVhxZzBPWC03dDlUZVpMYmc0enFCY19fanZEai1Cd9IB6wFBVV95cUxNeExidlRKb2hHZFc4aVZtdFBSZDYtWmhtTzFxM0dBWVpTQ2Jhc01xWm8wQlZhQldueFFLYTZHdXlLU3BWZEIwUFdZTVZ5MlNKNjVhdllIbDhNQURfS1A4ajQ2M0lnVWxSczFvNmd0Y0p3WlE0THZ2cERHcjFlbldTbUVxeF9ncDlCbE95TDh2cXU5dFZyV1NuSVNHTE9TcVlVRHlWM2RJbWVXRGZEVi1qQi1sSkFBZE1IQlY2Nmw2V00tOU4yTEFHLW81b0kwZTg3MjdhLWZwa0RqWUI1QV9VSEZKWXF2WW90bnVr?oc=5",
-          "date": "2026-10-30",
-          "ts": 1793343600000,
-          "sentiment": "neutral"
-        },
-        {
-          "title": "Laurus Labs Shares Rise 5% After Q2 FY27 Net Profit Jumps 126%",
-          "source": "India Infoline",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOTJFVGJJaEgxVWxDVF9nLUMzQWhqdENXUHZNdk1uT2lFQ2NqcXE5Z3FVd3plMlljVmNUOVRZQlRNUldkclNjLXYwT2UyZGtFeUlBUE1MZXFTUENFVW53cnZMTTdFeEptMV81am1hNnNrMFdoVk4tSXA3V2RRa1FkQkFmOHBwdFJreHJKOXNPekVZQm8tXzlYUnhVTF9UTTU0aDd4ZjYyLXU?oc=5",
           "date": "2026-10-30",
           "ts": 1793343600000,
           "sentiment": "neutral"

@@ -1,6 +1,6 @@
 {
   "activeYear": "2026",
-  "generatedAt": "2026-12-25T09:56:49.098Z",
+  "generatedAt": "2026-12-25T19:06:28.194Z",
   "universeTotal": 500,
   "universeValid": 491,
   "manifest": [
@@ -9,7 +9,7 @@
       "label": "CY 2026",
       "archived": false,
       "sourceYear": "2025",
-      "dataAsOf": "2026-12-24",
+      "dataAsOf": "2026-12-25",
       "totalTracked": 310,
       "touchCount": 151,
       "crossCount": 159,
@@ -22,7 +22,7 @@
       "winRatePct": 45.48,
       "hitR3Count": 148,
       "hitR4Count": 93,
-      "avgRetPct": 7.06,
+      "avgRetPct": 7.07,
       "topPerformer": {
         "symbol": "CUPID",
         "retPct": 405.42

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T09:58:12.124Z",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-25T19:07:28.726Z",
+  "dataAsOf": "2026-12-25",
   "summary": {
-    "totalPicks": 17,
+    "totalPicks": 22,
     "todayCount": 5,
-    "totalDays": 4,
-    "winRatePct": 41.18,
-    "avgRetPct": -0.21,
-    "avgAlphaPct": 0.54,
+    "totalDays": 5,
+    "winRatePct": 31.82,
+    "avgRetPct": -0.16,
+    "avgAlphaPct": 0.42,
     "bestPick": {
       "symbol": "TIPSMUSIC",
       "retPct": 4.56
