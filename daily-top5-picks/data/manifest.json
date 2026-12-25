@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:20:05.967Z",
+  "generatedAt": "2026-12-25T09:58:12.124Z",
   "dataAsOf": "2026-12-24",
   "summary": {
     "totalPicks": 17,
@@ -7,7 +7,7 @@
     "totalDays": 4,
     "winRatePct": 41.18,
     "avgRetPct": -0.21,
-    "avgAlphaPct": -0.42,
+    "avgAlphaPct": 0.54,
     "bestPick": {
       "symbol": "TIPSMUSIC",
       "retPct": 4.56
@@ -16,7 +16,7 @@
       "symbol": "WELCORP",
       "retPct": -3.2
     },
-    "qualifiedPool": 3,
+    "qualifiedPool": 7,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,

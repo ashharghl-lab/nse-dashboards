@@ -1,6 +1,6 @@
 {
   "activeMonth": "2026-12",
-  "generatedAt": "2026-12-24T19:19:13.233Z",
+  "generatedAt": "2026-12-25T09:56:54.097Z",
   "universeTotal": 500,
   "universeValid": 499,
   "enrichedCount": 261,
@@ -16,12 +16,12 @@
       "crossCount": 75,
       "s4SpringBonusCount": 26,
       "confluenceCount": 94,
-      "greenCount": 40,
+      "greenCount": 44,
       "trapCount": 220,
       "approachingCount": 44,
       "holdingS3": 102,
       "holdingPct": 38.78,
-      "winRatePct": 25.86,
+      "winRatePct": 26.24,
       "hitR3Count": 49,
       "avgRetPct": -2.04,
       "topPerformer": {
