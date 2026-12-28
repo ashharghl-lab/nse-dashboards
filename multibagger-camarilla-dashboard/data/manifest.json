@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-25T19:07:14.159Z",
-  "dataAsOf": "2026-12-25",
+  "generatedAt": "2026-12-28T10:56:35.962Z",
+  "dataAsOf": "2026-12-28",
   "counts": {
     "total": 735,
-    "withFundamentals": 440,
-    "green": 179,
-    "primeBuy": 17,
+    "withFundamentals": 473,
+    "green": 181,
+    "primeBuy": 18,
     "annBuy": 25,
-    "monPullback": 73,
-    "monTriggered": 400,
-    "annTriggered": 449,
-    "watchS3": 130,
-    "trending": 87,
-    "extended": 71,
-    "avoid": 332,
+    "monPullback": 64,
+    "monTriggered": 405,
+    "annTriggered": 450,
+    "watchS3": 131,
+    "trending": 99,
+    "extended": 69,
+    "avoid": 329,
     "midcap": 150,
     "smallcap": 243,
     "microcap": 243,
     "largecap": 99,
-    "strongMb": 192
+    "strongMb": 205
   }
 }

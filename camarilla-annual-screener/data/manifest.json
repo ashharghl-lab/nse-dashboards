@@ -1,6 +1,6 @@
 {
   "activeYear": "2026",
-  "generatedAt": "2026-12-25T19:06:28.194Z",
+  "generatedAt": "2026-12-28T10:55:33.896Z",
   "universeTotal": 500,
   "universeValid": 491,
   "manifest": [
@@ -9,7 +9,7 @@
       "label": "CY 2026",
       "archived": false,
       "sourceYear": "2025",
-      "dataAsOf": "2026-12-25",
+      "dataAsOf": "2026-12-28",
       "totalTracked": 310,
       "touchCount": 151,
       "crossCount": 159,
