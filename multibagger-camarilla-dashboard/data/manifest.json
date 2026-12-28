@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T10:56:35.962Z",
+  "generatedAt": "2026-12-28T23:06:05.082Z",
   "dataAsOf": "2026-12-28",
   "counts": {
     "total": 735,
-    "withFundamentals": 473,
+    "withFundamentals": 525,
     "green": 181,
-    "primeBuy": 18,
+    "primeBuy": 19,
     "annBuy": 25,
     "monPullback": 64,
     "monTriggered": 405,
@@ -13,11 +13,11 @@
     "watchS3": 131,
     "trending": 99,
     "extended": 69,
-    "avoid": 329,
+    "avoid": 328,
     "midcap": 150,
     "smallcap": 243,
     "microcap": 243,
     "largecap": 99,
-    "strongMb": 205
+    "strongMb": 221
   }
 }
