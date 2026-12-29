@@ -1,6 +1,6 @@
 {
   "activeYear": "2026",
-  "generatedAt": "2026-12-29T10:30:26.942Z",
+  "generatedAt": "2026-12-29T20:32:12.140Z",
   "universeTotal": 500,
   "universeValid": 491,
   "manifest": [
@@ -10,22 +10,22 @@
       "archived": false,
       "sourceYear": "2025",
       "dataAsOf": "2026-12-29",
-      "totalTracked": 310,
+      "totalTracked": 311,
       "touchCount": 151,
-      "crossCount": 159,
+      "crossCount": 160,
       "s4SpringBonusCount": 73,
-      "greenCount": 81,
-      "trapCount": 237,
+      "greenCount": 86,
+      "trapCount": 225,
       "approachingCount": 4,
-      "holdingS3": 186,
-      "holdingPct": 60,
-      "winRatePct": 46.45,
+      "holdingS3": 180,
+      "holdingPct": 57.88,
+      "winRatePct": 46.3,
       "hitR3Count": 148,
       "hitR4Count": 93,
-      "avgRetPct": 6.95,
+      "avgRetPct": 6.75,
       "topPerformer": {
         "symbol": "CUPID",
-        "retPct": 365.9
+        "retPct": 372.94
       }
     },
     {
