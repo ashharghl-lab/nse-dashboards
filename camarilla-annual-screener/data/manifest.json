@@ -1,6 +1,6 @@
 {
   "activeYear": "2026",
-  "generatedAt": "2026-12-30T09:00:36.785Z",
+  "generatedAt": "2026-12-30T09:11:23.558Z",
   "universeTotal": 500,
   "universeValid": 491,
   "manifest": [
@@ -146,6 +146,102 @@
       "topPerformer": {
         "symbol": "USHAMART",
         "retPct": 202.35
+      }
+    },
+    {
+      "year": "2020",
+      "label": "CY 2020",
+      "archived": true,
+      "sourceYear": "2019",
+      "dataAsOf": "2020-12",
+      "totalTracked": 301,
+      "touchCount": 73,
+      "crossCount": 228,
+      "s4SpringBonusCount": 227,
+      "greenCount": 185,
+      "trapCount": 134,
+      "approachingCount": 6,
+      "holdingS3": 288,
+      "holdingPct": 95.68,
+      "winRatePct": 83.39,
+      "hitR3Count": 198,
+      "hitR4Count": 156,
+      "avgRetPct": 43.78,
+      "topPerformer": {
+        "symbol": "ADANIGREEN",
+        "retPct": 601.74
+      }
+    },
+    {
+      "year": "2019",
+      "label": "CY 2019",
+      "archived": true,
+      "sourceYear": "2018",
+      "dataAsOf": "2019-12",
+      "totalTracked": 218,
+      "touchCount": 153,
+      "crossCount": 65,
+      "s4SpringBonusCount": 39,
+      "greenCount": 38,
+      "trapCount": 185,
+      "approachingCount": 1,
+      "holdingS3": 135,
+      "holdingPct": 61.93,
+      "winRatePct": 48.62,
+      "hitR3Count": 64,
+      "hitR4Count": 29,
+      "avgRetPct": -0.33,
+      "topPerformer": {
+        "symbol": "SCI",
+        "retPct": 89.6
+      }
+    },
+    {
+      "year": "2018",
+      "label": "CY 2018",
+      "archived": true,
+      "sourceYear": "2017",
+      "dataAsOf": "2018-12",
+      "totalTracked": 216,
+      "touchCount": 165,
+      "crossCount": 51,
+      "s4SpringBonusCount": 41,
+      "greenCount": 72,
+      "trapCount": 173,
+      "approachingCount": 0,
+      "holdingS3": 86,
+      "holdingPct": 39.81,
+      "winRatePct": 28.24,
+      "hitR3Count": 49,
+      "hitR4Count": 27,
+      "avgRetPct": -8.75,
+      "topPerformer": {
+        "symbol": "ADANIENT",
+        "retPct": 107.38
+      }
+    },
+    {
+      "year": "2017",
+      "label": "CY 2017",
+      "archived": true,
+      "sourceYear": "2016",
+      "dataAsOf": "2017-12",
+      "totalTracked": 49,
+      "touchCount": 37,
+      "crossCount": 12,
+      "s4SpringBonusCount": 8,
+      "greenCount": 18,
+      "trapCount": 33,
+      "approachingCount": 1,
+      "holdingS3": 42,
+      "holdingPct": 85.71,
+      "winRatePct": 77.55,
+      "hitR3Count": 21,
+      "hitR4Count": 13,
+      "avgRetPct": 22.71,
+      "topPerformer": {
+        "symbol": "ZENTEC",
+        "retPct": 202.2
       }
     }
   ]

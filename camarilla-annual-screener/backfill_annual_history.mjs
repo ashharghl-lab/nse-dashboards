@@ -8,14 +8,17 @@ const ARCHIVE_DIR = path.join(DATA_DIR, "archive");
 const UNIVERSE_FILE = path.join(DATA_DIR, "nifty500_universe.json");
 fs.mkdirSync(ARCHIVE_DIR, { recursive: true });
 
-const TARGET_YEARS = ["2021", "2022", "2023", "2024"];
+const TARGET_YEARS = ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024"];
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
 function round2(v) { return Number.isFinite(v) ? Number(v.toFixed(2)) : null; }
 
-async function fetchYahoo(ticker, range, interval, retries = 2) {
-  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(ticker)}?range=${range}&interval=${interval}`;
+async function fetchYahoo(ticker, rangeOrRangeObj, interval, retries = 2) {
+  const qs = typeof rangeOrRangeObj === "string"
+    ? `range=${rangeOrRangeObj}&interval=${interval}`
+    : `period1=${rangeOrRangeObj.period1}&period2=${rangeOrRangeObj.period2}&interval=${interval}`;
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(ticker)}?${qs}`;
   for (let a = 0; a <= retries; a++) {
     try {
       const res = await fetch(url, {
@@ -472,12 +475,12 @@ async function main() {
     return;
   }
 
-  console.log(`Backfilling CY ${yearsToBuild.join(", ")} for ${universe.length} Nifty 500 stocks (10y monthly OHLC)...`);
-  const nifty = await fetchYahoo("^NSEI", "10y", "1mo");
+  console.log(`Backfilling CY ${yearsToBuild.join(", ")} for ${universe.length} Nifty 500 stocks (max monthly OHLC)...`);
+  const nifty = await fetchYahoo("^NSEI", "max", "1mo");
   const t0 = Date.now();
   let done = 0;
   const records = await runPool(universe, 10, async (item) => {
-    const res = await fetchYahoo(`${item.symbol}.NS`, "10y", "1mo");
+    const res = await fetchYahoo(`${item.symbol}.NS`, "max", "1mo");
     done++;
     if (done % 100 === 0 || done === universe.length) {
       console.log(`  monthly fetched ${done}/${universe.length} (${((Date.now() - t0) / 1000).toFixed(1)}s)`);
@@ -486,7 +489,7 @@ async function main() {
     return { ...item, bars: res.bars, lastTradeDate: res.lastTradeDate };
   });
   const valid = records.filter(Boolean);
-  console.log(`Valid stocks with 10y monthly data: ${valid.length}/${universe.length}`);
+  console.log(`Valid stocks with monthly data: ${valid.length}/${universe.length}`);
 
   const snaps = [];
   const symToFetch = new Set();
@@ -502,13 +505,19 @@ async function main() {
     console.log(`  Built CY ${yr}: ${snap.summary.totalTracked} S3 | ${snap.summary.greenCount} GREEN | Win ${snap.summary.winRatePct}% | Avg ${snap.summary.avgRetPct}% | Top ${snap.summary.topPerformer?.symbol} (${snap.summary.topPerformer?.retPct}%)`);
   }
 
-  console.log(`\nFetching 10y daily bars for ${symToFetch.size} triggered symbols to pin exact S3 touch dates...`);
+  const minYr = Math.min(...yearsToBuild.map(Number));
+  const maxYr = Math.max(...yearsToBuild.map(Number));
+  const dailyRange = {
+    period1: Math.floor(Date.UTC(minYr, 0, 1) / 1000),
+    period2: Math.floor(Date.UTC(maxYr + 1, 0, 5) / 1000),
+  };
+  console.log(`\nFetching daily bars (${minYr}–${maxYr}) for ${symToFetch.size} triggered symbols to pin exact S3 touch dates...`);
   const t1 = Date.now();
   let dDone = 0;
   const dailyBySym = new Map();
   const symArr = Array.from(symToFetch);
   await runPool(symArr, 10, async (sym) => {
-    const res = await fetchYahoo(`${sym}.NS`, "10y", "1d");
+    const res = await fetchYahoo(`${sym}.NS`, dailyRange, "1d");
     dDone++;
     if (dDone % 100 === 0 || dDone === symArr.length) {
       console.log(`  daily fetched ${dDone}/${symArr.length} (${((Date.now() - t1) / 1000).toFixed(1)}s)`);
