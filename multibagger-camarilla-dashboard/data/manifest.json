@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T10:23:43.359Z",
+  "generatedAt": "2026-12-30T19:58:54.481Z",
   "dataAsOf": "2026-12-30",
   "counts": {
     "total": 735,
-    "withFundamentals": 535,
+    "withFundamentals": 540,
     "green": 181,
     "primeBuy": 16,
     "annBuy": 22,
@@ -18,6 +18,6 @@
     "smallcap": 243,
     "microcap": 243,
     "largecap": 99,
-    "strongMb": 224
+    "strongMb": 227
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:24:06.960Z",
+  "generatedAt": "2026-12-30T19:59:14.056Z",
   "dataAsOf": "2026-12-30",
   "summary": {
     "totalPicks": 29,
@@ -7,7 +7,7 @@
     "totalDays": 8,
     "winRatePct": 41.38,
     "avgRetPct": 0.04,
-    "avgAlphaPct": 1.16,
+    "avgAlphaPct": 0.38,
     "bestPick": {
       "symbol": "TBOTEK",
       "retPct": 6.86
@@ -16,7 +16,7 @@
       "symbol": "CEMPRO",
       "retPct": -5.74
     },
-    "qualifiedPool": 6,
+    "qualifiedPool": 2,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,
