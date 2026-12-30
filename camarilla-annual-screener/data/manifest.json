@@ -1,6 +1,6 @@
 {
   "activeYear": "2026",
-  "generatedAt": "2026-12-29T20:32:12.140Z",
+  "generatedAt": "2026-12-30T09:00:36.785Z",
   "universeTotal": 500,
   "universeValid": 491,
   "manifest": [
@@ -50,6 +50,102 @@
       "topPerformer": {
         "symbol": "HINDCOPPER",
         "retPct": 134.75
+      }
+    },
+    {
+      "year": "2024",
+      "label": "CY 2024",
+      "archived": true,
+      "sourceYear": "2023",
+      "dataAsOf": "2024-12",
+      "totalTracked": 180,
+      "touchCount": 118,
+      "crossCount": 62,
+      "s4SpringBonusCount": 43,
+      "greenCount": 68,
+      "trapCount": 113,
+      "approachingCount": 0,
+      "holdingS3": 134,
+      "holdingPct": 74.44,
+      "winRatePct": 59.44,
+      "hitR3Count": 123,
+      "hitR4Count": 98,
+      "avgRetPct": 17.82,
+      "topPerformer": {
+        "symbol": "PGEL",
+        "retPct": 365.01
+      }
+    },
+    {
+      "year": "2023",
+      "label": "CY 2023",
+      "archived": true,
+      "sourceYear": "2022",
+      "dataAsOf": "2023-12",
+      "totalTracked": 189,
+      "touchCount": 108,
+      "crossCount": 81,
+      "s4SpringBonusCount": 30,
+      "greenCount": 126,
+      "trapCount": 71,
+      "approachingCount": 0,
+      "holdingS3": 185,
+      "holdingPct": 97.88,
+      "winRatePct": 93.12,
+      "hitR3Count": 147,
+      "hitR4Count": 125,
+      "avgRetPct": 68.02,
+      "topPerformer": {
+        "symbol": "HBLENGINE",
+        "retPct": 358.16
+      }
+    },
+    {
+      "year": "2022",
+      "label": "CY 2022",
+      "archived": true,
+      "sourceYear": "2021",
+      "dataAsOf": "2022-12",
+      "totalTracked": 238,
+      "touchCount": 159,
+      "crossCount": 79,
+      "s4SpringBonusCount": 56,
+      "greenCount": 90,
+      "trapCount": 165,
+      "approachingCount": 3,
+      "holdingS3": 179,
+      "holdingPct": 75.21,
+      "winRatePct": 60.92,
+      "hitR3Count": 111,
+      "hitR4Count": 66,
+      "avgRetPct": 17.35,
+      "topPerformer": {
+        "symbol": "FACT",
+        "retPct": 230.84
+      }
+    },
+    {
+      "year": "2021",
+      "label": "CY 2021",
+      "archived": true,
+      "sourceYear": "2020",
+      "dataAsOf": "2021-12",
+      "totalTracked": 47,
+      "touchCount": 34,
+      "crossCount": 13,
+      "s4SpringBonusCount": 1,
+      "greenCount": 15,
+      "trapCount": 41,
+      "approachingCount": 2,
+      "holdingS3": 39,
+      "holdingPct": 82.98,
+      "winRatePct": 72.34,
+      "hitR3Count": 29,
+      "hitR4Count": 19,
+      "avgRetPct": 28.72,
+      "topPerformer": {
+        "symbol": "USHAMART",
+        "retPct": 202.35
       }
     }
   ]

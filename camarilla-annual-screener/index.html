@@ -197,7 +197,10 @@
     </div>
   </div>
 
-  <script src="data/annual_data.js"></script>
+  <script>
+    const cb = /^https?:/.test(location.protocol) ? "?v=" + Date.now() : "";
+    document.write('<script src="data/annual_data.js' + cb + '"><\/script>');
+  </script>
   <script src="app.js"></script>
 </body>
 </html>
