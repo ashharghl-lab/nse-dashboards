@@ -200,7 +200,10 @@ node enrich_tapetide.mjs --symbol=SUNPHARMA</pre>
     </div>
   </div>
 
-  <script src="data/dashboard_data.js"></script>
+  <script>
+    const cb = /^https?:/.test(location.protocol) ? "?v=" + Date.now() : "";
+    document.write('<script src="data/dashboard_data.js' + cb + '"><\/script>');
+  </script>
   <script src="app.js"></script>
 </body>
 </html>
