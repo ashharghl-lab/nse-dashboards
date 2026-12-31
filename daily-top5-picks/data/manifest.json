@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:18:19.193Z",
+  "generatedAt": "2026-12-31T20:19:12.916Z",
   "dataAsOf": "2026-12-31",
   "summary": {
     "totalPicks": 31,
@@ -7,7 +7,7 @@
     "totalDays": 9,
     "winRatePct": 51.61,
     "avgRetPct": 1.2,
-    "avgAlphaPct": 1.4,
+    "avgAlphaPct": 2.31,
     "bestPick": {
       "symbol": "TBOTEK",
       "retPct": 12.48
@@ -16,7 +16,7 @@
       "symbol": "MSUMI",
       "retPct": -9.5
     },
-    "qualifiedPool": 2,
+    "qualifiedPool": 0,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,
