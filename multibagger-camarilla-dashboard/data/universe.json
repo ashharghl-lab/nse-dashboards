@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:58:21.933Z",
+  "updatedAt": "2026-12-31T10:17:43.678Z",
   "stocks": [
     {
       "symbol": "360ONE",
@@ -1605,6 +1605,13 @@
       "inNifty500": true
     },
     {
+      "symbol": "DHOOTTRANS",
+      "companyName": "Dhoot Transmission Ltd.",
+      "industry": "Automobile and Auto Components",
+      "tier": "Smallcap 250",
+      "inNifty500": true
+    },
+    {
       "symbol": "LALPATHLAB",
       "companyName": "Dr. Lal Path Labs Ltd.",
       "industry": "Healthcare",
@@ -1782,13 +1789,6 @@
     {
       "symbol": "HBLENGINE",
       "companyName": "HBL Engineering Ltd.",
-      "industry": "Capital Goods",
-      "tier": "Smallcap 250",
-      "inNifty500": true
-    },
-    {
-      "symbol": "HEGAM",
-      "companyName": "HEG Advanced Materials Ltd.",
       "industry": "Capital Goods",
       "tier": "Smallcap 250",
       "inNifty500": true
@@ -3404,13 +3404,6 @@
       "inNifty500": false
     },
     {
-      "symbol": "INDIAGLYCO",
-      "companyName": "India Glycols Ltd.",
-      "industry": "Fast Moving Consumer Goods",
-      "tier": "Microcap 250",
-      "inNifty500": false
-    },
-    {
       "symbol": "IMFA",
       "companyName": "Indian Metals & Ferro Alloys Ltd.",
       "industry": "Metals & Mining",
@@ -3687,6 +3680,13 @@
       "symbol": "METROPOLIS",
       "companyName": "Metropolis Healthcare Ltd.",
       "industry": "Healthcare",
+      "tier": "Microcap 250",
+      "inNifty500": false
+    },
+    {
+      "symbol": "MILKYMIST",
+      "companyName": "Milky Mist Dairy Food Ltd.",
+      "industry": "Fast Moving Consumer Goods",
       "tier": "Microcap 250",
       "inNifty500": false
     },

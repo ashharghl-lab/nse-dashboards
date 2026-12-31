@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-30T19:59:14.056Z",
-  "dataAsOf": "2026-12-30",
+  "generatedAt": "2026-12-31T10:18:19.193Z",
+  "dataAsOf": "2026-12-31",
   "summary": {
-    "totalPicks": 29,
-    "todayCount": 5,
-    "totalDays": 8,
-    "winRatePct": 41.38,
-    "avgRetPct": 0.04,
-    "avgAlphaPct": 0.38,
+    "totalPicks": 31,
+    "todayCount": 2,
+    "totalDays": 9,
+    "winRatePct": 51.61,
+    "avgRetPct": 1.2,
+    "avgAlphaPct": 1.4,
     "bestPick": {
       "symbol": "TBOTEK",
-      "retPct": 6.86
+      "retPct": 12.48
     },
     "worstPick": {
-      "symbol": "CEMPRO",
-      "retPct": -5.74
+      "symbol": "MSUMI",
+      "retPct": -9.5
     },
     "qualifiedPool": 2,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,
-    "note": "Found full 5 high-conviction setups (≥ 68/100)."
+    "note": "Only 2 stocks cleared the 68/100 conviction bar — never forcing weak picks."
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:57:54.172Z",
+  "updatedAt": "2026-12-31T10:16:58.080Z",
   "stocks": [
     {
       "symbol": "360ONE",
@@ -722,6 +722,11 @@
       "industry": "Consumer Services"
     },
     {
+      "symbol": "DHOOTTRANS",
+      "companyName": "Dhoot Transmission Ltd.",
+      "industry": "Automobile and Auto Components"
+    },
+    {
       "symbol": "DIVISLAB",
       "companyName": "Divi's Laboratories Ltd.",
       "industry": "Healthcare"
@@ -1005,11 +1010,6 @@
       "symbol": "HDFCLIFE",
       "companyName": "HDFC Life Insurance Company Ltd.",
       "industry": "Financial Services"
-    },
-    {
-      "symbol": "HEGAM",
-      "companyName": "HEG Advanced Materials Ltd.",
-      "industry": "Capital Goods"
     },
     {
       "symbol": "HFCL",
