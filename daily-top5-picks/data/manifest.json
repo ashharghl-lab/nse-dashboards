@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-31T20:19:12.916Z",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T10:46:06.392Z",
+  "dataAsOf": "2027-01-01",
   "summary": {
     "totalPicks": 31,
-    "todayCount": 2,
+    "todayCount": 0,
     "totalDays": 9,
-    "winRatePct": 51.61,
-    "avgRetPct": 1.2,
-    "avgAlphaPct": 2.31,
+    "winRatePct": 54.84,
+    "avgRetPct": 0.51,
+    "avgAlphaPct": 0.84,
     "bestPick": {
       "symbol": "TBOTEK",
-      "retPct": 12.48
+      "retPct": 11.6
     },
     "worstPick": {
       "symbol": "MSUMI",
-      "retPct": -9.5
+      "retPct": -8.12
     },
     "qualifiedPool": 0,
     "minConviction": 68,
     "maxPerDay": 5,
     "cooldownDays": 14,
-    "note": "Only 2 stocks cleared the 68/100 conviction bar — never forcing weak picks."
+    "note": "0 stocks cleared all safety checks + 68/100 conviction bar today — stay patient in cash."
   }
 }

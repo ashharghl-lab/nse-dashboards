@@ -1,9 +1,30 @@
 {
-  "activeYear": "2026",
-  "generatedAt": "2026-12-31T20:18:15.618Z",
+  "activeYear": "2027",
+  "generatedAt": "2027-01-01T10:45:13.561Z",
   "universeTotal": 500,
-  "universeValid": 490,
+  "universeValid": 491,
   "manifest": [
+    {
+      "year": "2027",
+      "label": "CY 2027",
+      "archived": false,
+      "sourceYear": "2026",
+      "dataAsOf": "2027-01-01",
+      "totalTracked": 0,
+      "touchCount": 0,
+      "crossCount": 0,
+      "s4SpringBonusCount": 0,
+      "greenCount": 0,
+      "trapCount": 0,
+      "approachingCount": 3,
+      "holdingS3": 0,
+      "holdingPct": 0,
+      "winRatePct": 0,
+      "hitR3Count": 0,
+      "hitR4Count": 0,
+      "avgRetPct": 0,
+      "topPerformer": null
+    },
     {
       "year": "2026",
       "label": "CY 2026",

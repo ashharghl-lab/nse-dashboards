@@ -1,0 +1,200 @@
+{
+  "year": "2027",
+  "label": "CY 2027",
+  "sourceYear": "2026",
+  "archived": false,
+  "generatedAt": "2027-01-01T10:45:13.405Z",
+  "dataAsOf": "2027-01-01",
+  "activeMonths": [
+    "2027-01"
+  ],
+  "calendarColumns": [
+    {
+      "monthKey": "2027-01",
+      "monthNum": 1,
+      "label": "Jan 27",
+      "status": "traded"
+    },
+    {
+      "monthKey": "2027-02",
+      "monthNum": 2,
+      "label": "Feb 27",
+      "status": "upcoming"
+    },
+    {
+      "monthKey": "2027-03",
+      "monthNum": 3,
+      "label": "Mar 27",
+      "status": "upcoming"
+    },
+    {
+      "monthKey": "2027-04",
+      "monthNum": 4,
+      "label": "Apr 27",
+      "status": "upcoming"
+    },
+    {
+      "monthKey": "2027-05",
+      "monthNum": 5,
+      "label": "May 27",
+      "status": "upcoming"
+    },
+    {
+      "monthKey": "2027-06",
+      "monthNum": 6,
+      "label": "Jun 27",
+      "status": "upcoming"
+    },
+    {
+      "monthKey": "2027-07",
+      "monthNum": 7,
+      "label": "Jul 27",
+      "status": "upcoming"
+    },
+    {
+      "monthKey": "2027-08",
+      "monthNum": 8,
+      "label": "Aug 27",
+      "status": "upcoming"
+    },
+    {
+      "monthKey": "2027-09",
+      "monthNum": 9,
+      "label": "Sep 27",
+      "status": "upcoming"
+    },
+    {
+      "monthKey": "2027-10",
+      "monthNum": 10,
+      "label": "Oct 27",
+      "status": "upcoming"
+    },
+    {
+      "monthKey": "2027-11",
+      "monthNum": 11,
+      "label": "Nov 27",
+      "status": "upcoming"
+    },
+    {
+      "monthKey": "2027-12",
+      "monthNum": 12,
+      "label": "Dec 27",
+      "status": "upcoming"
+    }
+  ],
+  "sectorStats": [],
+  "approaching": [
+    {
+      "symbol": "CASTROLIND",
+      "companyName": "Castrol India Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "latestClose": 190.21,
+      "s3": 182.02,
+      "s4": 172.87,
+      "pivot": 188.23,
+      "r3": 200.34,
+      "r4": 209.49,
+      "distFromS3Pct": 4.5,
+      "zone": "Above S3 (Watch)",
+      "aboveTrend": true,
+      "sma10Rising": true,
+      "rsi": 49.14,
+      "rsiDiv": false,
+      "histRising": true,
+      "rsVsNifty": 0,
+      "priorRangePct": 17.42,
+      "isPriorWinner": false,
+      "wickRatio": 0.48,
+      "rr": 0.58,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorAvgRet": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 59.8,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "ABBOTINDIA",
+      "companyName": "Abbott India Ltd.",
+      "industry": "Healthcare",
+      "latestClose": 27360,
+      "s3": 26196.5,
+      "s4": 25003,
+      "pivot": 27010,
+      "r3": 28583.5,
+      "r4": 29777,
+      "distFromS3Pct": 4.44,
+      "zone": "Above S3 (Watch)",
+      "aboveTrend": true,
+      "sma10Rising": true,
+      "rsi": 49.87,
+      "rsiDiv": false,
+      "histRising": true,
+      "rsVsNifty": 0,
+      "priorRangePct": 15.85,
+      "isPriorWinner": false,
+      "wickRatio": 0.36,
+      "rr": 0.52,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorAvgRet": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 58.6,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "DELHIVERY",
+      "companyName": "Delhivery Ltd.",
+      "industry": "Services",
+      "latestClose": 430.15,
+      "s3": 420.18,
+      "s4": 376.36,
+      "pivot": 450.88,
+      "r3": 507.82,
+      "r4": 551.64,
+      "distFromS3Pct": 2.37,
+      "zone": "Above S3 (Watch)",
+      "aboveTrend": false,
+      "sma10Rising": true,
+      "rsi": 49.17,
+      "rsiDiv": false,
+      "histRising": false,
+      "rsVsNifty": 0,
+      "priorRangePct": 34.34,
+      "isPriorWinner": false,
+      "wickRatio": 0.08,
+      "rr": 1.44,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorAvgRet": null,
+      "sectorQuartile": "mid",
+      "traps": [],
+      "readinessScore": 27.8,
+      "trafficLight": "RED"
+    }
+  ],
+  "summary": {
+    "totalTracked": 0,
+    "touchCount": 0,
+    "crossCount": 0,
+    "s4SpringBonusCount": 0,
+    "greenCount": 0,
+    "trapCount": 0,
+    "approachingCount": 3,
+    "holdingS3": 0,
+    "holdingPct": 0,
+    "winRatePct": 0,
+    "hitR3Count": 0,
+    "hitR4Count": 0,
+    "avgRetPct": 0,
+    "topPerformer": null
+  },
+  "rows": [],
+  "newTriggers": []
+}

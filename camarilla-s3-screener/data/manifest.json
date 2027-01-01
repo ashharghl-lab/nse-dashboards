@@ -1,15 +1,38 @@
 {
-  "activeMonth": "2026-12",
-  "generatedAt": "2026-12-31T20:18:20.460Z",
+  "activeMonth": "2027-01",
+  "generatedAt": "2027-01-01T10:45:18.491Z",
   "universeTotal": 500,
   "universeValid": 499,
-  "enrichedCount": 290,
+  "enrichedCount": 0,
   "deliverySource": "Official NSE Bhavcopy",
   "manifest": [
     {
+      "monthKey": "2027-01",
+      "label": "January 2027",
+      "archived": false,
+      "dataAsOf": "2027-01-01",
+      "totalTracked": 8,
+      "touchCount": 8,
+      "crossCount": 0,
+      "s4SpringBonusCount": 0,
+      "confluenceCount": 8,
+      "greenCount": 2,
+      "trapCount": 5,
+      "approachingCount": 200,
+      "holdingS3": 8,
+      "holdingPct": 100,
+      "winRatePct": 0,
+      "hitR3Count": 0,
+      "avgRetPct": 0,
+      "topPerformer": {
+        "symbol": "CASTROLIND",
+        "retPct": 0
+      }
+    },
+    {
       "monthKey": "2026-12",
       "label": "December 2026",
-      "archived": false,
+      "archived": true,
       "dataAsOf": "2026-12-31",
       "totalTracked": 292,
       "touchCount": 201,

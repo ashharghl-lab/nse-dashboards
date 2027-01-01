@@ -3,7 +3,7 @@
   "label": "December 2026",
   "sourceMonthKey": "2026-11",
   "sourceMonthLabel": "November 2026",
-  "archived": false,
+  "archived": true,
   "generatedAt": "2026-12-31T20:18:20.346Z",
   "dataAsOf": "2026-12-31",
   "tradingDates": [

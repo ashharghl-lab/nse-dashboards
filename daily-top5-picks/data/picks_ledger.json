@@ -69,29 +69,34 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 283.7,
-      "retPct": 0,
-      "niftyRetPct": -0.91,
-      "alphaPct": 0.91,
+      "latestDate": "2027-01-01",
+      "latestPrice": 280.55,
+      "retPct": -1.11,
+      "niftyRetPct": -0.14,
+      "alphaPct": -0.97,
       "peakPrice": 283.7,
       "peakRetPct": 0,
-      "troughPrice": 283.7,
-      "maxDrawdownPct": 0,
-      "daysHeld": 0,
-      "exitAlert": "Fresh Entry",
+      "troughPrice": 280.55,
+      "maxDrawdownPct": -1.11,
+      "daysHeld": 1,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-31",
           "c": 283.7,
           "retPct": 0
+        },
+        {
+          "date": "2027-01-01",
+          "c": 280.55,
+          "retPct": -1.11
         }
       ],
-      "liveSma200": 262.15,
-      "liveAnnS4": 249.14,
-      "liveAnnR3": 368.37,
+      "liveSma200": 262.48,
+      "liveAnnS4": 206.75,
+      "liveAnnR3": 322.17,
       "liveTrail25": 212.77,
-      "taxBand": "STCG (366d)"
+      "taxBand": "STCG (365d)"
     },
     {
       "id": "2026-12-31_LTTS",
@@ -166,35 +171,40 @@
         "momActionPlan": "Staggered buy zone at 50 DMA / Mon S3 (-7.92% off high). Watch for green close > ₹4591.8. Stop: close < ₹3610.72."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 4390.5,
-      "retPct": 0,
-      "niftyRetPct": -0.91,
-      "alphaPct": 0.91,
-      "peakPrice": 4390.5,
-      "peakRetPct": 0,
+      "latestDate": "2027-01-01",
+      "latestPrice": 4415.8,
+      "retPct": 0.58,
+      "niftyRetPct": -0.14,
+      "alphaPct": 0.72,
+      "peakPrice": 4415.8,
+      "peakRetPct": 0.58,
       "troughPrice": 4390.5,
       "maxDrawdownPct": 0,
-      "daysHeld": 0,
-      "exitAlert": "Fresh Entry",
+      "daysHeld": 1,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-31",
           "c": 4390.5,
           "retPct": 0
+        },
+        {
+          "date": "2027-01-01",
+          "c": 4415.8,
+          "retPct": 0.58
         }
       ],
-      "liveMomStage": "Pullback Buy Zone",
+      "liveMomStage": "Prime Pullback Entry",
       "liveMomHorizon": "6M Rocket",
       "liveMomSupports": [
         "50 DMA",
         "Mon S3"
       ],
-      "liveSma200": 3610.72,
-      "liveAnnS4": 3493.82,
-      "liveAnnR3": 4838.96,
-      "liveTrail25": 3292.88,
-      "taxBand": "STCG (366d)"
+      "liveSma200": 3617.3,
+      "liveAnnS4": 3396.97,
+      "liveAnnR3": 4887.26,
+      "liveTrail25": 3311.85,
+      "taxBand": "STCG (365d)"
     },
     {
       "id": "2026-12-30_PVRINOX",
@@ -265,17 +275,17 @@
         "momActionPlan": "Enter 50% now near 50 DMA + Mon S3 (-7.9% off 52W high, RSI 46.95, reversal candle). Add 50% on close > ₹1647.45. Stop: close < ₹1211.67."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1607.5,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1607.6,
       "retPct": -0.54,
-      "niftyRetPct": 0,
-      "alphaPct": -0.54,
+      "niftyRetPct": 0.78,
+      "alphaPct": -1.32,
       "peakPrice": 1616.3,
       "peakRetPct": 0,
       "troughPrice": 1607.5,
       "maxDrawdownPct": -0.54,
-      "daysHeld": 1,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 2,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-30",
@@ -286,19 +296,24 @@
           "date": "2026-12-31",
           "c": 1607.5,
           "retPct": -0.54
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1607.6,
+          "retPct": -0.54
         }
       ],
-      "liveMomStage": "Pullback Buy Zone",
+      "liveMomStage": "Prime Pullback Entry",
       "liveMomHorizon": "1Y Leader",
       "liveMomSupports": [
         "50 DMA",
         "Mon S3"
       ],
-      "liveSma200": 1214.62,
-      "liveAnnS4": 740.75,
-      "liveAnnR3": 1152.43,
+      "liveSma200": 1217.43,
+      "liveAnnS4": 1141.32,
+      "liveAnnR3": 1840.59,
       "liveTrail25": 1212.22,
-      "taxBand": "STCG (365d)"
+      "taxBand": "STCG (364d)"
     },
     {
       "id": "2026-12-30_BHEL",
@@ -372,17 +387,17 @@
         "momActionPlan": "Staggered buy zone at 50 DMA / 100 DMA / Mon S3 (-8.19% off high). Watch for green close > ₹457.05. Stop: close < ₹393.09."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 443.25,
-      "retPct": 4.05,
-      "niftyRetPct": 0,
-      "alphaPct": 4.05,
+      "latestDate": "2027-01-01",
+      "latestPrice": 430,
+      "retPct": 0.94,
+      "niftyRetPct": 0.78,
+      "alphaPct": 0.16,
       "peakPrice": 443.25,
       "peakRetPct": 4.05,
       "troughPrice": 426,
       "maxDrawdownPct": 0,
-      "daysHeld": 1,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 2,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-30",
@@ -393,16 +408,25 @@
           "date": "2026-12-31",
           "c": 443.25,
           "retPct": 4.05
+        },
+        {
+          "date": "2027-01-01",
+          "c": 430,
+          "retPct": 0.94
         }
       ],
-      "liveMomStage": "Near Highs (Don't Chase)",
+      "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "3Y Leader",
-      "liveMomSupports": [],
-      "liveSma200": 394.03,
-      "liveAnnS4": 220.95,
-      "liveAnnR3": 319.32,
+      "liveMomSupports": [
+        "50 DMA",
+        "100 DMA",
+        "Mon S3"
+      ],
+      "liveSma200": 394.89,
+      "liveAnnS4": 319.17,
+      "liveAnnR3": 505.29,
       "liveTrail25": 332.44,
-      "taxBand": "STCG (365d)"
+      "taxBand": "STCG (364d)"
     },
     {
       "id": "2026-12-30_VIJAYA",
@@ -475,17 +499,17 @@
         "momActionPlan": "Staggered buy zone at 50 DMA / 100 DMA / Mon S3 (-7.76% off high). Watch for green close > ₹1575.9. Stop: close < ₹1343.03."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1595.1,
-      "retPct": 3.97,
-      "niftyRetPct": 0,
-      "alphaPct": 3.97,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1579.1,
+      "retPct": 2.93,
+      "niftyRetPct": 0.78,
+      "alphaPct": 2.15,
       "peakPrice": 1595.1,
       "peakRetPct": 3.97,
       "troughPrice": 1534.2,
       "maxDrawdownPct": 0,
-      "daysHeld": 1,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 2,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-30",
@@ -496,16 +520,23 @@
           "date": "2026-12-31",
           "c": 1595.1,
           "retPct": 3.97
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1579.1,
+          "retPct": 2.93
         }
       ],
       "liveMomStage": "Near Highs (Don't Chase)",
       "liveMomHorizon": "3Y Leader",
-      "liveMomSupports": [],
-      "liveSma200": 1346.28,
-      "liveAnnS4": 766.28,
-      "liveAnnR3": 1206.15,
+      "liveMomSupports": [
+        "Mon S3"
+      ],
+      "liveSma200": 1349.45,
+      "liveAnnS4": 1146.1,
+      "liveAnnR3": 1819.6,
       "liveTrail25": 1196.32,
-      "taxBand": "STCG (365d)"
+      "taxBand": "STCG (364d)"
     },
     {
       "id": "2026-12-30_SHYAMMETL",
@@ -577,17 +608,17 @@
         "momActionPlan": "Enter 50% now near 50 DMA + Mon S3 (-12.1% off 52W high, RSI 41.97, reversal candle). Add 50% on close > ₹1285.98. Stop: close < ₹1037.34."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1243.6,
-      "retPct": -0.85,
-      "niftyRetPct": 0,
-      "alphaPct": -0.85,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1185.9,
+      "retPct": -5.45,
+      "niftyRetPct": 0.78,
+      "alphaPct": -6.23,
       "peakPrice": 1254.3,
       "peakRetPct": 0,
-      "troughPrice": 1243.6,
-      "maxDrawdownPct": -0.85,
-      "daysHeld": 1,
-      "exitAlert": "Above R3 · Ride!",
+      "troughPrice": 1185.9,
+      "maxDrawdownPct": -5.45,
+      "daysHeld": 2,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-30",
@@ -598,19 +629,24 @@
           "date": "2026-12-31",
           "c": 1243.6,
           "retPct": -0.85
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1185.9,
+          "retPct": -5.45
         }
       ],
-      "liveMomStage": "Pullback Buy Zone",
+      "liveMomStage": "Pulling Back — Wait",
       "liveMomHorizon": "3Y Leader",
       "liveMomSupports": [
-        "50 DMA",
+        "100 DMA",
         "Mon S3"
       ],
-      "liveSma200": 1039.72,
-      "liveAnnS4": 638.67,
-      "liveAnnR3": 946.56,
+      "liveSma200": 1041.71,
+      "liveAnnS4": 867.25,
+      "liveAnnR3": 1431.77,
       "liveTrail25": 940.72,
-      "taxBand": "STCG (365d)"
+      "taxBand": "STCG (364d)"
     },
     {
       "id": "2026-12-30_GRANULES",
@@ -686,17 +722,17 @@
         "momActionPlan": "Staggered buy zone at 50 DMA / 200 DMA / Mon S3 (-13.12% off high). Watch for green close > ₹860. Stop: close < ₹788.3."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 811.9,
-      "retPct": 1.18,
-      "niftyRetPct": 0,
+      "latestDate": "2027-01-01",
+      "latestPrice": 818.15,
+      "retPct": 1.96,
+      "niftyRetPct": 0.78,
       "alphaPct": 1.18,
-      "peakPrice": 811.9,
-      "peakRetPct": 1.18,
+      "peakPrice": 818.15,
+      "peakRetPct": 1.96,
       "troughPrice": 802.45,
       "maxDrawdownPct": 0,
-      "daysHeld": 1,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 2,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-30",
@@ -707,6 +743,11 @@
           "date": "2026-12-31",
           "c": 811.9,
           "retPct": 1.18
+        },
+        {
+          "date": "2027-01-01",
+          "c": 818.15,
+          "retPct": 1.96
         }
       ],
       "liveMomStage": "Prime Pullback Entry",
@@ -714,14 +755,13 @@
       "liveMomSupports": [
         "50 DMA",
         "100 DMA",
-        "200 DMA",
-        "Mon S3"
+        "200 DMA"
       ],
-      "liveSma200": 789.57,
-      "liveAnnS4": 485.3,
-      "liveAnnR3": 653.24,
-      "liveTrail25": 608.92,
-      "taxBand": "STCG (365d)"
+      "liveSma200": 790.76,
+      "liveAnnS4": 595.77,
+      "liveAnnR3": 919.96,
+      "liveTrail25": 613.61,
+      "taxBand": "STCG (364d)"
     },
     {
       "id": "2026-12-29_MCX",
@@ -792,17 +832,17 @@
         "momActionPlan": "Staggered buy zone at Mon S3 (-7.42% off high). Bounce confirmed — start 30–50%. Stop: close < ₹3119.18."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 3908.5,
-      "retPct": 1.02,
-      "niftyRetPct": -1.23,
-      "alphaPct": 2.25,
-      "peakPrice": 3908.5,
-      "peakRetPct": 1.02,
+      "latestDate": "2027-01-01",
+      "latestPrice": 4023,
+      "retPct": 3.98,
+      "niftyRetPct": -0.45,
+      "alphaPct": 4.43,
+      "peakPrice": 4023,
+      "peakRetPct": 3.98,
       "troughPrice": 3809.8,
       "maxDrawdownPct": -1.53,
-      "daysHeld": 2,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 3,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-29",
@@ -818,18 +858,21 @@
           "date": "2026-12-31",
           "c": 3908.5,
           "retPct": 1.02
+        },
+        {
+          "date": "2027-01-01",
+          "c": 4023,
+          "retPct": 3.98
         }
       ],
       "liveMomStage": "Near Highs (Don't Chase)",
       "liveMomHorizon": "3Y Leader",
-      "liveMomSupports": [
-        "Mon S3"
-      ],
-      "liveSma200": 3132.28,
-      "liveAnnS4": 1472.56,
-      "liveAnnR3": 2596.36,
-      "liveTrail25": 2931.38,
-      "taxBand": "STCG (364d)"
+      "liveMomSupports": [],
+      "liveSma200": 3139.53,
+      "liveAnnS4": 2776.27,
+      "liveAnnR3": 4474.61,
+      "liveTrail25": 3017.25,
+      "taxBand": "STCG (363d)"
     },
     {
       "id": "2026-12-28_TECHM",
@@ -901,17 +944,17 @@
         "momActionPlan": "Enter 50% now near 50 DMA + Mon S3 (-7.63% off 52W high, RSI 45.59, reversal candle). Add 50% on close > ₹927.86. Stop: close < ₹774.78."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 918,
-      "retPct": 1.53,
-      "niftyRetPct": -1.23,
-      "alphaPct": 2.76,
+      "latestDate": "2027-01-01",
+      "latestPrice": 914.5,
+      "retPct": 1.14,
+      "niftyRetPct": -0.45,
+      "alphaPct": 1.59,
       "peakPrice": 918,
       "peakRetPct": 1.53,
       "troughPrice": 904.2,
       "maxDrawdownPct": 0,
-      "daysHeld": 3,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 4,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-28",
@@ -932,6 +975,11 @@
           "date": "2026-12-31",
           "c": 918,
           "retPct": 1.53
+        },
+        {
+          "date": "2027-01-01",
+          "c": 914.5,
+          "retPct": 1.14
         }
       ],
       "liveMomStage": "Near Highs (Don't Chase)",
@@ -940,11 +988,11 @@
         "50 DMA",
         "Mon S3"
       ],
-      "liveSma200": 778.76,
-      "liveAnnS4": 632.78,
-      "liveAnnR3": 837.02,
+      "liveSma200": 780.1,
+      "liveAnnS4": 726.28,
+      "liveAnnR3": 1013.86,
       "liveTrail25": 688.5,
-      "taxBand": "STCG (363d)"
+      "taxBand": "STCG (362d)"
     },
     {
       "id": "2026-12-25_TBOTEK",
@@ -1011,16 +1059,16 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1660.6,
-      "retPct": 12.48,
-      "niftyRetPct": -0.8,
-      "alphaPct": 13.28,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1647.6,
+      "retPct": 11.6,
+      "niftyRetPct": -0.02,
+      "alphaPct": 11.62,
       "peakPrice": 1660.6,
       "peakRetPct": 12.48,
       "troughPrice": 1476.4,
       "maxDrawdownPct": 0,
-      "daysHeld": 6,
+      "daysHeld": 7,
       "exitAlert": "Hold Trend",
       "history": [
         {
@@ -1047,13 +1095,18 @@
           "date": "2026-12-31",
           "c": 1660.6,
           "retPct": 12.48
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1647.6,
+          "retPct": 11.6
         }
       ],
-      "liveSma200": 1457.12,
-      "liveAnnS4": 1195.45,
-      "liveAnnR3": 1896.33,
+      "liveSma200": 1459.25,
+      "liveAnnS4": 1238.03,
+      "liveAnnR3": 1871.88,
       "liveTrail25": 1245.45,
-      "taxBand": "STCG (360d)"
+      "taxBand": "STCG (359d)"
     },
     {
       "id": "2026-12-25_RADICO",
@@ -1121,17 +1174,17 @@
         "momActionPlan": "In pullback (-11.93%) but no bounce yet. Wait for test of ₹3960.28 or daily close > ₹4336.3."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 4350,
-      "retPct": 2.72,
-      "niftyRetPct": -0.8,
-      "alphaPct": 3.52,
+      "latestDate": "2027-01-01",
+      "latestPrice": 4310,
+      "retPct": 1.77,
+      "niftyRetPct": -0.02,
+      "alphaPct": 1.79,
       "peakPrice": 4350,
       "peakRetPct": 2.72,
       "troughPrice": 4185.2,
       "maxDrawdownPct": -1.18,
-      "daysHeld": 6,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 7,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-25",
@@ -1157,19 +1210,24 @@
           "date": "2026-12-31",
           "c": 4350,
           "retPct": 2.72
+        },
+        {
+          "date": "2027-01-01",
+          "c": 4310,
+          "retPct": 1.77
         }
       ],
-      "liveMomStage": "Prime Pullback Entry",
+      "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "3Y Leader",
       "liveMomSupports": [
         "50 DMA",
-        "100 DMA"
+        "Mon S3"
       ],
-      "liveSma200": 3984.34,
-      "liveAnnS4": 2331.24,
-      "liveAnnR3": 3771.03,
+      "liveSma200": 3992.11,
+      "liveAnnS4": 3077.23,
+      "liveAnnR3": 4986.39,
       "liveTrail25": 3262.5,
-      "taxBand": "STCG (360d)"
+      "taxBand": "STCG (359d)"
     },
     {
       "id": "2026-12-25_HEROMOTOCO",
@@ -1238,16 +1296,16 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 5330,
-      "retPct": 1.91,
-      "niftyRetPct": -0.8,
-      "alphaPct": 2.71,
+      "latestDate": "2027-01-01",
+      "latestPrice": 5260,
+      "retPct": 0.57,
+      "niftyRetPct": -0.02,
+      "alphaPct": 0.59,
       "peakPrice": 5330,
       "peakRetPct": 1.91,
       "troughPrice": 5208,
       "maxDrawdownPct": -0.42,
-      "daysHeld": 6,
+      "daysHeld": 7,
       "exitAlert": "Hold Trend",
       "history": [
         {
@@ -1274,13 +1332,18 @@
           "date": "2026-12-31",
           "c": 5330,
           "retPct": 1.91
+        },
+        {
+          "date": "2027-01-01",
+          "c": 5260,
+          "retPct": 0.57
         }
       ],
-      "liveSma200": 5197.57,
-      "liveAnnS4": 3933.48,
-      "liveAnnR3": 6401.18,
+      "liveSma200": 5195.72,
+      "liveAnnS4": 4596.73,
+      "liveAnnR3": 5696.64,
       "liveTrail25": 3997.5,
-      "taxBand": "STCG (360d)"
+      "taxBand": "STCG (359d)"
     },
     {
       "id": "2026-12-25_ADANIPORTS",
@@ -1356,17 +1419,17 @@
         "momActionPlan": "Staggered buy zone at 50 DMA / 100 DMA / 200 DMA / Mon S3 (-9.18% off high). Watch for green close > ₹1834.4. Stop: close < ₹1728.58."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1858,
-      "retPct": 3.38,
-      "niftyRetPct": -0.8,
-      "alphaPct": 4.18,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1817.9,
+      "retPct": 1.15,
+      "niftyRetPct": -0.02,
+      "alphaPct": 1.17,
       "peakPrice": 1858,
       "peakRetPct": 3.38,
       "troughPrice": 1797.3,
       "maxDrawdownPct": 0,
-      "daysHeld": 6,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 7,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-25",
@@ -1392,19 +1455,26 @@
           "date": "2026-12-31",
           "c": 1858,
           "retPct": 3.38
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1817.9,
+          "retPct": 1.15
         }
       ],
-      "liveMomStage": "Near Highs (Don't Chase)",
+      "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "3Y Leader",
       "liveMomSupports": [
         "50 DMA",
+        "100 DMA",
+        "200 DMA",
         "Mon S3"
       ],
-      "liveSma200": 1734.45,
-      "liveAnnS4": 1166.16,
-      "liveAnnR3": 1612.37,
+      "liveSma200": 1736.45,
+      "liveAnnS4": 1477.17,
+      "liveAnnR3": 2048.42,
       "liveTrail25": 1393.5,
-      "taxBand": "STCG (360d)"
+      "taxBand": "STCG (359d)"
     },
     {
       "id": "2026-12-25_CHOLAFIN",
@@ -1475,16 +1545,16 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1732,
-      "retPct": -0.64,
-      "niftyRetPct": -0.8,
-      "alphaPct": 0.16,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1742.7,
+      "retPct": -0.02,
+      "niftyRetPct": -0.02,
+      "alphaPct": 0,
       "peakPrice": 1753,
       "peakRetPct": 0.57,
       "troughPrice": 1712,
       "maxDrawdownPct": -1.78,
-      "daysHeld": 6,
+      "daysHeld": 7,
       "exitAlert": "Hold Trend",
       "history": [
         {
@@ -1511,13 +1581,18 @@
           "date": "2026-12-31",
           "c": 1732,
           "retPct": -0.64
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1742.7,
+          "retPct": -0.02
         }
       ],
-      "liveSma200": 1685.15,
-      "liveAnnS4": 1363.04,
-      "liveAnnR3": 1868.87,
+      "liveSma200": 1685.75,
+      "liveAnnS4": 1372.51,
+      "liveAnnR3": 1911.74,
       "liveTrail25": 1314.75,
-      "taxBand": "STCG (360d)"
+      "taxBand": "STCG (359d)"
     },
     {
       "id": "2026-12-24_LODHA",
@@ -1590,17 +1665,17 @@
         "momActionPlan": "Staggered buy zone at 50 DMA / 100 DMA / Mon S3 (-11.24% off high). Watch for green close > ₹1270.9. Stop: close < ₹1050.53."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1280,
-      "retPct": 7.66,
-      "niftyRetPct": -0.75,
-      "alphaPct": 8.41,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1245,
+      "retPct": 4.72,
+      "niftyRetPct": 0.03,
+      "alphaPct": 4.69,
       "peakPrice": 1280,
       "peakRetPct": 7.66,
       "troughPrice": 1187,
       "maxDrawdownPct": -0.16,
-      "daysHeld": 7,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 8,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-24",
@@ -1631,16 +1706,23 @@
           "date": "2026-12-31",
           "c": 1280,
           "retPct": 7.66
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1245,
+          "retPct": 4.72
         }
       ],
-      "liveMomStage": "Near Highs (Don't Chase)",
+      "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "6M Rocket",
-      "liveMomSupports": [],
-      "liveSma200": 1057.06,
-      "liveAnnS4": 786.71,
-      "liveAnnR3": 1193.01,
+      "liveMomSupports": [
+        "Mon S3"
+      ],
+      "liveSma200": 1058.79,
+      "liveAnnS4": 899.55,
+      "liveAnnR3": 1470.22,
       "liveTrail25": 960,
-      "taxBand": "STCG (359d)"
+      "taxBand": "STCG (358d)"
     },
     {
       "id": "2026-12-24_NAUKRI",
@@ -1708,16 +1790,16 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
+      "latestDate": "2027-01-01",
       "latestPrice": 1150,
       "retPct": -3.22,
-      "niftyRetPct": -0.75,
-      "alphaPct": -2.47,
+      "niftyRetPct": 0.03,
+      "alphaPct": -3.25,
       "peakPrice": 1188.3,
       "peakRetPct": 0,
       "troughPrice": 1133.4,
       "maxDrawdownPct": -4.62,
-      "daysHeld": 7,
+      "daysHeld": 8,
       "exitAlert": "Hold Trend",
       "history": [
         {
@@ -1749,13 +1831,18 @@
           "date": "2026-12-31",
           "c": 1150,
           "retPct": -3.22
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1150,
+          "retPct": -3.22
         }
       ],
-      "liveSma200": 1136.84,
-      "liveAnnS4": 959.86,
-      "liveAnnR3": 1505.03,
+      "liveSma200": 1137.73,
+      "liveAnnS4": 883.63,
+      "liveAnnR3": 1283.18,
       "liveTrail25": 891.22,
-      "taxBand": "STCG (359d)"
+      "taxBand": "STCG (358d)"
     },
     {
       "id": "2026-12-24_CEMPRO",
@@ -1823,17 +1910,17 @@
         "momActionPlan": "In pullback (-16.37%) but no bounce yet. Wait for test of ₹1292.28 or daily close > ₹1425."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1355.6,
-      "retPct": -1.7,
-      "niftyRetPct": -0.75,
-      "alphaPct": -0.95,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1324.5,
+      "retPct": -3.96,
+      "niftyRetPct": 0.03,
+      "alphaPct": -3.99,
       "peakPrice": 1385.8,
       "peakRetPct": 0.49,
       "troughPrice": 1300,
       "maxDrawdownPct": -5.74,
-      "daysHeld": 7,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 8,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-24",
@@ -1864,16 +1951,24 @@
           "date": "2026-12-31",
           "c": 1355.6,
           "retPct": -1.7
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1324.5,
+          "retPct": -3.96
         }
       ],
-      "liveMomStage": "Pulling Back — Wait",
+      "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "3Y Leader",
-      "liveMomSupports": [],
-      "liveSma200": 1140.26,
-      "liveAnnS4": 530.58,
-      "liveAnnR3": 914.22,
+      "liveMomSupports": [
+        "50 DMA",
+        "Mon S3"
+      ],
+      "liveSma200": 1144.09,
+      "liveAnnS4": 724.65,
+      "liveAnnR3": 1671.07,
       "liveTrail25": 1039.35,
-      "taxBand": "STCG (359d)"
+      "taxBand": "STCG (358d)"
     },
     {
       "id": "2026-12-24_GRAPHITE",
@@ -1951,17 +2046,17 @@
         "momActionPlan": "Staggered buy zone at 50 DMA / 100 DMA / Mon S3 (-10.33% off high). Watch for green close > ₹808.55. Stop: close < ₹715.14."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 770.4,
-      "retPct": -1.73,
-      "niftyRetPct": -0.75,
-      "alphaPct": -0.98,
+      "latestDate": "2027-01-01",
+      "latestPrice": 768.85,
+      "retPct": -1.93,
+      "niftyRetPct": 0.03,
+      "alphaPct": -1.96,
       "peakPrice": 784,
       "peakRetPct": 0,
       "troughPrice": 765.7,
       "maxDrawdownPct": -2.33,
-      "daysHeld": 7,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 8,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-24",
@@ -1992,20 +2087,24 @@
           "date": "2026-12-31",
           "c": 770.4,
           "retPct": -1.73
+        },
+        {
+          "date": "2027-01-01",
+          "c": 768.85,
+          "retPct": -1.93
         }
       ],
-      "liveMomStage": "Prime Pullback Entry",
+      "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "1Y Leader",
       "liveMomSupports": [
         "50 DMA",
-        "100 DMA",
-        "Mon S3"
+        "100 DMA"
       ],
-      "liveSma200": 717.45,
-      "liveAnnS4": 475.38,
-      "liveAnnR3": 714.4,
+      "liveSma200": 718.15,
+      "liveAnnS4": 593.1,
+      "liveAnnR3": 859.05,
       "liveTrail25": 588,
-      "taxBand": "STCG (359d)"
+      "taxBand": "STCG (358d)"
     },
     {
       "id": "2026-12-24_INDIGO",
@@ -2082,16 +2181,16 @@
         "momActionPlan": "Staggered buy zone at 50 DMA / 100 DMA / Mon S3 (-8.84% off high). Watch for green close > ₹5435.5. Stop: close < ₹4926.25."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 5385,
-      "retPct": 1.54,
-      "niftyRetPct": -0.75,
-      "alphaPct": 2.29,
+      "latestDate": "2027-01-01",
+      "latestPrice": 5300,
+      "retPct": -0.07,
+      "niftyRetPct": 0.03,
+      "alphaPct": -0.1,
       "peakPrice": 5385,
       "peakRetPct": 1.54,
       "troughPrice": 5293,
       "maxDrawdownPct": -0.2,
-      "daysHeld": 7,
+      "daysHeld": 8,
       "exitAlert": "Hold Trend",
       "history": [
         {
@@ -2123,19 +2222,25 @@
           "date": "2026-12-31",
           "c": 5385,
           "retPct": 1.54
+        },
+        {
+          "date": "2027-01-01",
+          "c": 5300,
+          "retPct": -0.07
         }
       ],
-      "liveMomStage": "Prime Pullback Entry",
+      "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "3Y Leader",
       "liveMomSupports": [
         "50 DMA",
+        "100 DMA",
         "Mon S3"
       ],
-      "liveSma200": 4945.19,
-      "liveAnnS4": 3797.71,
-      "liveAnnR3": 5690.39,
+      "liveSma200": 4949.78,
+      "liveAnnS4": 4325.26,
+      "liveAnnR3": 5914.87,
       "liveTrail25": 4038.75,
-      "taxBand": "STCG (359d)"
+      "taxBand": "STCG (358d)"
     },
     {
       "id": "2026-12-23_GLAXO",
@@ -2202,17 +2307,17 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 2898.8,
-      "retPct": 5.99,
-      "niftyRetPct": -1.4,
-      "alphaPct": 7.39,
+      "latestDate": "2027-01-01",
+      "latestPrice": 2876.2,
+      "retPct": 5.16,
+      "niftyRetPct": -0.63,
+      "alphaPct": 5.79,
       "peakPrice": 2898.8,
       "peakRetPct": 5.99,
       "troughPrice": 2734.3,
       "maxDrawdownPct": -0.03,
-      "daysHeld": 8,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 9,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-23",
@@ -2248,13 +2353,18 @@
           "date": "2026-12-31",
           "c": 2898.8,
           "retPct": 5.99
+        },
+        {
+          "date": "2027-01-01",
+          "c": 2876.2,
+          "retPct": 5.16
         }
       ],
-      "liveSma200": 2557.01,
-      "liveAnnS4": 1543.62,
-      "liveAnnR3": 2846.49,
+      "liveSma200": 2559.27,
+      "liveAnnS4": 2330.87,
+      "liveAnnR3": 3182.77,
       "liveTrail25": 2174.1,
-      "taxBand": "STCG (358d)",
+      "taxBand": "STCG (357d)",
       "liveMomStage": "Pulling Back — Wait",
       "liveMomHorizon": "3Y Leader",
       "liveMomSupports": []
@@ -2328,16 +2438,16 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 80.8,
-      "retPct": 0,
-      "niftyRetPct": -1.4,
-      "alphaPct": 1.4,
-      "peakPrice": 81,
-      "peakRetPct": 0.25,
+      "latestDate": "2027-01-01",
+      "latestPrice": 82.18,
+      "retPct": 1.71,
+      "niftyRetPct": -0.63,
+      "alphaPct": 2.34,
+      "peakPrice": 82.18,
+      "peakRetPct": 1.71,
       "troughPrice": 79.3,
       "maxDrawdownPct": -1.86,
-      "daysHeld": 8,
+      "daysHeld": 9,
       "exitAlert": "Hold Trend",
       "history": [
         {
@@ -2374,13 +2484,18 @@
           "date": "2026-12-31",
           "c": 80.8,
           "retPct": 0
+        },
+        {
+          "date": "2027-01-01",
+          "c": 82.18,
+          "retPct": 1.71
         }
       ],
-      "liveSma200": 77.24,
-      "liveAnnS4": 66.87,
-      "liveAnnR3": 94.6,
-      "liveTrail25": 60.75,
-      "taxBand": "STCG (358d)"
+      "liveSma200": 77.31,
+      "liveAnnS4": 63.36,
+      "liveAnnR3": 89.52,
+      "liveTrail25": 61.64,
+      "taxBand": "STCG (357d)"
     },
     {
       "id": "2026-12-23_USHAMART",
@@ -2450,16 +2565,16 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 429.9,
-      "retPct": -1.22,
-      "niftyRetPct": -1.4,
-      "alphaPct": 0.18,
+      "latestDate": "2027-01-01",
+      "latestPrice": 432.65,
+      "retPct": -0.59,
+      "niftyRetPct": -0.63,
+      "alphaPct": 0.04,
       "peakPrice": 437.3,
       "peakRetPct": 0.48,
       "troughPrice": 424.1,
       "maxDrawdownPct": -2.55,
-      "daysHeld": 8,
+      "daysHeld": 9,
       "exitAlert": "< 200 DMA",
       "history": [
         {
@@ -2496,13 +2611,18 @@
           "date": "2026-12-31",
           "c": 429.9,
           "retPct": -1.22
+        },
+        {
+          "date": "2027-01-01",
+          "c": 432.65,
+          "retPct": -0.59
         }
       ],
-      "liveSma200": 471.71,
-      "liveAnnS4": 330.1,
-      "liveAnnR3": 510.87,
+      "liveSma200": 471.78,
+      "liveAnnS4": 338.91,
+      "liveAnnR3": 475.39,
       "liveTrail25": 327.98,
-      "taxBand": "STCG (358d)"
+      "taxBand": "STCG (357d)"
     },
     {
       "id": "2026-12-23_BALRAMCHIN",
@@ -2575,17 +2695,17 @@
         "momActionPlan": "Enter 50% now near 50 DMA + 100 DMA + Mon S3 (-17.25% off 52W high, RSI 43.7, reversal candle). Add 50% on close > ₹660.57. Stop: close < ₹595.27."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 688.4,
-      "retPct": 7.08,
-      "niftyRetPct": -1.4,
-      "alphaPct": 8.48,
+      "latestDate": "2027-01-01",
+      "latestPrice": 681.9,
+      "retPct": 6.07,
+      "niftyRetPct": -0.63,
+      "alphaPct": 6.7,
       "peakPrice": 688.4,
       "peakRetPct": 7.08,
       "troughPrice": 640.85,
       "maxDrawdownPct": -0.32,
-      "daysHeld": 8,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 9,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-23",
@@ -2621,16 +2741,24 @@
           "date": "2026-12-31",
           "c": 688.4,
           "retPct": 7.08
+        },
+        {
+          "date": "2027-01-01",
+          "c": 681.9,
+          "retPct": 6.07
         }
       ],
-      "liveMomStage": "Pulling Back — Wait",
+      "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "1Y Leader",
-      "liveMomSupports": [],
-      "liveSma200": 599.61,
-      "liveAnnS4": 324.02,
-      "liveAnnR3": 500.54,
+      "liveMomSupports": [
+        "100 DMA",
+        "Mon S3"
+      ],
+      "liveSma200": 600.5,
+      "liveAnnS4": 476.62,
+      "liveAnnR3": 794.29,
       "liveTrail25": 516.3,
-      "taxBand": "STCG (358d)"
+      "taxBand": "STCG (357d)"
     },
     {
       "id": "2026-12-22_TIPSMUSIC",
@@ -2702,17 +2830,17 @@
         "momActionPlan": "Enter 50% now near 50 DMA + Mon S3 (-12.81% off 52W high, RSI 41.74, reversal candle). Add 50% on close > ₹770.2. Stop: close < ₹660.13."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 755.95,
-      "retPct": 1.95,
-      "niftyRetPct": -1.38,
-      "alphaPct": 3.33,
+      "latestDate": "2027-01-01",
+      "latestPrice": 764.4,
+      "retPct": 3.09,
+      "niftyRetPct": -0.61,
+      "alphaPct": 3.7,
       "peakPrice": 776.5,
       "peakRetPct": 4.72,
       "troughPrice": 739.4,
       "maxDrawdownPct": -0.28,
-      "daysHeld": 9,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 10,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-22",
@@ -2753,19 +2881,23 @@
           "date": "2026-12-31",
           "c": 755.95,
           "retPct": 1.95
+        },
+        {
+          "date": "2027-01-01",
+          "c": 764.4,
+          "retPct": 3.09
         }
       ],
       "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "3Y Leader",
       "liveMomSupports": [
-        "50 DMA",
-        "Mon S3"
+        "50 DMA"
       ],
-      "liveSma200": 667.66,
-      "liveAnnS4": 400.49,
-      "liveAnnR3": 613.4,
+      "liveSma200": 668.94,
+      "liveAnnS4": 550.84,
+      "liveAnnR3": 858.51,
       "liveTrail25": 582.38,
-      "taxBand": "STCG (357d)"
+      "taxBand": "STCG (356d)"
     },
     {
       "id": "2026-12-22_HCLTECH",
@@ -2840,16 +2972,16 @@
         "momActionPlan": "Staggered buy zone at 50 DMA / Mon S3 / Ann S3 (-16.2% off high). Watch for green close > ₹1457.8. Stop: close < ₹1279.33."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1434.5,
-      "retPct": -0.13,
-      "niftyRetPct": -1.38,
-      "alphaPct": 1.25,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1418,
+      "retPct": -1.28,
+      "niftyRetPct": -0.61,
+      "alphaPct": -0.67,
       "peakPrice": 1443.1,
       "peakRetPct": 0.47,
       "troughPrice": 1390.7,
       "maxDrawdownPct": -3.18,
-      "daysHeld": 9,
+      "daysHeld": 10,
       "exitAlert": "Hold Trend",
       "history": [
         {
@@ -2891,20 +3023,24 @@
           "date": "2026-12-31",
           "c": 1434.5,
           "retPct": -0.13
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1418,
+          "retPct": -1.28
         }
       ],
-      "liveMomStage": "Prime Pullback Entry",
+      "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "6M Rocket",
       "liveMomSupports": [
         "50 DMA",
-        "Mon S3",
-        "Ann S3"
+        "Mon S3"
       ],
-      "liveSma200": 1282.22,
-      "liveAnnS4": 1198.96,
-      "liveAnnR3": 1727.86,
+      "liveSma200": 1282.76,
+      "liveAnnS4": 1047.76,
+      "liveAnnR3": 1627.87,
       "liveTrail25": 1082.32,
-      "taxBand": "STCG (357d)"
+      "taxBand": "STCG (356d)"
     },
     {
       "id": "2026-12-22_KPIL",
@@ -2977,16 +3113,16 @@
         "momActionPlan": "Enter 50% now near 50 DMA + 200 DMA + Mon S3 (-12.17% off 52W high, RSI 46.6, reversal candle). Add 50% on close > ₹1315.95. Stop: close < ₹1298.12."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1275.9,
-      "retPct": -2.28,
-      "niftyRetPct": -1.38,
-      "alphaPct": -0.9,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1251.1,
+      "retPct": -4.18,
+      "niftyRetPct": -0.61,
+      "alphaPct": -3.57,
       "peakPrice": 1319.7,
       "peakRetPct": 1.07,
-      "troughPrice": 1266.6,
-      "maxDrawdownPct": -2.99,
-      "daysHeld": 9,
+      "troughPrice": 1251.1,
+      "maxDrawdownPct": -4.18,
+      "daysHeld": 10,
       "exitAlert": "< 200 DMA",
       "history": [
         {
@@ -3028,20 +3164,23 @@
           "date": "2026-12-31",
           "c": 1275.9,
           "retPct": -2.28
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1251.1,
+          "retPct": -4.18
         }
       ],
       "liveMomStage": "Pulling Back — Wait",
       "liveMomHorizon": "3Y Leader",
       "liveMomSupports": [
-        "50 DMA",
-        "200 DMA",
         "Mon S3"
       ],
-      "liveSma200": 1302.72,
-      "liveAnnS4": 889.8,
-      "liveAnnR3": 1344.36,
+      "liveSma200": 1303.42,
+      "liveAnnS4": 1005.91,
+      "liveAnnR3": 1410.9,
       "liveTrail25": 989.78,
-      "taxBand": "STCG (357d)"
+      "taxBand": "STCG (356d)"
     },
     {
       "id": "2026-12-21_AJANTPHARM",
@@ -3107,17 +3246,17 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 3324.6,
-      "retPct": -0.19,
-      "niftyRetPct": -2.53,
-      "alphaPct": 2.34,
+      "latestDate": "2027-01-01",
+      "latestPrice": 3265.4,
+      "retPct": -1.96,
+      "niftyRetPct": -1.76,
+      "alphaPct": -0.2,
       "peakPrice": 3331.7,
       "peakRetPct": 0.03,
-      "troughPrice": 3269.1,
-      "maxDrawdownPct": -1.85,
-      "daysHeld": 10,
-      "exitAlert": "Above R3 · Ride!",
+      "troughPrice": 3265.4,
+      "maxDrawdownPct": -1.96,
+      "daysHeld": 11,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-21",
@@ -3163,13 +3302,18 @@
           "date": "2026-12-31",
           "c": 3324.6,
           "retPct": -0.19
+        },
+        {
+          "date": "2027-01-01",
+          "c": 3265.4,
+          "retPct": -1.96
         }
       ],
-      "liveSma200": 3247.86,
-      "liveAnnS4": 2330.4,
-      "liveAnnR3": 2950.44,
+      "liveSma200": 3249.32,
+      "liveAnnS4": 2683.52,
+      "liveAnnR3": 3645.14,
       "liveTrail25": 2498.77,
-      "taxBand": "STCG (356d)"
+      "taxBand": "STCG (355d)"
     },
     {
       "id": "2026-12-21_LALPATHLAB",
@@ -3240,17 +3384,17 @@
         "momActionPlan": "Strong momentum near highs (-5.83%). Don't chase — wait for dip toward ₹1944.33."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 1980.2,
-      "retPct": 1.24,
-      "niftyRetPct": -2.53,
-      "alphaPct": 3.77,
+      "latestDate": "2027-01-01",
+      "latestPrice": 1962.5,
+      "retPct": 0.34,
+      "niftyRetPct": -1.76,
+      "alphaPct": 2.1,
       "peakPrice": 1980.2,
       "peakRetPct": 1.24,
       "troughPrice": 1937.2,
       "maxDrawdownPct": -0.96,
-      "daysHeld": 10,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 11,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-21",
@@ -3296,6 +3440,11 @@
           "date": "2026-12-31",
           "c": 1980.2,
           "retPct": 1.24
+        },
+        {
+          "date": "2027-01-01",
+          "c": 1962.5,
+          "retPct": 0.34
         }
       ],
       "liveMomStage": "Near Highs (Don't Chase)",
@@ -3305,11 +3454,11 @@
         "100 DMA",
         "Mon S3"
       ],
-      "liveSma200": 1750.1,
-      "liveAnnS4": 1126.72,
-      "liveAnnR3": 1638.31,
+      "liveSma200": 1753.07,
+      "liveAnnS4": 1532.57,
+      "liveAnnR3": 2204.02,
       "liveTrail25": 1485.15,
-      "taxBand": "STCG (356d)"
+      "taxBand": "STCG (355d)"
     },
     {
       "id": "2026-12-21_MSUMI",
@@ -3378,17 +3527,17 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 38.03,
-      "retPct": -9.5,
-      "niftyRetPct": -2.53,
-      "alphaPct": -6.97,
+      "latestDate": "2027-01-01",
+      "latestPrice": 38.61,
+      "retPct": -8.12,
+      "niftyRetPct": -1.76,
+      "alphaPct": -6.36,
       "peakPrice": 42.09,
       "peakRetPct": 0.17,
       "troughPrice": 38.03,
       "maxDrawdownPct": -9.5,
-      "daysHeld": 10,
-      "exitAlert": "< 200 DMA",
+      "daysHeld": 11,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-21",
@@ -3434,13 +3583,18 @@
           "date": "2026-12-31",
           "c": 38.03,
           "retPct": -9.5
+        },
+        {
+          "date": "2027-01-01",
+          "c": 38.61,
+          "retPct": -8.12
         }
       ],
       "liveSma200": 38.58,
-      "liveAnnS4": 36.83,
-      "liveAnnR3": 53.33,
+      "liveAnnS4": 26.96,
+      "liveAnnR3": 43.56,
       "liveTrail25": 31.57,
-      "taxBand": "STCG (356d)"
+      "taxBand": "STCG (355d)"
     },
     {
       "id": "2026-12-21_ABBOTINDIA",
@@ -3508,16 +3662,16 @@
         "momActionPlan": null
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 27390,
-      "retPct": 2.35,
-      "niftyRetPct": -2.53,
-      "alphaPct": 4.88,
+      "latestDate": "2027-01-01",
+      "latestPrice": 27360,
+      "retPct": 2.24,
+      "niftyRetPct": -1.76,
+      "alphaPct": 4,
       "peakPrice": 27390,
       "peakRetPct": 2.35,
       "troughPrice": 26525,
       "maxDrawdownPct": -0.88,
-      "daysHeld": 10,
+      "daysHeld": 11,
       "exitAlert": "Hold Trend",
       "history": [
         {
@@ -3564,13 +3718,18 @@
           "date": "2026-12-31",
           "c": 27390,
           "retPct": 2.35
+        },
+        {
+          "date": "2027-01-01",
+          "c": 27360,
+          "retPct": 2.24
         }
       ],
-      "liveSma200": 26317.67,
-      "liveAnnS4": 22173.1,
-      "liveAnnR3": 31455.46,
+      "liveSma200": 26323.49,
+      "liveAnnS4": 25156.97,
+      "liveAnnR3": 28506.52,
       "liveTrail25": 20542.5,
-      "taxBand": "STCG (356d)"
+      "taxBand": "STCG (355d)"
     },
     {
       "id": "2026-12-21_WELCORP",
@@ -3645,17 +3804,17 @@
         "momActionPlan": "Enter 50% now near 50 DMA + 100 DMA (-18.54% off 52W high, RSI 54.91, reversal candle). Add 50% on close > ₹2287.77. Stop: close < ₹1778.93."
       },
       "status": "OPEN",
-      "latestDate": "2026-12-31",
-      "latestPrice": 2345,
-      "retPct": -0.74,
-      "niftyRetPct": -2.53,
-      "alphaPct": 1.79,
+      "latestDate": "2027-01-01",
+      "latestPrice": 2320.4,
+      "retPct": -1.78,
+      "niftyRetPct": -1.76,
+      "alphaPct": -0.02,
       "peakPrice": 2379.8,
       "peakRetPct": 0.74,
       "troughPrice": 2284.2,
       "maxDrawdownPct": -3.31,
-      "daysHeld": 10,
-      "exitAlert": "Above R3 · Ride!",
+      "daysHeld": 11,
+      "exitAlert": "Hold Trend",
       "history": [
         {
           "date": "2026-12-21",
@@ -3701,24 +3860,30 @@
           "date": "2026-12-31",
           "c": 2345,
           "retPct": -0.74
+        },
+        {
+          "date": "2027-01-01",
+          "c": 2320.4,
+          "retPct": -1.78
         }
       ],
-      "liveMomStage": "Prime Pullback Entry",
+      "liveMomStage": "Pullback Buy Zone",
       "liveMomHorizon": "3Y Leader",
       "liveMomSupports": [
         "50 DMA",
-        "100 DMA"
+        "100 DMA",
+        "Mon S3"
       ],
-      "liveSma200": 1832.01,
-      "liveAnnS4": 629.67,
-      "liveAnnR3": 902.71,
+      "liveSma200": 1839.57,
+      "liveAnnS4": 1139.21,
+      "liveAnnR3": 2947.9,
       "liveTrail25": 1784.85,
-      "taxBand": "STCG (356d)"
+      "taxBand": "STCG (355d)"
     }
   ],
-  "lastPickDate": "2026-12-31",
-  "lastPickCount": 2,
-  "lastNote": "Only 2 stocks cleared the 68/100 conviction bar — never forcing weak picks.",
-  "updatedAt": "2026-12-31T20:19:12.916Z",
-  "dataAsOf": "2026-12-31"
+  "lastPickDate": "2027-01-01",
+  "lastPickCount": 0,
+  "lastNote": "0 stocks cleared all safety checks + 68/100 conviction bar today — stay patient in cash.",
+  "updatedAt": "2027-01-01T10:46:06.392Z",
+  "dataAsOf": "2027-01-01"
 }
