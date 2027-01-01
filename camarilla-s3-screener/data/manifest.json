@@ -1,9 +1,9 @@
 {
   "activeMonth": "2027-01",
-  "generatedAt": "2027-01-01T10:45:18.491Z",
+  "generatedAt": "2027-01-01T20:36:42.761Z",
   "universeTotal": 500,
   "universeValid": 499,
-  "enrichedCount": 0,
+  "enrichedCount": 8,
   "deliverySource": "Official NSE Bhavcopy",
   "manifest": [
     {
@@ -16,8 +16,8 @@
       "crossCount": 0,
       "s4SpringBonusCount": 0,
       "confluenceCount": 8,
-      "greenCount": 2,
-      "trapCount": 5,
+      "greenCount": 1,
+      "trapCount": 6,
       "approachingCount": 200,
       "holdingS3": 8,
       "holdingPct": 100,

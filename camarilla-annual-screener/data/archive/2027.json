@@ -3,7 +3,7 @@
   "label": "CY 2027",
   "sourceYear": "2026",
   "archived": false,
-  "generatedAt": "2027-01-01T10:45:13.405Z",
+  "generatedAt": "2027-01-01T20:36:38.038Z",
   "dataAsOf": "2027-01-01",
   "activeMonths": [
     "2027-01"
@@ -90,7 +90,7 @@
       "industry": "Oil Gas & Consumable Fuels",
       "latestClose": 190.21,
       "s3": 182.02,
-      "s4": 172.87,
+      "s4": 172.86,
       "pivot": 188.23,
       "r3": 200.34,
       "r4": 209.49,
@@ -114,38 +114,6 @@
         "LOW_RR"
       ],
       "readinessScore": 59.8,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "ABBOTINDIA",
-      "companyName": "Abbott India Ltd.",
-      "industry": "Healthcare",
-      "latestClose": 27360,
-      "s3": 26196.5,
-      "s4": 25003,
-      "pivot": 27010,
-      "r3": 28583.5,
-      "r4": 29777,
-      "distFromS3Pct": 4.44,
-      "zone": "Above S3 (Watch)",
-      "aboveTrend": true,
-      "sma10Rising": true,
-      "rsi": 49.87,
-      "rsiDiv": false,
-      "histRising": true,
-      "rsVsNifty": 0,
-      "priorRangePct": 15.85,
-      "isPriorWinner": false,
-      "wickRatio": 0.36,
-      "rr": 0.52,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorAvgRet": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 58.6,
       "trafficLight": "AMBER"
     },
     {
@@ -186,7 +154,7 @@
     "s4SpringBonusCount": 0,
     "greenCount": 0,
     "trapCount": 0,
-    "approachingCount": 3,
+    "approachingCount": 2,
     "holdingS3": 0,
     "holdingPct": 0,
     "winRatePct": 0,

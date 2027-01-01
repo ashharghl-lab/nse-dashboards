@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:46:06.392Z",
+  "generatedAt": "2027-01-01T20:37:27.804Z",
   "dataAsOf": "2027-01-01",
   "summary": {
     "totalPicks": 31,
@@ -7,7 +7,7 @@
     "totalDays": 9,
     "winRatePct": 54.84,
     "avgRetPct": 0.51,
-    "avgAlphaPct": 0.84,
+    "avgAlphaPct": 0.71,
     "bestPick": {
       "symbol": "TBOTEK",
       "retPct": 11.6

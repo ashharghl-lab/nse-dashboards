@@ -4,7 +4,7 @@
   "sourceMonthKey": "2026-12",
   "sourceMonthLabel": "December 2026",
   "archived": false,
-  "generatedAt": "2027-01-01T10:45:18.373Z",
+  "generatedAt": "2027-01-01T20:36:42.608Z",
   "dataAsOf": "2027-01-01",
   "tradingDates": [
     "2027-01-01"
@@ -193,7 +193,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 17.04,
-      "rsVsNifty": -0.35,
+      "rsVsNifty": 0.37,
       "priorRangePct": 8.94,
       "wickRatio": 0.76,
       "rr": 0.49,
@@ -207,7 +207,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 90.29,
+      "readinessScore": 90.92,
       "trafficLight": "AMBER"
     },
     {
@@ -228,7 +228,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 40.16,
-      "rsVsNifty": 7.25,
+      "rsVsNifty": 7.97,
       "priorRangePct": 7.74,
       "wickRatio": 1,
       "rr": 0.46,
@@ -242,42 +242,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 87.34,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "NYKAA",
-      "companyName": "FSN E-Commerce Ventures Ltd.",
-      "industry": "Consumer Services",
-      "latestClose": 388.25,
-      "s3": 376.66,
-      "s4": 367.73,
-      "pivot": 375.7,
-      "r3": 394.54,
-      "r4": 403.48,
-      "distFromS3Pct": 3.08,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 62.95,
-      "rsiDiv": false,
-      "histRising": true,
-      "adx": 36.57,
-      "rsVsNifty": 9.26,
-      "priorRangePct": 8.43,
-      "wickRatio": 0.93,
-      "rr": 0.31,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": true,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": 2,
-      "sectorQuartile": "top",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 87.3,
+      "readinessScore": 87.97,
       "trafficLight": "AMBER"
     },
     {
@@ -298,7 +263,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 15.34,
-      "rsVsNifty": 2.22,
+      "rsVsNifty": 2.93,
       "priorRangePct": 15.62,
       "wickRatio": 0.23,
       "rr": 0.69,
@@ -312,42 +277,42 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 87.24,
+      "readinessScore": 87.86,
       "trafficLight": "AMBER"
     },
     {
-      "symbol": "GABRIEL",
-      "companyName": "Gabriel India Ltd.",
-      "industry": "Automobile and Auto Components",
-      "latestClose": 1545.6,
-      "s3": 1503.46,
-      "s4": 1461.53,
-      "pivot": 1498.1,
-      "r3": 1587.34,
-      "r4": 1629.28,
-      "distFromS3Pct": 2.8,
+      "symbol": "NYKAA",
+      "companyName": "FSN E-Commerce Ventures Ltd.",
+      "industry": "Consumer Services",
+      "latestClose": 388.25,
+      "s3": 376.66,
+      "s4": 367.73,
+      "pivot": 375.7,
+      "r3": 394.54,
+      "r4": 403.48,
+      "distFromS3Pct": 3.08,
       "zone": "Above S3 (Watch)",
       "above200": true,
       "sma200Rising": true,
-      "rsi": 59.11,
+      "rsi": 62.95,
       "rsiDiv": false,
       "histRising": true,
-      "adx": 12.32,
-      "rsVsNifty": 8.06,
-      "priorRangePct": 9.87,
-      "wickRatio": 0.71,
-      "rr": 0.5,
+      "adx": 36.57,
+      "rsVsNifty": 9.98,
+      "priorRangePct": 8.43,
+      "wickRatio": 0.93,
+      "rr": 0.31,
       "annualZone": "Above Ann P",
       "hasGoldenConfluence": true,
       "isPriorWinner": true,
       "deliveryPct": null,
       "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
+      "sectorRank": 2,
+      "sectorQuartile": "top",
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 85.1,
+      "readinessScore": 87.3,
       "trafficLight": "AMBER"
     },
     {
@@ -368,7 +333,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 37.46,
-      "rsVsNifty": 4.19,
+      "rsVsNifty": 4.9,
       "priorRangePct": 6.06,
       "wickRatio": 1,
       "rr": 0.07,
@@ -382,7 +347,42 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 84.67,
+      "readinessScore": 85.29,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "GABRIEL",
+      "companyName": "Gabriel India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "latestClose": 1545.6,
+      "s3": 1503.46,
+      "s4": 1461.53,
+      "pivot": 1498.1,
+      "r3": 1587.34,
+      "r4": 1629.28,
+      "distFromS3Pct": 2.8,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 59.11,
+      "rsiDiv": false,
+      "histRising": true,
+      "adx": 12.32,
+      "rsVsNifty": 8.78,
+      "priorRangePct": 9.87,
+      "wickRatio": 0.71,
+      "rr": 0.5,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": true,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 85.1,
       "trafficLight": "AMBER"
     },
     {
@@ -403,7 +403,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 10.58,
-      "rsVsNifty": 2.89,
+      "rsVsNifty": 3.61,
       "priorRangePct": 7.07,
       "wickRatio": 1,
       "rr": 0.14,
@@ -417,7 +417,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 83.53,
+      "readinessScore": 84.16,
       "trafficLight": "AMBER"
     },
     {
@@ -438,7 +438,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 20.16,
-      "rsVsNifty": 5.41,
+      "rsVsNifty": 6.13,
       "priorRangePct": 10.19,
       "wickRatio": 0.75,
       "rr": 0.38,
@@ -452,7 +452,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 83.23,
+      "readinessScore": 83.86,
       "trafficLight": "AMBER"
     },
     {
@@ -473,7 +473,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 26.84,
-      "rsVsNifty": 5.65,
+      "rsVsNifty": 6.36,
       "priorRangePct": 5.98,
       "wickRatio": 0.67,
       "rr": 0.71,
@@ -487,7 +487,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 82.64,
+      "readinessScore": 83.27,
       "trafficLight": "AMBER"
     },
     {
@@ -508,7 +508,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 19.14,
-      "rsVsNifty": 2.03,
+      "rsVsNifty": 2.75,
       "priorRangePct": 7.48,
       "wickRatio": 0.7,
       "rr": 0.27,
@@ -522,7 +522,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 79.78,
+      "readinessScore": 80.41,
       "trafficLight": "AMBER"
     },
     {
@@ -543,7 +543,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 18.42,
-      "rsVsNifty": -6.24,
+      "rsVsNifty": -5.52,
       "priorRangePct": 16.46,
       "wickRatio": 0.21,
       "rr": 0.92,
@@ -557,7 +557,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 79.64,
+      "readinessScore": 80.27,
       "trafficLight": "AMBER"
     },
     {
@@ -578,7 +578,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 22.74,
-      "rsVsNifty": 1.74,
+      "rsVsNifty": 2.45,
       "priorRangePct": 8.81,
       "wickRatio": 0.65,
       "rr": 0.42,
@@ -592,7 +592,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 79.02,
+      "readinessScore": 79.64,
       "trafficLight": "AMBER"
     },
     {
@@ -613,7 +613,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 17.51,
-      "rsVsNifty": 0.12,
+      "rsVsNifty": 0.83,
       "priorRangePct": 8.42,
       "wickRatio": 0.73,
       "rr": 0.86,
@@ -627,7 +627,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 78.4,
+      "readinessScore": 79.03,
       "trafficLight": "AMBER"
     },
     {
@@ -648,7 +648,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 17.28,
-      "rsVsNifty": 1.54,
+      "rsVsNifty": 2.25,
       "priorRangePct": 8.27,
       "wickRatio": 0.36,
       "rr": 0.54,
@@ -662,7 +662,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 77.95,
+      "readinessScore": 78.57,
       "trafficLight": "AMBER"
     },
     {
@@ -683,7 +683,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 19.76,
-      "rsVsNifty": 5.68,
+      "rsVsNifty": 6.4,
       "priorRangePct": 8.07,
       "wickRatio": 0.18,
       "rr": 0.44,
@@ -697,7 +697,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 77.77,
+      "readinessScore": 78.4,
       "trafficLight": "AMBER"
     },
     {
@@ -718,7 +718,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 32.43,
-      "rsVsNifty": -2.19,
+      "rsVsNifty": -1.48,
       "priorRangePct": 11.99,
       "wickRatio": 0.86,
       "rr": 0.5,
@@ -732,7 +732,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 77.68,
+      "readinessScore": 78.3,
       "trafficLight": "AMBER"
     },
     {
@@ -753,7 +753,7 @@
       "rsiDiv": true,
       "histRising": false,
       "adx": 14.7,
-      "rsVsNifty": -0.32,
+      "rsVsNifty": 0.4,
       "priorRangePct": 13.19,
       "wickRatio": 0.39,
       "rr": 0.77,
@@ -767,7 +767,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 76.62,
+      "readinessScore": 77.25,
       "trafficLight": "AMBER"
     },
     {
@@ -788,7 +788,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 18.66,
-      "rsVsNifty": -2.89,
+      "rsVsNifty": -2.17,
       "priorRangePct": 13.46,
       "wickRatio": 0.81,
       "rr": 0.63,
@@ -802,7 +802,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 76.57,
+      "readinessScore": 77.2,
       "trafficLight": "AMBER"
     },
     {
@@ -823,7 +823,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 19.61,
-      "rsVsNifty": 2.46,
+      "rsVsNifty": 3.17,
       "priorRangePct": 9.75,
       "wickRatio": 0.3,
       "rr": 0.85,
@@ -837,7 +837,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 76.15,
+      "readinessScore": 76.77,
       "trafficLight": "AMBER"
     },
     {
@@ -858,7 +858,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 14.6,
-      "rsVsNifty": 1.26,
+      "rsVsNifty": 1.98,
       "priorRangePct": 14.14,
       "wickRatio": 0.37,
       "rr": 1.31,
@@ -870,7 +870,7 @@
       "sectorRank": null,
       "sectorQuartile": "mid",
       "traps": [],
-      "readinessScore": 75.8,
+      "readinessScore": 76.43,
       "trafficLight": "GREEN"
     },
     {
@@ -891,7 +891,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 18.12,
-      "rsVsNifty": 2.45,
+      "rsVsNifty": 3.16,
       "priorRangePct": 8.43,
       "wickRatio": 0.26,
       "rr": 1.13,
@@ -905,7 +905,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 75.74,
+      "readinessScore": 76.36,
       "trafficLight": "AMBER"
     },
     {
@@ -926,7 +926,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 28.87,
-      "rsVsNifty": 1.54,
+      "rsVsNifty": 2.26,
       "priorRangePct": 10.99,
       "wickRatio": 0.33,
       "rr": 1.12,
@@ -940,42 +940,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 75.65,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "360ONE",
-      "companyName": "360 ONE WAM Ltd.",
-      "industry": "Financial Services",
-      "latestClose": 1292,
-      "s3": 1251.5,
-      "s4": 1218.01,
-      "pivot": 1263.27,
-      "r3": 1318.5,
-      "r4": 1351.99,
-      "distFromS3Pct": 3.24,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 59.7,
-      "rsiDiv": false,
-      "histRising": true,
-      "adx": 28.18,
-      "rsVsNifty": 7.96,
-      "priorRangePct": 9.48,
-      "wickRatio": 0.65,
-      "rr": 0.36,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 74.47,
+      "readinessScore": 76.28,
       "trafficLight": "AMBER"
     },
     {
@@ -996,7 +961,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 31.89,
-      "rsVsNifty": 4.73,
+      "rsVsNifty": 5.44,
       "priorRangePct": 5.77,
       "wickRatio": 0.51,
       "rr": 0.56,
@@ -1010,7 +975,42 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 74.24,
+      "readinessScore": 74.86,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "360ONE",
+      "companyName": "360 ONE WAM Ltd.",
+      "industry": "Financial Services",
+      "latestClose": 1292,
+      "s3": 1251.5,
+      "s4": 1218.01,
+      "pivot": 1263.27,
+      "r3": 1318.5,
+      "r4": 1351.99,
+      "distFromS3Pct": 3.24,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 59.7,
+      "rsiDiv": false,
+      "histRising": true,
+      "adx": 28.18,
+      "rsVsNifty": 8.68,
+      "priorRangePct": 9.48,
+      "wickRatio": 0.65,
+      "rr": 0.36,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 74.5,
       "trafficLight": "AMBER"
     },
     {
@@ -1031,7 +1031,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 29.44,
-      "rsVsNifty": 0.45,
+      "rsVsNifty": 1.17,
       "priorRangePct": 12.44,
       "wickRatio": 0.24,
       "rr": 0.94,
@@ -1045,42 +1045,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 73.79,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "MINDACORP",
-      "companyName": "Minda Corporation Ltd.",
-      "industry": "Automobile and Auto Components",
-      "latestClose": 803.5,
-      "s3": 776.66,
-      "s4": 737.11,
-      "pivot": 784,
-      "r3": 855.75,
-      "r4": 895.29,
-      "distFromS3Pct": 3.46,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 62.12,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 38.84,
-      "rsVsNifty": 11.59,
-      "priorRangePct": 17.62,
-      "wickRatio": 0.56,
-      "rr": 0.79,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": true,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 73.6,
+      "readinessScore": 74.42,
       "trafficLight": "AMBER"
     },
     {
@@ -1101,7 +1066,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 31.29,
-      "rsVsNifty": 6.03,
+      "rsVsNifty": 6.75,
       "priorRangePct": 8.56,
       "wickRatio": 0.73,
       "rr": 0.38,
@@ -1115,7 +1080,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 73.58,
+      "readinessScore": 74.21,
       "trafficLight": "AMBER"
     },
     {
@@ -1136,7 +1101,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 37.57,
-      "rsVsNifty": 3.81,
+      "rsVsNifty": 4.53,
       "priorRangePct": 8.45,
       "wickRatio": 0.92,
       "rr": 0.72,
@@ -1150,42 +1115,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 73.53,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "MEDANTA",
-      "companyName": "Global Health Ltd.",
-      "industry": "Healthcare",
-      "latestClose": 1584.5,
-      "s3": 1535.12,
-      "s4": 1469.83,
-      "pivot": 1551.27,
-      "r3": 1665.69,
-      "r4": 1730.97,
-      "distFromS3Pct": 3.22,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 60.14,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 33.14,
-      "rsVsNifty": 11.15,
-      "priorRangePct": 14.83,
-      "wickRatio": 0.54,
-      "rr": 0.71,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": true,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 73.4,
+      "readinessScore": 74.16,
       "trafficLight": "AMBER"
     },
     {
@@ -1206,7 +1136,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 40.85,
-      "rsVsNifty": 6.73,
+      "rsVsNifty": 7.45,
       "priorRangePct": 11.09,
       "wickRatio": 0.64,
       "rr": 0.47,
@@ -1220,42 +1150,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 73.29,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "TBOTEK",
-      "companyName": "TBO Tek Ltd.",
-      "industry": "Consumer Services",
-      "latestClose": 1647.6,
-      "s3": 1596.55,
-      "s4": 1532.5,
-      "pivot": 1601.9,
-      "r3": 1724.65,
-      "r4": 1788.69,
-      "distFromS3Pct": 3.2,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 65.86,
-      "rsiDiv": false,
-      "histRising": true,
-      "adx": 18.53,
-      "rsVsNifty": 7.62,
-      "priorRangePct": 14.03,
-      "wickRatio": 0.56,
-      "rr": 0.67,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": 2,
-      "sectorQuartile": "top",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 73.27,
+      "readinessScore": 73.92,
       "trafficLight": "AMBER"
     },
     {
@@ -1276,7 +1171,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 30.83,
-      "rsVsNifty": 6.08,
+      "rsVsNifty": 6.8,
       "priorRangePct": 8.96,
       "wickRatio": 0.67,
       "rr": 0.67,
@@ -1290,7 +1185,77 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 73.02,
+      "readinessScore": 73.65,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "MINDACORP",
+      "companyName": "Minda Corporation Ltd.",
+      "industry": "Automobile and Auto Components",
+      "latestClose": 803.5,
+      "s3": 776.66,
+      "s4": 737.11,
+      "pivot": 784,
+      "r3": 855.75,
+      "r4": 895.29,
+      "distFromS3Pct": 3.46,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 62.12,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 38.84,
+      "rsVsNifty": 12.31,
+      "priorRangePct": 17.62,
+      "wickRatio": 0.56,
+      "rr": 0.79,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": true,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 73.6,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "TBOTEK",
+      "companyName": "TBO Tek Ltd.",
+      "industry": "Consumer Services",
+      "latestClose": 1647.6,
+      "s3": 1596.55,
+      "s4": 1532.5,
+      "pivot": 1601.9,
+      "r3": 1724.65,
+      "r4": 1788.69,
+      "distFromS3Pct": 3.2,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 65.86,
+      "rsiDiv": false,
+      "histRising": true,
+      "adx": 18.53,
+      "rsVsNifty": 8.34,
+      "priorRangePct": 14.03,
+      "wickRatio": 0.56,
+      "rr": 0.67,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": 2,
+      "sectorQuartile": "top",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 73.6,
       "trafficLight": "AMBER"
     },
     {
@@ -1311,7 +1276,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 30.48,
-      "rsVsNifty": 0.17,
+      "rsVsNifty": 0.88,
       "priorRangePct": 4.58,
       "wickRatio": 0.17,
       "rr": 0.38,
@@ -1325,31 +1290,31 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 72.85,
+      "readinessScore": 73.47,
       "trafficLight": "AMBER"
     },
     {
-      "symbol": "SONACOMS",
-      "companyName": "Sona BLW Precision Forgings Ltd.",
-      "industry": "Automobile and Auto Components",
-      "latestClose": 1025.3,
-      "s3": 1000.84,
-      "s4": 967.67,
-      "pivot": 993.8,
-      "r3": 1067.16,
-      "r4": 1100.33,
-      "distFromS3Pct": 2.44,
+      "symbol": "MEDANTA",
+      "companyName": "Global Health Ltd.",
+      "industry": "Healthcare",
+      "latestClose": 1584.5,
+      "s3": 1535.12,
+      "s4": 1469.83,
+      "pivot": 1551.27,
+      "r3": 1665.69,
+      "r4": 1730.97,
+      "distFromS3Pct": 3.22,
       "zone": "Above S3 (Watch)",
       "above200": true,
       "sma200Rising": true,
-      "rsi": 65.52,
+      "rsi": 60.14,
       "rsiDiv": false,
       "histRising": false,
-      "adx": 29.53,
-      "rsVsNifty": 10.71,
-      "priorRangePct": 11.66,
-      "wickRatio": 0.42,
-      "rr": 0.73,
+      "adx": 33.14,
+      "rsVsNifty": 11.87,
+      "priorRangePct": 14.83,
+      "wickRatio": 0.54,
+      "rr": 0.71,
       "annualZone": "Above Ann P",
       "hasGoldenConfluence": true,
       "isPriorWinner": true,
@@ -1360,7 +1325,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 72.2,
+      "readinessScore": 73.4,
       "trafficLight": "AMBER"
     },
     {
@@ -1381,7 +1346,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 46.72,
-      "rsVsNifty": 4.89,
+      "rsVsNifty": 5.61,
       "priorRangePct": 6.9,
       "wickRatio": 0.68,
       "rr": 0.11,
@@ -1395,7 +1360,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 72.08,
+      "readinessScore": 72.71,
       "trafficLight": "AMBER"
     },
     {
@@ -1416,7 +1381,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 17.25,
-      "rsVsNifty": 3.73,
+      "rsVsNifty": 4.45,
       "priorRangePct": 8.15,
       "wickRatio": 0.37,
       "rr": 0.64,
@@ -1430,42 +1395,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 71.96,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "COFORGE",
-      "companyName": "Coforge Ltd.",
-      "industry": "Information Technology",
-      "latestClose": 2271.2,
-      "s3": 2203.81,
-      "s4": 2117.63,
-      "pivot": 2227.53,
-      "r3": 2376.19,
-      "r4": 2462.37,
-      "distFromS3Pct": 3.06,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 57.02,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 12.69,
-      "rsVsNifty": 11.63,
-      "priorRangePct": 13.69,
-      "wickRatio": 0.38,
-      "rr": 0.68,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": true,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 71.8,
+      "readinessScore": 72.59,
       "trafficLight": "AMBER"
     },
     {
@@ -1486,7 +1416,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 27.37,
-      "rsVsNifty": 6.7,
+      "rsVsNifty": 7.42,
       "priorRangePct": 15.84,
       "wickRatio": 0.48,
       "rr": 0.9,
@@ -1500,7 +1430,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 71.66,
+      "readinessScore": 72.29,
       "trafficLight": "AMBER"
     },
     {
@@ -1521,7 +1451,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 16.07,
-      "rsVsNifty": 6.9,
+      "rsVsNifty": 7.62,
       "priorRangePct": 8.71,
       "wickRatio": 0.46,
       "rr": 0.49,
@@ -1561,31 +1491,31 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 71.64,
+      "readinessScore": 72.27,
       "trafficLight": "AMBER"
     },
     {
-      "symbol": "PRIVISCL",
-      "companyName": "Privi Speciality Chemicals Ltd.",
-      "industry": "Chemicals",
-      "latestClose": 4063.5,
-      "s3": 3955.54,
-      "s4": 3801.37,
-      "pivot": 3993.43,
-      "r3": 4263.87,
-      "r4": 4418.03,
-      "distFromS3Pct": 2.73,
+      "symbol": "SONACOMS",
+      "companyName": "Sona BLW Precision Forgings Ltd.",
+      "industry": "Automobile and Auto Components",
+      "latestClose": 1025.3,
+      "s3": 1000.84,
+      "s4": 967.67,
+      "pivot": 993.8,
+      "r3": 1067.16,
+      "r4": 1100.33,
+      "distFromS3Pct": 2.44,
       "zone": "Above S3 (Watch)",
       "above200": true,
       "sma200Rising": true,
-      "rsi": 60.9,
+      "rsi": 65.52,
       "rsiDiv": false,
       "histRising": false,
-      "adx": 38.44,
-      "rsVsNifty": 11.09,
-      "priorRangePct": 13.64,
-      "wickRatio": 0.34,
-      "rr": 0.76,
+      "adx": 29.53,
+      "rsVsNifty": 11.43,
+      "priorRangePct": 11.66,
+      "wickRatio": 0.42,
+      "rr": 0.73,
       "annualZone": "Above Ann P",
       "hasGoldenConfluence": true,
       "isPriorWinner": true,
@@ -1596,7 +1526,42 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 71.4,
+      "readinessScore": 72.2,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "COFORGE",
+      "companyName": "Coforge Ltd.",
+      "industry": "Information Technology",
+      "latestClose": 2271.2,
+      "s3": 2203.81,
+      "s4": 2117.63,
+      "pivot": 2227.53,
+      "r3": 2376.19,
+      "r4": 2462.37,
+      "distFromS3Pct": 3.06,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 57.02,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 12.69,
+      "rsVsNifty": 12.35,
+      "priorRangePct": 13.69,
+      "wickRatio": 0.38,
+      "rr": 0.68,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": true,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 71.8,
       "trafficLight": "AMBER"
     },
     {
@@ -1617,7 +1582,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 11.97,
-      "rsVsNifty": 3.59,
+      "rsVsNifty": 4.31,
       "priorRangePct": 9.98,
       "wickRatio": 0.7,
       "rr": 0.41,
@@ -1631,7 +1596,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 71.14,
+      "readinessScore": 71.77,
       "trafficLight": "AMBER"
     },
     {
@@ -1652,7 +1617,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 21.18,
-      "rsVsNifty": 3.12,
+      "rsVsNifty": 3.84,
       "priorRangePct": 6.5,
       "wickRatio": 0.73,
       "rr": 0.58,
@@ -1666,7 +1631,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 71.03,
+      "readinessScore": 71.66,
       "trafficLight": "AMBER"
     },
     {
@@ -1687,7 +1652,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 27.33,
-      "rsVsNifty": 3.96,
+      "rsVsNifty": 4.67,
       "priorRangePct": 11.28,
       "wickRatio": 0.64,
       "rr": 0.62,
@@ -1701,7 +1666,77 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 70.87,
+      "readinessScore": 71.49,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "PRIVISCL",
+      "companyName": "Privi Speciality Chemicals Ltd.",
+      "industry": "Chemicals",
+      "latestClose": 4063.5,
+      "s3": 3955.54,
+      "s4": 3801.37,
+      "pivot": 3993.43,
+      "r3": 4263.87,
+      "r4": 4418.03,
+      "distFromS3Pct": 2.73,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 60.9,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 38.44,
+      "rsVsNifty": 11.8,
+      "priorRangePct": 13.64,
+      "wickRatio": 0.34,
+      "rr": 0.76,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": true,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 71.4,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "PIDILITIND",
+      "companyName": "Pidilite Industries Ltd.",
+      "industry": "Chemicals",
+      "latestClose": 1585.6,
+      "s3": 1556.1,
+      "s4": 1523.1,
+      "pivot": 1591.7,
+      "r3": 1622.1,
+      "r4": 1655.1,
+      "distFromS3Pct": 1.9,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 49.68,
+      "rsiDiv": false,
+      "histRising": true,
+      "adx": 10.99,
+      "rsVsNifty": 1.88,
+      "priorRangePct": 7.55,
+      "wickRatio": 0.79,
+      "rr": 0.58,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 70.55,
       "trafficLight": "AMBER"
     },
     {
@@ -1722,7 +1757,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 40.53,
-      "rsVsNifty": 15.84,
+      "rsVsNifty": 16.55,
       "priorRangePct": 17.12,
       "wickRatio": 0.25,
       "rr": 0.79,
@@ -1757,7 +1792,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 35.72,
-      "rsVsNifty": 9.53,
+      "rsVsNifty": 10.24,
       "priorRangePct": 14.52,
       "wickRatio": 0.25,
       "rr": 0.86,
@@ -1772,76 +1807,6 @@
         "LOW_RR"
       ],
       "readinessScore": 70.5,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "JYOTICNC",
-      "companyName": "Jyoti CNC Automation Ltd.",
-      "industry": "Capital Goods",
-      "latestClose": 1208.7,
-      "s3": 1187.84,
-      "s4": 1145.87,
-      "pivot": 1183.4,
-      "r3": 1271.77,
-      "r4": 1313.73,
-      "distFromS3Pct": 1.76,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 60.92,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 17.44,
-      "rsVsNifty": 8.86,
-      "priorRangePct": 12.41,
-      "wickRatio": 0.21,
-      "rr": 1,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": true,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": 4,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 70.1,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "PIDILITIND",
-      "companyName": "Pidilite Industries Ltd.",
-      "industry": "Chemicals",
-      "latestClose": 1585.6,
-      "s3": 1556.1,
-      "s4": 1523.1,
-      "pivot": 1591.7,
-      "r3": 1622.1,
-      "r4": 1655.1,
-      "distFromS3Pct": 1.9,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 49.68,
-      "rsiDiv": false,
-      "histRising": true,
-      "adx": 10.99,
-      "rsVsNifty": 1.17,
-      "priorRangePct": 7.55,
-      "wickRatio": 0.79,
-      "rr": 0.58,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 69.92,
       "trafficLight": "AMBER"
     },
     {
@@ -1862,7 +1827,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 16.01,
-      "rsVsNifty": 2.18,
+      "rsVsNifty": 2.9,
       "priorRangePct": 7.17,
       "wickRatio": 0.67,
       "rr": 0.37,
@@ -1902,31 +1867,31 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 69.61,
+      "readinessScore": 70.24,
       "trafficLight": "AMBER"
     },
     {
-      "symbol": "INOXINDIA",
-      "companyName": "INOX India Ltd.",
+      "symbol": "JYOTICNC",
+      "companyName": "Jyoti CNC Automation Ltd.",
       "industry": "Capital Goods",
-      "latestClose": 2569.7,
-      "s3": 2499.63,
-      "s4": 2340.46,
-      "pivot": 2549.27,
-      "r3": 2817.97,
-      "r4": 2977.14,
-      "distFromS3Pct": 2.8,
+      "latestClose": 1208.7,
+      "s3": 1187.84,
+      "s4": 1145.87,
+      "pivot": 1183.4,
+      "r3": 1271.77,
+      "r4": 1313.73,
+      "distFromS3Pct": 1.76,
       "zone": "Above S3 (Watch)",
       "above200": true,
       "sma200Rising": true,
-      "rsi": 58.69,
+      "rsi": 60.92,
       "rsiDiv": false,
       "histRising": false,
-      "adx": 50.15,
-      "rsVsNifty": 17.05,
-      "priorRangePct": 21.77,
-      "wickRatio": 0.13,
-      "rr": 1.08,
+      "adx": 17.44,
+      "rsVsNifty": 9.58,
+      "priorRangePct": 12.41,
+      "wickRatio": 0.21,
+      "rr": 1,
       "annualZone": "Above Ann P",
       "hasGoldenConfluence": true,
       "isPriorWinner": true,
@@ -1937,7 +1902,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 69.3,
+      "readinessScore": 70.1,
       "trafficLight": "AMBER"
     },
     {
@@ -1958,7 +1923,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 18.1,
-      "rsVsNifty": 1.33,
+      "rsVsNifty": 2.05,
       "priorRangePct": 7.94,
       "wickRatio": 0.71,
       "rr": 0.24,
@@ -1998,43 +1963,42 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 69.26,
+      "readinessScore": 69.89,
       "trafficLight": "AMBER"
     },
     {
-      "symbol": "SAILIFE",
-      "companyName": "Sai Life Sciences Ltd.",
-      "industry": "Healthcare",
-      "latestClose": 2116.8,
-      "s3": 2051.36,
-      "s4": 1916.42,
-      "pivot": 2110.33,
-      "r3": 2321.24,
-      "r4": 2456.19,
-      "distFromS3Pct": 3.19,
+      "symbol": "INOXINDIA",
+      "companyName": "INOX India Ltd.",
+      "industry": "Capital Goods",
+      "latestClose": 2569.7,
+      "s3": 2499.63,
+      "s4": 2340.46,
+      "pivot": 2549.27,
+      "r3": 2817.97,
+      "r4": 2977.14,
+      "distFromS3Pct": 2.8,
       "zone": "Above S3 (Watch)",
       "above200": true,
       "sma200Rising": true,
-      "rsi": 56.92,
+      "rsi": 58.69,
       "rsiDiv": false,
       "histRising": false,
-      "adx": 48.01,
-      "rsVsNifty": 14.28,
-      "priorRangePct": 22.44,
-      "wickRatio": 0.09,
-      "rr": 1.02,
+      "adx": 50.15,
+      "rsVsNifty": 17.77,
+      "priorRangePct": 21.77,
+      "wickRatio": 0.13,
+      "rr": 1.08,
       "annualZone": "Above Ann P",
       "hasGoldenConfluence": true,
       "isPriorWinner": true,
       "deliveryPct": null,
       "enrichment": null,
-      "sectorRank": null,
+      "sectorRank": 4,
       "sectorQuartile": "mid",
       "traps": [
-        "WIDE_RANGE",
         "LOW_RR"
       ],
-      "readinessScore": 68.9,
+      "readinessScore": 69.3,
       "trafficLight": "AMBER"
     },
     {
@@ -2055,7 +2019,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 26.74,
-      "rsVsNifty": -6.45,
+      "rsVsNifty": -5.74,
       "priorRangePct": 14.48,
       "wickRatio": 0.31,
       "rr": 0.71,
@@ -2095,7 +2059,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 68.46,
+      "readinessScore": 69.08,
       "trafficLight": "AMBER"
     },
     {
@@ -2116,7 +2080,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 13.68,
-      "rsVsNifty": -0.45,
+      "rsVsNifty": 0.27,
       "priorRangePct": 8.49,
       "wickRatio": 0.78,
       "rr": 0.32,
@@ -2130,7 +2094,43 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 68.41,
+      "readinessScore": 69.04,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "SAILIFE",
+      "companyName": "Sai Life Sciences Ltd.",
+      "industry": "Healthcare",
+      "latestClose": 2116.8,
+      "s3": 2051.36,
+      "s4": 1916.42,
+      "pivot": 2110.33,
+      "r3": 2321.24,
+      "r4": 2456.19,
+      "distFromS3Pct": 3.19,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 56.92,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 48.01,
+      "rsVsNifty": 15,
+      "priorRangePct": 22.44,
+      "wickRatio": 0.09,
+      "rr": 1.02,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": true,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "WIDE_RANGE",
+        "LOW_RR"
+      ],
+      "readinessScore": 68.9,
       "trafficLight": "AMBER"
     },
     {
@@ -2151,7 +2151,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 24.72,
-      "rsVsNifty": 2.42,
+      "rsVsNifty": 3.14,
       "priorRangePct": 10.32,
       "wickRatio": 0.49,
       "rr": 0.61,
@@ -2191,7 +2191,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 68.02,
+      "readinessScore": 68.65,
       "trafficLight": "AMBER"
     },
     {
@@ -2212,7 +2212,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 19.68,
-      "rsVsNifty": -4.56,
+      "rsVsNifty": -3.85,
       "priorRangePct": 13.44,
       "wickRatio": 0.1,
       "rr": 0.71,
@@ -2226,7 +2226,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 68.01,
+      "readinessScore": 68.63,
       "trafficLight": "AMBER"
     },
     {
@@ -2247,7 +2247,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 36.98,
-      "rsVsNifty": 2.62,
+      "rsVsNifty": 3.34,
       "priorRangePct": 7.99,
       "wickRatio": 0.42,
       "rr": 0.98,
@@ -2261,7 +2261,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 67.49,
+      "readinessScore": 68.12,
       "trafficLight": "AMBER"
     },
     {
@@ -2282,7 +2282,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 23.78,
-      "rsVsNifty": -0.71,
+      "rsVsNifty": 0.01,
       "priorRangePct": 10.89,
       "wickRatio": 0.71,
       "rr": 0.49,
@@ -2296,7 +2296,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 67.48,
+      "readinessScore": 68.11,
       "trafficLight": "AMBER"
     },
     {
@@ -2317,7 +2317,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 20.8,
-      "rsVsNifty": 1.26,
+      "rsVsNifty": 1.97,
       "priorRangePct": 10.95,
       "wickRatio": 0.52,
       "rr": 0.72,
@@ -2331,7 +2331,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 67.3,
+      "readinessScore": 67.92,
       "trafficLight": "AMBER"
     },
     {
@@ -2352,7 +2352,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 40.38,
-      "rsVsNifty": 1.49,
+      "rsVsNifty": 2.2,
       "priorRangePct": 6.24,
       "wickRatio": 0.5,
       "rr": 0.75,
@@ -2366,7 +2366,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 67.3,
+      "readinessScore": 67.92,
       "trafficLight": "AMBER"
     },
     {
@@ -2387,7 +2387,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 13.02,
-      "rsVsNifty": -0.32,
+      "rsVsNifty": 0.4,
       "priorRangePct": 12.75,
       "wickRatio": 0.65,
       "rr": 0.76,
@@ -2401,7 +2401,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 67.22,
+      "readinessScore": 67.85,
       "trafficLight": "AMBER"
     },
     {
@@ -2422,7 +2422,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 16.71,
-      "rsVsNifty": 2.31,
+      "rsVsNifty": 3.03,
       "priorRangePct": 9.55,
       "wickRatio": 0.97,
       "rr": 0.34,
@@ -2436,7 +2436,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 66.72,
+      "readinessScore": 67.35,
       "trafficLight": "AMBER"
     },
     {
@@ -2457,7 +2457,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 20.97,
-      "rsVsNifty": 2.28,
+      "rsVsNifty": 2.99,
       "priorRangePct": 7.34,
       "wickRatio": 0.32,
       "rr": 1.16,
@@ -2471,7 +2471,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 66.19,
+      "readinessScore": 66.82,
       "trafficLight": "AMBER"
     },
     {
@@ -2492,7 +2492,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 29.82,
-      "rsVsNifty": 2.68,
+      "rsVsNifty": 3.39,
       "priorRangePct": 5.88,
       "wickRatio": 0.28,
       "rr": 0.7,
@@ -2506,7 +2506,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 66.14,
+      "readinessScore": 66.77,
       "trafficLight": "AMBER"
     },
     {
@@ -2527,7 +2527,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 35.64,
-      "rsVsNifty": 4.08,
+      "rsVsNifty": 4.79,
       "priorRangePct": 10.47,
       "wickRatio": 0.13,
       "rr": 1.36,
@@ -2539,7 +2539,7 @@
       "sectorRank": null,
       "sectorQuartile": "mid",
       "traps": [],
-      "readinessScore": 65.87,
+      "readinessScore": 66.49,
       "trafficLight": "GREEN"
     },
     {
@@ -2560,7 +2560,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 27.73,
-      "rsVsNifty": 0.82,
+      "rsVsNifty": 1.53,
       "priorRangePct": 14.37,
       "wickRatio": 0.31,
       "rr": 0.95,
@@ -2574,7 +2574,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 64.82,
+      "readinessScore": 65.44,
       "trafficLight": "AMBER"
     },
     {
@@ -2595,7 +2595,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 27.8,
-      "rsVsNifty": 2.15,
+      "rsVsNifty": 2.87,
       "priorRangePct": 17.36,
       "wickRatio": 0.19,
       "rr": 0.78,
@@ -2609,7 +2609,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 64.78,
+      "readinessScore": 65.41,
       "trafficLight": "AMBER"
     },
     {
@@ -2630,7 +2630,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 17.31,
-      "rsVsNifty": 2.87,
+      "rsVsNifty": 3.58,
       "priorRangePct": 12.05,
       "wickRatio": 0.1,
       "rr": 1.24,
@@ -2642,7 +2642,7 @@
       "sectorRank": 4,
       "sectorQuartile": "mid",
       "traps": [],
-      "readinessScore": 64.51,
+      "readinessScore": 65.13,
       "trafficLight": "GREEN"
     },
     {
@@ -2663,7 +2663,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 28.88,
-      "rsVsNifty": 0.08,
+      "rsVsNifty": 0.8,
       "priorRangePct": 13.24,
       "wickRatio": 0.34,
       "rr": 0.73,
@@ -2677,42 +2677,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 64.47,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "EXIDEIND",
-      "companyName": "Exide Industries Ltd.",
-      "industry": "Automobile and Auto Components",
-      "latestClose": 407.6,
-      "s3": 394.92,
-      "s4": 381.3,
-      "pivot": 397.13,
-      "r3": 422.18,
-      "r4": 435.8,
-      "distFromS3Pct": 3.21,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 56.96,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 20.58,
-      "rsVsNifty": 8.31,
-      "priorRangePct": 12.13,
-      "wickRatio": 0.63,
-      "rr": 0.55,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 64.3,
+      "readinessScore": 65.1,
       "trafficLight": "AMBER"
     },
     {
@@ -2733,7 +2698,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 17.28,
-      "rsVsNifty": 1.55,
+      "rsVsNifty": 2.27,
       "priorRangePct": 16.13,
       "wickRatio": 0.16,
       "rr": 1.02,
@@ -2747,7 +2712,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 63.96,
+      "readinessScore": 64.59,
       "trafficLight": "AMBER"
     },
     {
@@ -2768,7 +2733,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 18.04,
-      "rsVsNifty": 1.28,
+      "rsVsNifty": 1.99,
       "priorRangePct": 12.25,
       "wickRatio": 0.17,
       "rr": 0.79,
@@ -2782,7 +2747,42 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 63.82,
+      "readinessScore": 64.44,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "EXIDEIND",
+      "companyName": "Exide Industries Ltd.",
+      "industry": "Automobile and Auto Components",
+      "latestClose": 407.6,
+      "s3": 394.92,
+      "s4": 381.3,
+      "pivot": 397.13,
+      "r3": 422.18,
+      "r4": 435.8,
+      "distFromS3Pct": 3.21,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 56.96,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 20.58,
+      "rsVsNifty": 9.02,
+      "priorRangePct": 12.13,
+      "wickRatio": 0.63,
+      "rr": 0.55,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 64.3,
       "trafficLight": "AMBER"
     },
     {
@@ -2803,7 +2803,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 33.34,
-      "rsVsNifty": 0.55,
+      "rsVsNifty": 1.27,
       "priorRangePct": 9.07,
       "wickRatio": 0.21,
       "rr": 0.69,
@@ -2817,7 +2817,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 63.58,
+      "readinessScore": 64.21,
       "trafficLight": "AMBER"
     },
     {
@@ -2838,7 +2838,7 @@
       "rsiDiv": true,
       "histRising": false,
       "adx": 16.69,
-      "rsVsNifty": -0.8,
+      "rsVsNifty": -0.08,
       "priorRangePct": 9.25,
       "wickRatio": 0.12,
       "rr": 2.45,
@@ -2850,7 +2850,171 @@
       "sectorRank": null,
       "sectorQuartile": "mid",
       "traps": [],
-      "readinessScore": 63.5,
+      "readinessScore": 64.13,
+      "trafficLight": "GREEN"
+    },
+    {
+      "symbol": "TITAN",
+      "companyName": "Titan Company Ltd.",
+      "industry": "Consumer Durables",
+      "latestClose": 4750,
+      "s3": 4613.23,
+      "s4": 4505.46,
+      "pivot": 4729.63,
+      "r3": 4828.77,
+      "r4": 4936.54,
+      "distFromS3Pct": 2.96,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 50.61,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 11.23,
+      "rsVsNifty": 5.5,
+      "priorRangePct": 8.3,
+      "wickRatio": 0.75,
+      "rr": 0.32,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": 71.48,
+      "enrichment": {
+        "source": "Tapetide (cached)",
+        "updatedAt": "2026-12-18",
+        "deliveryPct": 71.48,
+        "triggerDeliveryPct": 56.27,
+        "deliveryByDate": {
+          "2026-12-01": 53.99,
+          "2026-12-02": 55.53,
+          "2026-12-03": 56.27,
+          "2026-12-04": 60.76,
+          "2026-12-07": 53.58,
+          "2026-12-08": 50.44,
+          "2026-12-09": 53.43,
+          "2026-12-10": 45.18,
+          "2026-12-11": 55.24,
+          "2026-12-14": 44.38,
+          "2026-12-15": 53.07,
+          "2026-12-16": 54.76,
+          "2026-12-17": 62.12,
+          "2026-12-18": 71.48
+        },
+        "tapetideScore": null,
+        "earningsStatus": null,
+        "promoterPledgePct": null,
+        "newsSummary": null,
+        "verdict": null
+      },
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 63.31,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "DRREDDY",
+      "companyName": "Dr. Reddy's Laboratories Ltd.",
+      "industry": "Healthcare",
+      "latestClose": 1313.8,
+      "s3": 1271.38,
+      "s4": 1227.96,
+      "pivot": 1353.83,
+      "r3": 1358.22,
+      "r4": 1401.65,
+      "distFromS3Pct": 3.34,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 40.63,
+      "rsiDiv": false,
+      "histRising": true,
+      "adx": 30.8,
+      "rsVsNifty": -1.55,
+      "priorRangePct": 12.01,
+      "wickRatio": 0.35,
+      "rr": 0.52,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 63.14,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "companyName": "Bajaj Holdings & Investment Ltd.",
+      "industry": "Financial Services",
+      "latestClose": 11738,
+      "s3": 11371.45,
+      "s4": 10919.9,
+      "pivot": 11993,
+      "r3": 12274.55,
+      "r4": 12726.1,
+      "distFromS3Pct": 3.22,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 51.84,
+      "rsiDiv": false,
+      "histRising": true,
+      "adx": 16.22,
+      "rsVsNifty": -2.35,
+      "priorRangePct": 13.89,
+      "wickRatio": 0.4,
+      "rr": 0.66,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 62.94,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "companyName": "Ajanta Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "latestClose": 3265.4,
+      "s3": 3269.44,
+      "s4": 3214.27,
+      "pivot": 3318,
+      "r3": 3379.77,
+      "r4": 3434.93,
+      "distFromS3Pct": -0.12,
+      "zone": "Just Below S3",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 43.89,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 8.85,
+      "rsVsNifty": 0.32,
+      "priorRangePct": 6.03,
+      "wickRatio": 0.16,
+      "rr": 2.24,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": true,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [],
+      "readinessScore": 62.88,
       "trafficLight": "GREEN"
     },
     {
@@ -2871,7 +3035,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 34.79,
-      "rsVsNifty": 8.97,
+      "rsVsNifty": 9.69,
       "priorRangePct": 13.31,
       "wickRatio": 0.47,
       "rr": 0.58,
@@ -2915,170 +3079,6 @@
       "trafficLight": "AMBER"
     },
     {
-      "symbol": "TITAN",
-      "companyName": "Titan Company Ltd.",
-      "industry": "Consumer Durables",
-      "latestClose": 4750,
-      "s3": 4613.23,
-      "s4": 4505.46,
-      "pivot": 4729.63,
-      "r3": 4828.77,
-      "r4": 4936.54,
-      "distFromS3Pct": 2.96,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 50.61,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 11.23,
-      "rsVsNifty": 4.78,
-      "priorRangePct": 8.3,
-      "wickRatio": 0.75,
-      "rr": 0.32,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": 71.48,
-      "enrichment": {
-        "source": "Tapetide (cached)",
-        "updatedAt": "2026-12-18",
-        "deliveryPct": 71.48,
-        "triggerDeliveryPct": 56.27,
-        "deliveryByDate": {
-          "2026-12-01": 53.99,
-          "2026-12-02": 55.53,
-          "2026-12-03": 56.27,
-          "2026-12-04": 60.76,
-          "2026-12-07": 53.58,
-          "2026-12-08": 50.44,
-          "2026-12-09": 53.43,
-          "2026-12-10": 45.18,
-          "2026-12-11": 55.24,
-          "2026-12-14": 44.38,
-          "2026-12-15": 53.07,
-          "2026-12-16": 54.76,
-          "2026-12-17": 62.12,
-          "2026-12-18": 71.48
-        },
-        "tapetideScore": null,
-        "earningsStatus": null,
-        "promoterPledgePct": null,
-        "newsSummary": null,
-        "verdict": null
-      },
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 62.68,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "DRREDDY",
-      "companyName": "Dr. Reddy's Laboratories Ltd.",
-      "industry": "Healthcare",
-      "latestClose": 1313.8,
-      "s3": 1271.38,
-      "s4": 1227.96,
-      "pivot": 1353.83,
-      "r3": 1358.22,
-      "r4": 1401.65,
-      "distFromS3Pct": 3.34,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 40.63,
-      "rsiDiv": false,
-      "histRising": true,
-      "adx": 30.8,
-      "rsVsNifty": -2.27,
-      "priorRangePct": 12.01,
-      "wickRatio": 0.35,
-      "rr": 0.52,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 62.51,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "BAJAJHLDNG",
-      "companyName": "Bajaj Holdings & Investment Ltd.",
-      "industry": "Financial Services",
-      "latestClose": 11738,
-      "s3": 11371.45,
-      "s4": 10919.9,
-      "pivot": 11993,
-      "r3": 12274.55,
-      "r4": 12726.1,
-      "distFromS3Pct": 3.22,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 51.84,
-      "rsiDiv": false,
-      "histRising": true,
-      "adx": 16.22,
-      "rsVsNifty": -3.06,
-      "priorRangePct": 13.89,
-      "wickRatio": 0.4,
-      "rr": 0.66,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 62.32,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "AJANTPHARM",
-      "companyName": "Ajanta Pharmaceuticals Ltd.",
-      "industry": "Healthcare",
-      "latestClose": 3265.4,
-      "s3": 3269.44,
-      "s4": 3214.27,
-      "pivot": 3318,
-      "r3": 3379.77,
-      "r4": 3434.93,
-      "distFromS3Pct": -0.12,
-      "zone": "Just Below S3",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 43.89,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 8.85,
-      "rsVsNifty": -0.39,
-      "priorRangePct": 6.03,
-      "wickRatio": 0.16,
-      "rr": 2.24,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": true,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [],
-      "readinessScore": 62.26,
-      "trafficLight": "GREEN"
-    },
-    {
       "symbol": "TATACAP",
       "companyName": "Tata Capital Ltd.",
       "industry": "Financial Services",
@@ -3096,7 +3096,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 15.29,
-      "rsVsNifty": 2.02,
+      "rsVsNifty": 2.74,
       "priorRangePct": 5.58,
       "wickRatio": 0.73,
       "rr": 0.69,
@@ -3110,7 +3110,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 62.07,
+      "readinessScore": 62.7,
       "trafficLight": "AMBER"
     },
     {
@@ -3131,7 +3131,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 21.04,
-      "rsVsNifty": -2.7,
+      "rsVsNifty": -1.99,
       "priorRangePct": 10.37,
       "wickRatio": 0.34,
       "rr": 0.49,
@@ -3145,7 +3145,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 62.04,
+      "readinessScore": 62.66,
       "trafficLight": "AMBER"
     },
     {
@@ -3166,7 +3166,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 18.84,
-      "rsVsNifty": 0.82,
+      "rsVsNifty": 1.53,
       "priorRangePct": 7.94,
       "wickRatio": 0.81,
       "rr": 0.32,
@@ -3180,7 +3180,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 61.82,
+      "readinessScore": 62.44,
       "trafficLight": "AMBER"
     },
     {
@@ -3201,7 +3201,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 25.02,
-      "rsVsNifty": 4.26,
+      "rsVsNifty": 4.98,
       "priorRangePct": 7.8,
       "wickRatio": 0.46,
       "rr": 0.63,
@@ -3215,7 +3215,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 61.33,
+      "readinessScore": 61.96,
       "trafficLight": "AMBER"
     },
     {
@@ -3236,7 +3236,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 14.46,
-      "rsVsNifty": -1.57,
+      "rsVsNifty": -0.85,
       "priorRangePct": 10.49,
       "wickRatio": 0.17,
       "rr": 1.06,
@@ -3250,7 +3250,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 61.33,
+      "readinessScore": 61.96,
       "trafficLight": "AMBER"
     },
     {
@@ -3271,7 +3271,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 23.52,
-      "rsVsNifty": -0.34,
+      "rsVsNifty": 0.38,
       "priorRangePct": 5.71,
       "wickRatio": 0.03,
       "rr": 1.24,
@@ -3309,7 +3309,7 @@
       "sectorRank": null,
       "sectorQuartile": "mid",
       "traps": [],
-      "readinessScore": 61,
+      "readinessScore": 61.63,
       "trafficLight": "GREEN"
     },
     {
@@ -3330,7 +3330,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 20.93,
-      "rsVsNifty": -3.01,
+      "rsVsNifty": -2.29,
       "priorRangePct": 11.46,
       "wickRatio": 0.24,
       "rr": 0.73,
@@ -3344,7 +3344,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 60.77,
+      "readinessScore": 61.4,
       "trafficLight": "AMBER"
     },
     {
@@ -3365,7 +3365,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 9.98,
-      "rsVsNifty": -0.97,
+      "rsVsNifty": -0.25,
       "priorRangePct": 8.71,
       "wickRatio": 0.06,
       "rr": 0.76,
@@ -3379,7 +3379,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 60.75,
+      "readinessScore": 61.38,
       "trafficLight": "AMBER"
     },
     {
@@ -3400,7 +3400,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 17.2,
-      "rsVsNifty": 0.89,
+      "rsVsNifty": 1.61,
       "priorRangePct": 12.33,
       "wickRatio": 0.64,
       "rr": 0.62,
@@ -3440,7 +3440,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 60.18,
+      "readinessScore": 60.81,
       "trafficLight": "AMBER"
     },
     {
@@ -3461,7 +3461,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 12.5,
-      "rsVsNifty": -2.16,
+      "rsVsNifty": -1.44,
       "priorRangePct": 8.71,
       "wickRatio": 0.07,
       "rr": 2.99,
@@ -3473,7 +3473,7 @@
       "sectorRank": 4,
       "sectorQuartile": "mid",
       "traps": [],
-      "readinessScore": 59.81,
+      "readinessScore": 60.44,
       "trafficLight": "GREEN"
     },
     {
@@ -3494,7 +3494,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 29.84,
-      "rsVsNifty": 3.57,
+      "rsVsNifty": 4.28,
       "priorRangePct": 6.75,
       "wickRatio": 0.55,
       "rr": 0.57,
@@ -3534,7 +3534,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 59.62,
+      "readinessScore": 60.25,
       "trafficLight": "AMBER"
     },
     {
@@ -3555,7 +3555,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 25.67,
-      "rsVsNifty": -3.97,
+      "rsVsNifty": -3.26,
       "priorRangePct": 14.24,
       "wickRatio": 0.14,
       "rr": 0.94,
@@ -3569,7 +3569,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 58.93,
+      "readinessScore": 59.55,
       "trafficLight": "AMBER"
     },
     {
@@ -3590,7 +3590,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 15.47,
-      "rsVsNifty": -0.52,
+      "rsVsNifty": 0.19,
       "priorRangePct": 6.19,
       "wickRatio": 0.59,
       "rr": 0.37,
@@ -3630,7 +3630,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 58.45,
+      "readinessScore": 59.07,
       "trafficLight": "AMBER"
     },
     {
@@ -3651,7 +3651,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 21.21,
-      "rsVsNifty": -2.99,
+      "rsVsNifty": -2.27,
       "priorRangePct": 8.48,
       "wickRatio": 0,
       "rr": 1.79,
@@ -3689,7 +3689,7 @@
       "sectorRank": null,
       "sectorQuartile": "mid",
       "traps": [],
-      "readinessScore": 58.38,
+      "readinessScore": 59.01,
       "trafficLight": "GREEN"
     },
     {
@@ -3710,7 +3710,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 32.76,
-      "rsVsNifty": 6.5,
+      "rsVsNifty": 7.21,
       "priorRangePct": 10.66,
       "wickRatio": 0.15,
       "rr": 0.98,
@@ -3724,7 +3724,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 58.19,
+      "readinessScore": 58.81,
       "trafficLight": "AMBER"
     },
     {
@@ -3745,7 +3745,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 27.23,
-      "rsVsNifty": -0.29,
+      "rsVsNifty": 0.43,
       "priorRangePct": 6.53,
       "wickRatio": 0.54,
       "rr": 0.82,
@@ -3759,7 +3759,42 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 58.15,
+      "readinessScore": 58.78,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "TATACONSUM",
+      "companyName": "Tata Consumer Products Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "latestClose": 1088.1,
+      "s3": 1051.64,
+      "s4": 1020.18,
+      "pivot": 1103.97,
+      "r3": 1114.56,
+      "r4": 1146.02,
+      "distFromS3Pct": 3.47,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": false,
+      "rsi": 43.58,
+      "rsiDiv": false,
+      "histRising": true,
+      "adx": 25.42,
+      "rsVsNifty": 0.1,
+      "priorRangePct": 10.56,
+      "wickRatio": 0.5,
+      "rr": 0.39,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 58.09,
       "trafficLight": "AMBER"
     },
     {
@@ -3780,7 +3815,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 26.81,
-      "rsVsNifty": -11.29,
+      "rsVsNifty": -10.57,
       "priorRangePct": 15.52,
       "wickRatio": 0.4,
       "rr": 2.29,
@@ -3794,41 +3829,6 @@
       "traps": [],
       "readinessScore": 58,
       "trafficLight": "GREEN"
-    },
-    {
-      "symbol": "TATACONSUM",
-      "companyName": "Tata Consumer Products Ltd.",
-      "industry": "Fast Moving Consumer Goods",
-      "latestClose": 1088.1,
-      "s3": 1051.64,
-      "s4": 1020.18,
-      "pivot": 1103.97,
-      "r3": 1114.56,
-      "r4": 1146.02,
-      "distFromS3Pct": 3.47,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": false,
-      "rsi": 43.58,
-      "rsiDiv": false,
-      "histRising": true,
-      "adx": 25.42,
-      "rsVsNifty": -0.61,
-      "priorRangePct": 10.56,
-      "wickRatio": 0.5,
-      "rr": 0.39,
-      "annualZone": "Ann S3–P Zone",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 57.47,
-      "trafficLight": "AMBER"
     },
     {
       "symbol": "FSL",
@@ -3848,7 +3848,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 20.16,
-      "rsVsNifty": 4.53,
+      "rsVsNifty": 5.24,
       "priorRangePct": 13.45,
       "wickRatio": 0.23,
       "rr": 0.77,
@@ -3862,7 +3862,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 57.26,
+      "readinessScore": 57.88,
       "trafficLight": "AMBER"
     },
     {
@@ -3883,7 +3883,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 10.75,
-      "rsVsNifty": 1.12,
+      "rsVsNifty": 1.83,
       "priorRangePct": 8.19,
       "wickRatio": 0.82,
       "rr": 0.39,
@@ -3898,42 +3898,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 56.18,
-      "trafficLight": "AMBER"
-    },
-    {
-      "symbol": "GESHIP",
-      "companyName": "Great Eastern Shipping Co. Ltd.",
-      "industry": "Services",
-      "latestClose": 1489.4,
-      "s3": 1440.12,
-      "s4": 1369.63,
-      "pivot": 1584.77,
-      "r3": 1581.08,
-      "r4": 1651.57,
-      "distFromS3Pct": 3.42,
-      "zone": "Above S3 (Watch)",
-      "above200": true,
-      "sma200Rising": true,
-      "rsi": 40.5,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 16.43,
-      "rsVsNifty": -8.86,
-      "priorRangePct": 16.97,
-      "wickRatio": 0.17,
-      "rr": 0.77,
-      "annualZone": "Above Ann P",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": true,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 55.7,
+      "readinessScore": 56.8,
       "trafficLight": "AMBER"
     },
     {
@@ -3954,7 +3919,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 18.95,
-      "rsVsNifty": 3.36,
+      "rsVsNifty": 4.07,
       "priorRangePct": 4.95,
       "wickRatio": 0.97,
       "rr": null,
@@ -3966,7 +3931,7 @@
       "sectorRank": null,
       "sectorQuartile": "mid",
       "traps": [],
-      "readinessScore": 55.64,
+      "readinessScore": 56.26,
       "trafficLight": "GREEN"
     },
     {
@@ -3987,7 +3952,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 44.86,
-      "rsVsNifty": 4.95,
+      "rsVsNifty": 5.66,
       "priorRangePct": 10.97,
       "wickRatio": 0.01,
       "rr": 1.11,
@@ -4001,7 +3966,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 55.43,
+      "readinessScore": 56.05,
       "trafficLight": "AMBER"
     },
     {
@@ -4022,7 +3987,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 7.29,
-      "rsVsNifty": -0.41,
+      "rsVsNifty": 0.3,
       "priorRangePct": 5.65,
       "wickRatio": 0.46,
       "rr": 1.02,
@@ -4062,7 +4027,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 55.24,
+      "readinessScore": 55.86,
       "trafficLight": "AMBER"
     },
     {
@@ -4083,7 +4048,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 28.92,
-      "rsVsNifty": -3.89,
+      "rsVsNifty": -3.18,
       "priorRangePct": 12.45,
       "wickRatio": 0.56,
       "rr": 0.86,
@@ -4097,7 +4062,42 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 55.2,
+      "readinessScore": 55.82,
+      "trafficLight": "AMBER"
+    },
+    {
+      "symbol": "GESHIP",
+      "companyName": "Great Eastern Shipping Co. Ltd.",
+      "industry": "Services",
+      "latestClose": 1489.4,
+      "s3": 1440.12,
+      "s4": 1369.63,
+      "pivot": 1584.77,
+      "r3": 1581.08,
+      "r4": 1651.57,
+      "distFromS3Pct": 3.42,
+      "zone": "Above S3 (Watch)",
+      "above200": true,
+      "sma200Rising": true,
+      "rsi": 40.5,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 16.43,
+      "rsVsNifty": -8.14,
+      "priorRangePct": 16.97,
+      "wickRatio": 0.17,
+      "rr": 0.77,
+      "annualZone": "Above Ann P",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": true,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 55.7,
       "trafficLight": "AMBER"
     },
     {
@@ -4118,7 +4118,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 22.91,
-      "rsVsNifty": 0.42,
+      "rsVsNifty": 1.14,
       "priorRangePct": 8.13,
       "wickRatio": 0.36,
       "rr": 2.88,
@@ -4130,8 +4130,8 @@
       "sectorRank": 1,
       "sectorQuartile": "top",
       "traps": [],
-      "readinessScore": 54.97,
-      "trafficLight": "AMBER"
+      "readinessScore": 55.6,
+      "trafficLight": "GREEN"
     },
     {
       "symbol": "COALINDIA",
@@ -4151,7 +4151,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 34.27,
-      "rsVsNifty": 1,
+      "rsVsNifty": 1.72,
       "priorRangePct": 5.5,
       "wickRatio": 0.65,
       "rr": 0.19,
@@ -4192,7 +4192,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 54.38,
+      "readinessScore": 55.01,
       "trafficLight": "AMBER"
     },
     {
@@ -4213,7 +4213,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 22.12,
-      "rsVsNifty": 1.58,
+      "rsVsNifty": 2.29,
       "priorRangePct": 10.32,
       "wickRatio": 0.49,
       "rr": 0.4,
@@ -4228,7 +4228,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 53.28,
+      "readinessScore": 53.9,
       "trafficLight": "AMBER"
     },
     {
@@ -4249,7 +4249,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 11.63,
-      "rsVsNifty": -0.18,
+      "rsVsNifty": 0.53,
       "priorRangePct": 9.37,
       "wickRatio": 0.03,
       "rr": 1.01,
@@ -4289,7 +4289,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 53.14,
+      "readinessScore": 53.76,
       "trafficLight": "AMBER"
     },
     {
@@ -4310,7 +4310,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 12.23,
-      "rsVsNifty": -0.61,
+      "rsVsNifty": 0.11,
       "priorRangePct": 8.87,
       "wickRatio": 0.58,
       "rr": 0.53,
@@ -4325,7 +4325,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 52.27,
+      "readinessScore": 52.9,
       "trafficLight": "AMBER"
     },
     {
@@ -4346,7 +4346,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 20.28,
-      "rsVsNifty": 4.07,
+      "rsVsNifty": 4.78,
       "priorRangePct": 6.24,
       "wickRatio": 0.56,
       "rr": 2.08,
@@ -4358,7 +4358,7 @@
       "sectorRank": 1,
       "sectorQuartile": "top",
       "traps": [],
-      "readinessScore": 52.16,
+      "readinessScore": 52.78,
       "trafficLight": "AMBER"
     },
     {
@@ -4379,7 +4379,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 15.41,
-      "rsVsNifty": -3.15,
+      "rsVsNifty": -2.43,
       "priorRangePct": 9.43,
       "wickRatio": 0.72,
       "rr": 0.41,
@@ -4394,7 +4394,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 51.44,
+      "readinessScore": 52.07,
       "trafficLight": "AMBER"
     },
     {
@@ -4415,7 +4415,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 21.12,
-      "rsVsNifty": -4.22,
+      "rsVsNifty": -3.51,
       "priorRangePct": 11.91,
       "wickRatio": 0.4,
       "rr": 1,
@@ -4429,7 +4429,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 51.31,
+      "readinessScore": 51.93,
       "trafficLight": "AMBER"
     },
     {
@@ -4450,7 +4450,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 24.63,
-      "rsVsNifty": 4.72,
+      "rsVsNifty": 5.44,
       "priorRangePct": 10.43,
       "wickRatio": 0.26,
       "rr": 0.8,
@@ -4464,7 +4464,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 49.73,
+      "readinessScore": 50.36,
       "trafficLight": "AMBER"
     },
     {
@@ -4485,10 +4485,10 @@
       "rsiDiv": true,
       "histRising": false,
       "adx": 11.09,
-      "rsVsNifty": -0.28,
+      "rsVsNifty": 0.44,
       "priorRangePct": 6.97,
       "wickRatio": 0.31,
-      "rr": 1.02,
+      "rr": 1.03,
       "annualZone": "Ann S3–P Zone",
       "hasGoldenConfluence": true,
       "isPriorWinner": false,
@@ -4499,7 +4499,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 47.85,
+      "readinessScore": 48.48,
       "trafficLight": "AMBER"
     },
     {
@@ -4520,7 +4520,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 21.29,
-      "rsVsNifty": -3.23,
+      "rsVsNifty": -2.52,
       "priorRangePct": 10.32,
       "wickRatio": 0.73,
       "rr": 0.5,
@@ -4534,7 +4534,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 47.47,
+      "readinessScore": 48.09,
       "trafficLight": "AMBER"
     },
     {
@@ -4555,7 +4555,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 16.52,
-      "rsVsNifty": -0.25,
+      "rsVsNifty": 0.47,
       "priorRangePct": 8.16,
       "wickRatio": 0.36,
       "rr": 1.03,
@@ -4595,7 +4595,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 46.38,
+      "readinessScore": 47.01,
       "trafficLight": "AMBER"
     },
     {
@@ -4616,7 +4616,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 21.48,
-      "rsVsNifty": 3.89,
+      "rsVsNifty": 4.6,
       "priorRangePct": 8.02,
       "wickRatio": 0.79,
       "rr": 0.59,
@@ -4631,7 +4631,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 46.3,
+      "readinessScore": 46.92,
       "trafficLight": "AMBER"
     },
     {
@@ -4652,7 +4652,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 20.16,
-      "rsVsNifty": -0.87,
+      "rsVsNifty": -0.15,
       "priorRangePct": 10.07,
       "wickRatio": 0.38,
       "rr": 0.62,
@@ -4666,7 +4666,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 46.04,
+      "readinessScore": 46.67,
       "trafficLight": "AMBER"
     },
     {
@@ -4687,7 +4687,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 22.61,
-      "rsVsNifty": 2.45,
+      "rsVsNifty": 3.16,
       "priorRangePct": 12.48,
       "wickRatio": 0.07,
       "rr": 0.93,
@@ -4701,7 +4701,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 45.84,
+      "readinessScore": 46.47,
       "trafficLight": "AMBER"
     },
     {
@@ -4722,7 +4722,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 29.9,
-      "rsVsNifty": -2.44,
+      "rsVsNifty": -1.72,
       "priorRangePct": 8.96,
       "wickRatio": 0.46,
       "rr": 0.33,
@@ -4736,7 +4736,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 45.47,
+      "readinessScore": 46.1,
       "trafficLight": "AMBER"
     },
     {
@@ -4757,7 +4757,7 @@
       "rsiDiv": true,
       "histRising": true,
       "adx": 36.12,
-      "rsVsNifty": -8.04,
+      "rsVsNifty": -7.33,
       "priorRangePct": 14.28,
       "wickRatio": 0.51,
       "rr": 0.63,
@@ -4772,7 +4772,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 45.1,
+      "readinessScore": 45.69,
       "trafficLight": "AMBER"
     },
     {
@@ -4793,7 +4793,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 21.1,
-      "rsVsNifty": -4.41,
+      "rsVsNifty": -3.7,
       "priorRangePct": 12.41,
       "wickRatio": 0.47,
       "rr": 0.74,
@@ -4807,7 +4807,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 43.84,
+      "readinessScore": 44.46,
       "trafficLight": "AMBER"
     },
     {
@@ -4828,7 +4828,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 29.98,
-      "rsVsNifty": 0.97,
+      "rsVsNifty": 1.69,
       "priorRangePct": 6.01,
       "wickRatio": 0.76,
       "rr": 0.11,
@@ -4843,7 +4843,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 43.45,
+      "readinessScore": 44.08,
       "trafficLight": "AMBER"
     },
     {
@@ -4864,7 +4864,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 24.34,
-      "rsVsNifty": -4.07,
+      "rsVsNifty": -3.35,
       "priorRangePct": 7.98,
       "wickRatio": 0.32,
       "rr": 1.06,
@@ -4904,7 +4904,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 42.64,
+      "readinessScore": 43.27,
       "trafficLight": "AMBER"
     },
     {
@@ -4925,7 +4925,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 28.54,
-      "rsVsNifty": -3.78,
+      "rsVsNifty": -3.06,
       "priorRangePct": 16.54,
       "wickRatio": 0.28,
       "rr": 0.95,
@@ -4939,7 +4939,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 42.49,
+      "readinessScore": 43.12,
       "trafficLight": "AMBER"
     },
     {
@@ -4960,7 +4960,7 @@
       "rsiDiv": true,
       "histRising": false,
       "adx": 25.49,
-      "rsVsNifty": -0.43,
+      "rsVsNifty": 0.28,
       "priorRangePct": 6.12,
       "wickRatio": 0.55,
       "rr": 0.65,
@@ -5001,7 +5001,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 42.12,
+      "readinessScore": 42.74,
       "trafficLight": "AMBER"
     },
     {
@@ -5022,7 +5022,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 10.2,
-      "rsVsNifty": -1.26,
+      "rsVsNifty": -0.55,
       "priorRangePct": 7.41,
       "wickRatio": 0.78,
       "rr": 0.51,
@@ -5063,7 +5063,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 41.7,
+      "readinessScore": 42.32,
       "trafficLight": "AMBER"
     },
     {
@@ -5084,7 +5084,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 18.86,
-      "rsVsNifty": -1.52,
+      "rsVsNifty": -0.8,
       "priorRangePct": 9.02,
       "wickRatio": 0.79,
       "rr": 0.62,
@@ -5099,7 +5099,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 41.57,
+      "readinessScore": 42.2,
       "trafficLight": "AMBER"
     },
     {
@@ -5120,7 +5120,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 14.62,
-      "rsVsNifty": -0.13,
+      "rsVsNifty": 0.58,
       "priorRangePct": 7.33,
       "wickRatio": 0.66,
       "rr": 0.63,
@@ -5161,7 +5161,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 41.49,
+      "readinessScore": 42.11,
       "trafficLight": "AMBER"
     },
     {
@@ -5182,7 +5182,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 34.06,
-      "rsVsNifty": -3,
+      "rsVsNifty": -2.29,
       "priorRangePct": 9.06,
       "wickRatio": 0.89,
       "rr": 0.31,
@@ -5197,7 +5197,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 41.27,
+      "readinessScore": 41.9,
       "trafficLight": "AMBER"
     },
     {
@@ -5218,7 +5218,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 17.39,
-      "rsVsNifty": -1.69,
+      "rsVsNifty": -0.98,
       "priorRangePct": 8.66,
       "wickRatio": 0.75,
       "rr": 0.53,
@@ -5233,7 +5233,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 41.02,
+      "readinessScore": 41.64,
       "trafficLight": "AMBER"
     },
     {
@@ -5254,7 +5254,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 31.27,
-      "rsVsNifty": -0.91,
+      "rsVsNifty": -0.2,
       "priorRangePct": 9.79,
       "wickRatio": 0.6,
       "rr": 0.4,
@@ -5269,7 +5269,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 40.2,
+      "readinessScore": 40.83,
       "trafficLight": "AMBER"
     },
     {
@@ -5290,7 +5290,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 17.22,
-      "rsVsNifty": -3.06,
+      "rsVsNifty": -2.34,
       "priorRangePct": 10.54,
       "wickRatio": 0.69,
       "rr": 0.86,
@@ -5305,7 +5305,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 39.22,
+      "readinessScore": 39.85,
       "trafficLight": "AMBER"
     },
     {
@@ -5326,7 +5326,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 12.28,
-      "rsVsNifty": -0.18,
+      "rsVsNifty": 0.54,
       "priorRangePct": 8.67,
       "wickRatio": 0.4,
       "rr": 0.55,
@@ -5341,7 +5341,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 38.84,
+      "readinessScore": 39.47,
       "trafficLight": "AMBER"
     },
     {
@@ -5362,7 +5362,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 16.95,
-      "rsVsNifty": -1.48,
+      "rsVsNifty": -0.76,
       "priorRangePct": 9.05,
       "wickRatio": 0.46,
       "rr": 0.55,
@@ -5377,7 +5377,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 38.3,
+      "readinessScore": 38.94,
       "trafficLight": "AMBER"
     },
     {
@@ -5398,7 +5398,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 25.48,
-      "rsVsNifty": -2.9,
+      "rsVsNifty": -2.18,
       "priorRangePct": 8.6,
       "wickRatio": 0.54,
       "rr": 0.82,
@@ -5413,8 +5413,8 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 37.86,
-      "trafficLight": "RED"
+      "readinessScore": 38.49,
+      "trafficLight": "AMBER"
     },
     {
       "symbol": "IEX",
@@ -5434,7 +5434,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 14.23,
-      "rsVsNifty": -3.02,
+      "rsVsNifty": -2.31,
       "priorRangePct": 10.11,
       "wickRatio": 0.46,
       "rr": 0.76,
@@ -5449,7 +5449,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 36.96,
+      "readinessScore": 37.58,
       "trafficLight": "RED"
     },
     {
@@ -5470,7 +5470,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 20.04,
-      "rsVsNifty": -2.95,
+      "rsVsNifty": -2.23,
       "priorRangePct": 9.09,
       "wickRatio": 0.43,
       "rr": 0.41,
@@ -5485,7 +5485,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 36.72,
+      "readinessScore": 37.35,
       "trafficLight": "RED"
     },
     {
@@ -5506,7 +5506,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 17.67,
-      "rsVsNifty": -2.15,
+      "rsVsNifty": -1.43,
       "priorRangePct": 13.94,
       "wickRatio": 0.35,
       "rr": 0.63,
@@ -5521,7 +5521,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 36.62,
+      "readinessScore": 37.25,
       "trafficLight": "RED"
     },
     {
@@ -5542,7 +5542,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 16.18,
-      "rsVsNifty": 3.18,
+      "rsVsNifty": 3.89,
       "priorRangePct": 5.53,
       "wickRatio": 0.83,
       "rr": 0.43,
@@ -5557,7 +5557,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 36.08,
+      "readinessScore": 36.7,
       "trafficLight": "RED"
     },
     {
@@ -5578,7 +5578,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 19.84,
-      "rsVsNifty": -4.03,
+      "rsVsNifty": -3.31,
       "priorRangePct": 11.58,
       "wickRatio": 0.45,
       "rr": 0.48,
@@ -5619,7 +5619,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 35.97,
+      "readinessScore": 36.6,
       "trafficLight": "RED"
     },
     {
@@ -5640,7 +5640,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 13.74,
-      "rsVsNifty": -0.39,
+      "rsVsNifty": 0.33,
       "priorRangePct": 7.38,
       "wickRatio": 0.09,
       "rr": 0.43,
@@ -5655,7 +5655,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 35.56,
+      "readinessScore": 36.19,
       "trafficLight": "RED"
     },
     {
@@ -5676,7 +5676,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 26.27,
-      "rsVsNifty": -4.26,
+      "rsVsNifty": -3.54,
       "priorRangePct": 13.8,
       "wickRatio": 0.41,
       "rr": 0.94,
@@ -5691,7 +5691,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 35.37,
+      "readinessScore": 36,
       "trafficLight": "RED"
     },
     {
@@ -5712,7 +5712,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 20.49,
-      "rsVsNifty": -6.43,
+      "rsVsNifty": -5.71,
       "priorRangePct": 15.51,
       "wickRatio": 0.59,
       "rr": 0.74,
@@ -5753,7 +5753,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 35.27,
+      "readinessScore": 35.9,
       "trafficLight": "RED"
     },
     {
@@ -5774,7 +5774,7 @@
       "rsiDiv": true,
       "histRising": false,
       "adx": 31.34,
-      "rsVsNifty": -6.95,
+      "rsVsNifty": -6.23,
       "priorRangePct": 14.48,
       "wickRatio": 0.37,
       "rr": 0.82,
@@ -5789,7 +5789,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 34.62,
+      "readinessScore": 35.25,
       "trafficLight": "RED"
     },
     {
@@ -5810,7 +5810,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 18.56,
-      "rsVsNifty": -2.31,
+      "rsVsNifty": -1.59,
       "priorRangePct": 11.81,
       "wickRatio": 0.16,
       "rr": 0.75,
@@ -5825,7 +5825,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 34.58,
+      "readinessScore": 35.21,
       "trafficLight": "RED"
     },
     {
@@ -5846,7 +5846,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 20.78,
-      "rsVsNifty": -0.72,
+      "rsVsNifty": -0.01,
       "priorRangePct": 11.02,
       "wickRatio": 0.19,
       "rr": 0.85,
@@ -5860,7 +5860,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 34.27,
+      "readinessScore": 34.89,
       "trafficLight": "RED"
     },
     {
@@ -5881,7 +5881,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 23.3,
-      "rsVsNifty": -3.71,
+      "rsVsNifty": -3,
       "priorRangePct": 10.42,
       "wickRatio": 0.24,
       "rr": 0.9,
@@ -5922,7 +5922,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 34.15,
+      "readinessScore": 34.77,
       "trafficLight": "RED"
     },
     {
@@ -5943,7 +5943,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 11.14,
-      "rsVsNifty": -0.9,
+      "rsVsNifty": -0.18,
       "priorRangePct": 8,
       "wickRatio": 0.19,
       "rr": 0.68,
@@ -5957,7 +5957,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 34.11,
+      "readinessScore": 34.74,
       "trafficLight": "RED"
     },
     {
@@ -5978,7 +5978,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 21.99,
-      "rsVsNifty": -3.1,
+      "rsVsNifty": -2.39,
       "priorRangePct": 12.5,
       "wickRatio": 0.16,
       "rr": 0.9,
@@ -5993,7 +5993,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 33.89,
+      "readinessScore": 34.51,
       "trafficLight": "RED"
     },
     {
@@ -6014,7 +6014,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 30.45,
-      "rsVsNifty": -6.34,
+      "rsVsNifty": -5.63,
       "priorRangePct": 13.41,
       "wickRatio": 0.44,
       "rr": 0.69,
@@ -6029,7 +6029,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 33.85,
+      "readinessScore": 34.47,
       "trafficLight": "RED"
     },
     {
@@ -6050,7 +6050,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 33.34,
-      "rsVsNifty": -2.4,
+      "rsVsNifty": -1.68,
       "priorRangePct": 13.05,
       "wickRatio": 0.25,
       "rr": 0.74,
@@ -6064,7 +6064,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 33.4,
+      "readinessScore": 34.03,
       "trafficLight": "RED"
     },
     {
@@ -6085,7 +6085,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 15.65,
-      "rsVsNifty": -0.57,
+      "rsVsNifty": 0.14,
       "priorRangePct": 11.25,
       "wickRatio": 0.87,
       "rr": 0.5,
@@ -6100,7 +6100,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 33.2,
+      "readinessScore": 33.82,
       "trafficLight": "RED"
     },
     {
@@ -6121,7 +6121,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 19.81,
-      "rsVsNifty": -3.14,
+      "rsVsNifty": -2.42,
       "priorRangePct": 13.03,
       "wickRatio": 0.07,
       "rr": 0.66,
@@ -6162,43 +6162,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 32.95,
-      "trafficLight": "RED"
-    },
-    {
-      "symbol": "SBICARD",
-      "companyName": "SBI Cards and Payment Services Ltd.",
-      "industry": "Financial Services",
-      "latestClose": 519,
-      "s3": 503.24,
-      "s4": 484.49,
-      "pivot": 541.13,
-      "r3": 540.76,
-      "r4": 559.51,
-      "distFromS3Pct": 3.13,
-      "zone": "Above S3 (Watch)",
-      "above200": false,
-      "sma200Rising": false,
-      "rsi": 30.95,
-      "rsiDiv": false,
-      "histRising": true,
-      "adx": 26.08,
-      "rsVsNifty": -8.71,
-      "priorRangePct": 13.07,
-      "wickRatio": 0.47,
-      "rr": 0.63,
-      "annualZone": "Ann S3–P Zone",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "BELOW_FALLING_200DMA",
-        "LOW_RR"
-      ],
-      "readinessScore": 32.7,
+      "readinessScore": 33.58,
       "trafficLight": "RED"
     },
     {
@@ -6219,7 +6183,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 15.84,
-      "rsVsNifty": 4.03,
+      "rsVsNifty": 4.75,
       "priorRangePct": 15.69,
       "wickRatio": 0.41,
       "rr": 0.87,
@@ -6234,7 +6198,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 32.63,
+      "readinessScore": 33.26,
       "trafficLight": "RED"
     },
     {
@@ -6255,7 +6219,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 15.08,
-      "rsVsNifty": -2.8,
+      "rsVsNifty": -2.08,
       "priorRangePct": 10.92,
       "wickRatio": 0.19,
       "rr": 0.63,
@@ -6269,7 +6233,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 32.45,
+      "readinessScore": 33.08,
       "trafficLight": "RED"
     },
     {
@@ -6290,7 +6254,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 24.35,
-      "rsVsNifty": -4.47,
+      "rsVsNifty": -3.75,
       "priorRangePct": 10.11,
       "wickRatio": 0.13,
       "rr": 0.75,
@@ -6305,7 +6269,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 32.39,
+      "readinessScore": 33.02,
       "trafficLight": "RED"
     },
     {
@@ -6326,7 +6290,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 21.37,
-      "rsVsNifty": -6.08,
+      "rsVsNifty": -5.36,
       "priorRangePct": 13.8,
       "wickRatio": 0.27,
       "rr": 0.62,
@@ -6341,7 +6305,43 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 32.38,
+      "readinessScore": 33.01,
+      "trafficLight": "RED"
+    },
+    {
+      "symbol": "SBICARD",
+      "companyName": "SBI Cards and Payment Services Ltd.",
+      "industry": "Financial Services",
+      "latestClose": 519,
+      "s3": 503.24,
+      "s4": 484.49,
+      "pivot": 541.13,
+      "r3": 540.76,
+      "r4": 559.51,
+      "distFromS3Pct": 3.13,
+      "zone": "Above S3 (Watch)",
+      "above200": false,
+      "sma200Rising": false,
+      "rsi": 30.95,
+      "rsiDiv": false,
+      "histRising": true,
+      "adx": 26.08,
+      "rsVsNifty": -7.99,
+      "priorRangePct": 13.07,
+      "wickRatio": 0.47,
+      "rr": 0.63,
+      "annualZone": "Ann S3–P Zone",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "BELOW_FALLING_200DMA",
+        "LOW_RR"
+      ],
+      "readinessScore": 32.71,
       "trafficLight": "RED"
     },
     {
@@ -6362,7 +6362,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 21.57,
-      "rsVsNifty": 7.71,
+      "rsVsNifty": 8.43,
       "priorRangePct": 12.36,
       "wickRatio": 0.06,
       "rr": 0.9,
@@ -6377,7 +6377,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 32.35,
+      "readinessScore": 32.6,
       "trafficLight": "RED"
     },
     {
@@ -6398,7 +6398,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 12.67,
-      "rsVsNifty": -5.66,
+      "rsVsNifty": -4.94,
       "priorRangePct": 10.53,
       "wickRatio": 0.39,
       "rr": 0.87,
@@ -6438,7 +6438,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 31.95,
+      "readinessScore": 32.58,
       "trafficLight": "RED"
     },
     {
@@ -6459,7 +6459,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 18.03,
-      "rsVsNifty": -5.64,
+      "rsVsNifty": -4.93,
       "priorRangePct": 18.17,
       "wickRatio": 0.17,
       "rr": 0.84,
@@ -6474,7 +6474,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 31.77,
+      "readinessScore": 32.39,
       "trafficLight": "RED"
     },
     {
@@ -6495,7 +6495,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 29.89,
-      "rsVsNifty": 4.33,
+      "rsVsNifty": 5.05,
       "priorRangePct": 7.23,
       "wickRatio": 0.25,
       "rr": 0.74,
@@ -6510,7 +6510,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 31.29,
+      "readinessScore": 31.92,
       "trafficLight": "RED"
     },
     {
@@ -6531,7 +6531,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 27.9,
-      "rsVsNifty": -7.9,
+      "rsVsNifty": -7.19,
       "priorRangePct": 14.71,
       "wickRatio": 0.29,
       "rr": 0.78,
@@ -6546,7 +6546,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 30.99,
+      "readinessScore": 31.61,
       "trafficLight": "RED"
     },
     {
@@ -6567,7 +6567,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 28.32,
-      "rsVsNifty": 1.99,
+      "rsVsNifty": 2.71,
       "priorRangePct": 7.89,
       "wickRatio": 0.42,
       "rr": 0.95,
@@ -6582,7 +6582,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 30.94,
+      "readinessScore": 31.57,
       "trafficLight": "RED"
     },
     {
@@ -6603,7 +6603,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 27.78,
-      "rsVsNifty": 0.35,
+      "rsVsNifty": 1.06,
       "priorRangePct": 9.7,
       "wickRatio": 0.55,
       "rr": 0.54,
@@ -6618,7 +6618,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 30.81,
+      "readinessScore": 31.43,
       "trafficLight": "RED"
     },
     {
@@ -6639,7 +6639,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 20.97,
-      "rsVsNifty": -2.86,
+      "rsVsNifty": -2.15,
       "priorRangePct": 14.83,
       "wickRatio": 0,
       "rr": 1.17,
@@ -6653,7 +6653,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 30.5,
+      "readinessScore": 31.12,
       "trafficLight": "RED"
     },
     {
@@ -6674,7 +6674,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 18.06,
-      "rsVsNifty": -2.36,
+      "rsVsNifty": -1.64,
       "priorRangePct": 8.56,
       "wickRatio": 0.75,
       "rr": 0.45,
@@ -6689,7 +6689,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 30.44,
+      "readinessScore": 31.07,
       "trafficLight": "RED"
     },
     {
@@ -6710,7 +6710,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 22.41,
-      "rsVsNifty": -8.05,
+      "rsVsNifty": -7.33,
       "priorRangePct": 14.48,
       "wickRatio": 0.23,
       "rr": 0.92,
@@ -6725,7 +6725,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 30.3,
+      "readinessScore": 30.89,
       "trafficLight": "RED"
     },
     {
@@ -6746,7 +6746,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 12.32,
-      "rsVsNifty": -0.97,
+      "rsVsNifty": -0.26,
       "priorRangePct": 11.15,
       "wickRatio": 0.58,
       "rr": 0.6,
@@ -6761,7 +6761,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 29.95,
+      "readinessScore": 30.57,
       "trafficLight": "RED"
     },
     {
@@ -6782,7 +6782,7 @@
       "rsiDiv": false,
       "histRising": true,
       "adx": 27.19,
-      "rsVsNifty": -7.86,
+      "rsVsNifty": -7.14,
       "priorRangePct": 14.38,
       "wickRatio": 0.17,
       "rr": 0.78,
@@ -6797,7 +6797,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 29.82,
+      "readinessScore": 30.45,
       "trafficLight": "RED"
     },
     {
@@ -6818,7 +6818,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 21.93,
-      "rsVsNifty": 1.09,
+      "rsVsNifty": 1.81,
       "priorRangePct": 9.06,
       "wickRatio": 0.27,
       "rr": 0.87,
@@ -6859,7 +6859,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 28.65,
+      "readinessScore": 29.28,
       "trafficLight": "RED"
     },
     {
@@ -6880,7 +6880,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 18.27,
-      "rsVsNifty": -6.79,
+      "rsVsNifty": -6.07,
       "priorRangePct": 13.07,
       "wickRatio": 0.1,
       "rr": 0.93,
@@ -6894,7 +6894,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 28.06,
+      "readinessScore": 28.69,
       "trafficLight": "RED"
     },
     {
@@ -6915,7 +6915,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 19.92,
-      "rsVsNifty": 2.35,
+      "rsVsNifty": 3.07,
       "priorRangePct": 11.76,
       "wickRatio": 0.1,
       "rr": 1.18,
@@ -6930,7 +6930,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 28.06,
+      "readinessScore": 28.69,
       "trafficLight": "RED"
     },
     {
@@ -6951,7 +6951,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 12.28,
-      "rsVsNifty": -0.57,
+      "rsVsNifty": 0.15,
       "priorRangePct": 7.85,
       "wickRatio": 0.33,
       "rr": 0.69,
@@ -6966,42 +6966,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 27.8,
-      "trafficLight": "RED"
-    },
-    {
-      "symbol": "KAJARIACER",
-      "companyName": "Kajaria Ceramics Ltd.",
-      "industry": "Consumer Durables",
-      "latestClose": 1074.7,
-      "s3": 1038.66,
-      "s4": 985.42,
-      "pivot": 1136.57,
-      "r3": 1145.14,
-      "r4": 1198.38,
-      "distFromS3Pct": 3.47,
-      "zone": "Above S3 (Watch)",
-      "above200": false,
-      "sma200Rising": true,
-      "rsi": 27.81,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 30.32,
-      "rsVsNifty": -11.63,
-      "priorRangePct": 17.73,
-      "wickRatio": 0.15,
-      "rr": 0.79,
-      "annualZone": "Ann S3–P Zone",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "LOW_RR"
-      ],
-      "readinessScore": 27.5,
+      "readinessScore": 28.43,
       "trafficLight": "RED"
     },
     {
@@ -7022,7 +6987,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 8.74,
-      "rsVsNifty": 0.8,
+      "rsVsNifty": 1.51,
       "priorRangePct": 7.14,
       "wickRatio": 0.16,
       "rr": 2.23,
@@ -7062,7 +7027,7 @@
       "traps": [
         "BELOW_FALLING_200DMA"
       ],
-      "readinessScore": 27.3,
+      "readinessScore": 27.92,
       "trafficLight": "RED"
     },
     {
@@ -7083,7 +7048,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 13.83,
-      "rsVsNifty": -1.99,
+      "rsVsNifty": -1.28,
       "priorRangePct": 10.75,
       "wickRatio": 0.39,
       "rr": 0.61,
@@ -7098,7 +7063,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 27.16,
+      "readinessScore": 27.78,
       "trafficLight": "RED"
     },
     {
@@ -7119,7 +7084,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 17.14,
-      "rsVsNifty": -1.93,
+      "rsVsNifty": -1.22,
       "priorRangePct": 5.82,
       "wickRatio": 0.37,
       "rr": 0.7,
@@ -7134,7 +7099,42 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 27.01,
+      "readinessScore": 27.63,
+      "trafficLight": "RED"
+    },
+    {
+      "symbol": "KAJARIACER",
+      "companyName": "Kajaria Ceramics Ltd.",
+      "industry": "Consumer Durables",
+      "latestClose": 1074.7,
+      "s3": 1038.66,
+      "s4": 985.42,
+      "pivot": 1136.57,
+      "r3": 1145.14,
+      "r4": 1198.38,
+      "distFromS3Pct": 3.47,
+      "zone": "Above S3 (Watch)",
+      "above200": false,
+      "sma200Rising": true,
+      "rsi": 27.81,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 30.32,
+      "rsVsNifty": -10.92,
+      "priorRangePct": 17.73,
+      "wickRatio": 0.15,
+      "rr": 0.79,
+      "annualZone": "Ann S3–P Zone",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "LOW_RR"
+      ],
+      "readinessScore": 27.5,
       "trafficLight": "RED"
     },
     {
@@ -7155,7 +7155,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 35.66,
-      "rsVsNifty": 0,
+      "rsVsNifty": 0.72,
       "priorRangePct": 7.83,
       "wickRatio": 0.16,
       "rr": 2.05,
@@ -7169,7 +7169,7 @@
       "traps": [
         "BELOW_FALLING_200DMA"
       ],
-      "readinessScore": 26.6,
+      "readinessScore": 27.23,
       "trafficLight": "RED"
     },
     {
@@ -7190,7 +7190,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 32.11,
-      "rsVsNifty": -4.83,
+      "rsVsNifty": -4.12,
       "priorRangePct": 11.07,
       "wickRatio": 0.55,
       "rr": 0.7,
@@ -7205,7 +7205,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 26.27,
+      "readinessScore": 26.89,
       "trafficLight": "RED"
     },
     {
@@ -7226,7 +7226,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 21.42,
-      "rsVsNifty": -5.49,
+      "rsVsNifty": -4.77,
       "priorRangePct": 12.37,
       "wickRatio": 0.6,
       "rr": 0.63,
@@ -7267,7 +7267,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 26.2,
+      "readinessScore": 26.83,
       "trafficLight": "RED"
     },
     {
@@ -7288,7 +7288,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 14.53,
-      "rsVsNifty": -3.27,
+      "rsVsNifty": -2.55,
       "priorRangePct": 15.93,
       "wickRatio": 0.38,
       "rr": 1.23,
@@ -7302,7 +7302,7 @@
       "traps": [
         "BELOW_FALLING_200DMA"
       ],
-      "readinessScore": 25.94,
+      "readinessScore": 26.57,
       "trafficLight": "RED"
     },
     {
@@ -7323,7 +7323,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 32.5,
-      "rsVsNifty": -2.3,
+      "rsVsNifty": -1.59,
       "priorRangePct": 9.11,
       "wickRatio": 0.22,
       "rr": 0.88,
@@ -7338,7 +7338,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 25.19,
+      "readinessScore": 25.81,
       "trafficLight": "RED"
     },
     {
@@ -7359,7 +7359,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 35.95,
-      "rsVsNifty": -5.82,
+      "rsVsNifty": -5.1,
       "priorRangePct": 11.74,
       "wickRatio": 0.5,
       "rr": 0.74,
@@ -7374,7 +7374,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 24.91,
+      "readinessScore": 25.54,
       "trafficLight": "RED"
     },
     {
@@ -7395,7 +7395,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 26.58,
-      "rsVsNifty": -1.83,
+      "rsVsNifty": -1.12,
       "priorRangePct": 12.08,
       "wickRatio": 0.08,
       "rr": 0.99,
@@ -7410,7 +7410,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 24.2,
+      "readinessScore": 24.82,
       "trafficLight": "RED"
     },
     {
@@ -7431,7 +7431,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 12.18,
-      "rsVsNifty": -6.64,
+      "rsVsNifty": -5.93,
       "priorRangePct": 11.95,
       "wickRatio": 0.5,
       "rr": 0.68,
@@ -7446,7 +7446,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 24.19,
+      "readinessScore": 24.81,
       "trafficLight": "RED"
     },
     {
@@ -7467,7 +7467,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 36.82,
-      "rsVsNifty": -4.98,
+      "rsVsNifty": -4.27,
       "priorRangePct": 11.39,
       "wickRatio": 0.35,
       "rr": 0.88,
@@ -7482,7 +7482,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 24.14,
+      "readinessScore": 24.76,
       "trafficLight": "RED"
     },
     {
@@ -7503,7 +7503,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 29.26,
-      "rsVsNifty": -3.52,
+      "rsVsNifty": -2.81,
       "priorRangePct": 8.85,
       "wickRatio": 0.14,
       "rr": 1.58,
@@ -7517,7 +7517,174 @@
       "traps": [
         "BELOW_FALLING_200DMA"
       ],
-      "readinessScore": 23.32,
+      "readinessScore": 23.94,
+      "trafficLight": "RED"
+    },
+    {
+      "symbol": "OIL",
+      "companyName": "Oil India Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "latestClose": 417.6,
+      "s3": 418.34,
+      "s4": 408.79,
+      "pivot": 429.05,
+      "r3": 437.46,
+      "r4": 447.01,
+      "distFromS3Pct": -0.18,
+      "zone": "Just Below S3",
+      "above200": false,
+      "sma200Rising": false,
+      "rsi": 41.82,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 22.42,
+      "rsVsNifty": -2.16,
+      "priorRangePct": 8.12,
+      "wickRatio": 0,
+      "rr": 2.25,
+      "annualZone": "Ann S3–P Zone",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": 1,
+      "sectorQuartile": "top",
+      "traps": [
+        "BELOW_FALLING_200DMA"
+      ],
+      "readinessScore": 23.11,
+      "trafficLight": "RED"
+    },
+    {
+      "symbol": "VBL",
+      "companyName": "Varun Beverages Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "latestClose": 404,
+      "s3": 404.1,
+      "s4": 393.19,
+      "pivot": 423.38,
+      "r3": 425.9,
+      "r4": 436.81,
+      "distFromS3Pct": -0.02,
+      "zone": "Just Below S3",
+      "above200": false,
+      "sma200Rising": false,
+      "rsi": 39.18,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 12.69,
+      "rsVsNifty": -2.81,
+      "priorRangePct": 9.55,
+      "wickRatio": 0.05,
+      "rr": 2.03,
+      "annualZone": "Ann S3–P Zone",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": 59.32,
+      "enrichment": {
+        "source": "Tapetide (cached)",
+        "updatedAt": "2026-12-18",
+        "deliveryPct": 59.32,
+        "triggerDeliveryPct": 65.75,
+        "deliveryByDate": {
+          "2026-12-01": 58.35,
+          "2026-12-02": 66.08,
+          "2026-12-03": 65.75,
+          "2026-12-04": 49.79,
+          "2026-12-07": 46.33,
+          "2026-12-08": 52.7,
+          "2026-12-09": 42.47,
+          "2026-12-10": 55.07,
+          "2026-12-11": 47.47,
+          "2026-12-14": 51.98,
+          "2026-12-15": 47.67,
+          "2026-12-16": 51.1,
+          "2026-12-17": 35.34,
+          "2026-12-18": 59.32
+        },
+        "tapetideScore": null,
+        "earningsStatus": null,
+        "promoterPledgePct": null,
+        "newsSummary": null,
+        "verdict": null
+      },
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "BELOW_FALLING_200DMA"
+      ],
+      "readinessScore": 23.04,
+      "trafficLight": "RED"
+    },
+    {
+      "symbol": "BALKRISIND",
+      "companyName": "Balkrishna Industries Ltd.",
+      "industry": "Automobile and Auto Components",
+      "latestClose": 2193.6,
+      "s3": 2148.95,
+      "s4": 2073.91,
+      "pivot": 2289.3,
+      "r3": 2299.05,
+      "r4": 2374.09,
+      "distFromS3Pct": 2.08,
+      "zone": "Above S3 (Watch)",
+      "above200": false,
+      "sma200Rising": false,
+      "rsi": 35.96,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 24.72,
+      "rsVsNifty": -3.51,
+      "priorRangePct": 12.27,
+      "wickRatio": 0.1,
+      "rr": 0.88,
+      "annualZone": "Ann S3–P Zone",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "BELOW_FALLING_200DMA",
+        "LOW_RR"
+      ],
+      "readinessScore": 22.93,
+      "trafficLight": "RED"
+    },
+    {
+      "symbol": "UTIAMC",
+      "companyName": "UTI Asset Management Company Ltd.",
+      "industry": "Financial Services",
+      "latestClose": 796.6,
+      "s3": 791.42,
+      "s4": 773.89,
+      "pivot": 820.27,
+      "r3": 826.48,
+      "r4": 844.01,
+      "distFromS3Pct": 0.65,
+      "zone": "Above S3 (Watch)",
+      "above200": false,
+      "sma200Rising": false,
+      "rsi": 34.49,
+      "rsiDiv": false,
+      "histRising": false,
+      "adx": 25.35,
+      "rsVsNifty": -3.17,
+      "priorRangePct": 7.88,
+      "wickRatio": 0.07,
+      "rr": 1.32,
+      "annualZone": "Ann S3–P Zone",
+      "hasGoldenConfluence": true,
+      "isPriorWinner": false,
+      "deliveryPct": null,
+      "enrichment": null,
+      "sectorRank": null,
+      "sectorQuartile": "mid",
+      "traps": [
+        "BELOW_FALLING_200DMA"
+      ],
+      "readinessScore": 22.93,
       "trafficLight": "RED"
     },
     {
@@ -7538,7 +7705,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 39.66,
-      "rsVsNifty": -9.44,
+      "rsVsNifty": -8.73,
       "priorRangePct": 16.24,
       "wickRatio": 0.45,
       "rr": 0.77,
@@ -7583,173 +7750,6 @@
       "trafficLight": "RED"
     },
     {
-      "symbol": "OIL",
-      "companyName": "Oil India Ltd.",
-      "industry": "Oil Gas & Consumable Fuels",
-      "latestClose": 417.6,
-      "s3": 418.34,
-      "s4": 408.79,
-      "pivot": 429.05,
-      "r3": 437.46,
-      "r4": 447.01,
-      "distFromS3Pct": -0.18,
-      "zone": "Just Below S3",
-      "above200": false,
-      "sma200Rising": false,
-      "rsi": 41.82,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 22.42,
-      "rsVsNifty": -2.88,
-      "priorRangePct": 8.12,
-      "wickRatio": 0,
-      "rr": 2.25,
-      "annualZone": "Ann S3–P Zone",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": 1,
-      "sectorQuartile": "top",
-      "traps": [
-        "BELOW_FALLING_200DMA"
-      ],
-      "readinessScore": 22.48,
-      "trafficLight": "RED"
-    },
-    {
-      "symbol": "VBL",
-      "companyName": "Varun Beverages Ltd.",
-      "industry": "Fast Moving Consumer Goods",
-      "latestClose": 404,
-      "s3": 404.1,
-      "s4": 393.19,
-      "pivot": 423.38,
-      "r3": 425.9,
-      "r4": 436.81,
-      "distFromS3Pct": -0.02,
-      "zone": "Just Below S3",
-      "above200": false,
-      "sma200Rising": false,
-      "rsi": 39.18,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 12.69,
-      "rsVsNifty": -3.53,
-      "priorRangePct": 9.55,
-      "wickRatio": 0.05,
-      "rr": 2.03,
-      "annualZone": "Ann S3–P Zone",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": 59.32,
-      "enrichment": {
-        "source": "Tapetide (cached)",
-        "updatedAt": "2026-12-18",
-        "deliveryPct": 59.32,
-        "triggerDeliveryPct": 65.75,
-        "deliveryByDate": {
-          "2026-12-01": 58.35,
-          "2026-12-02": 66.08,
-          "2026-12-03": 65.75,
-          "2026-12-04": 49.79,
-          "2026-12-07": 46.33,
-          "2026-12-08": 52.7,
-          "2026-12-09": 42.47,
-          "2026-12-10": 55.07,
-          "2026-12-11": 47.47,
-          "2026-12-14": 51.98,
-          "2026-12-15": 47.67,
-          "2026-12-16": 51.1,
-          "2026-12-17": 35.34,
-          "2026-12-18": 59.32
-        },
-        "tapetideScore": null,
-        "earningsStatus": null,
-        "promoterPledgePct": null,
-        "newsSummary": null,
-        "verdict": null
-      },
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "BELOW_FALLING_200DMA"
-      ],
-      "readinessScore": 22.41,
-      "trafficLight": "RED"
-    },
-    {
-      "symbol": "BALKRISIND",
-      "companyName": "Balkrishna Industries Ltd.",
-      "industry": "Automobile and Auto Components",
-      "latestClose": 2193.6,
-      "s3": 2148.95,
-      "s4": 2073.91,
-      "pivot": 2289.3,
-      "r3": 2299.05,
-      "r4": 2374.09,
-      "distFromS3Pct": 2.08,
-      "zone": "Above S3 (Watch)",
-      "above200": false,
-      "sma200Rising": false,
-      "rsi": 35.96,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 24.72,
-      "rsVsNifty": -4.23,
-      "priorRangePct": 12.27,
-      "wickRatio": 0.1,
-      "rr": 0.88,
-      "annualZone": "Ann S3–P Zone",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "BELOW_FALLING_200DMA",
-        "LOW_RR"
-      ],
-      "readinessScore": 22.3,
-      "trafficLight": "RED"
-    },
-    {
-      "symbol": "UTIAMC",
-      "companyName": "UTI Asset Management Company Ltd.",
-      "industry": "Financial Services",
-      "latestClose": 796.6,
-      "s3": 791.42,
-      "s4": 773.89,
-      "pivot": 820.27,
-      "r3": 826.48,
-      "r4": 844.01,
-      "distFromS3Pct": 0.65,
-      "zone": "Above S3 (Watch)",
-      "above200": false,
-      "sma200Rising": false,
-      "rsi": 34.49,
-      "rsiDiv": false,
-      "histRising": false,
-      "adx": 25.35,
-      "rsVsNifty": -3.89,
-      "priorRangePct": 7.88,
-      "wickRatio": 0.07,
-      "rr": 1.32,
-      "annualZone": "Ann S3–P Zone",
-      "hasGoldenConfluence": true,
-      "isPriorWinner": false,
-      "deliveryPct": null,
-      "enrichment": null,
-      "sectorRank": null,
-      "sectorQuartile": "mid",
-      "traps": [
-        "BELOW_FALLING_200DMA"
-      ],
-      "readinessScore": 22.3,
-      "trafficLight": "RED"
-    },
-    {
       "symbol": "BATAINDIA",
       "companyName": "Bata India Ltd.",
       "industry": "Consumer Durables",
@@ -7767,7 +7767,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 40.85,
-      "rsVsNifty": -8.43,
+      "rsVsNifty": -7.71,
       "priorRangePct": 13.73,
       "wickRatio": 0.4,
       "rr": 1.09,
@@ -7782,7 +7782,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 22,
+      "readinessScore": 22.25,
       "trafficLight": "RED"
     },
     {
@@ -7803,7 +7803,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 19.47,
-      "rsVsNifty": -7.52,
+      "rsVsNifty": -6.8,
       "priorRangePct": 13.89,
       "wickRatio": 0.32,
       "rr": 0.81,
@@ -7818,7 +7818,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 21.62,
+      "readinessScore": 22.25,
       "trafficLight": "RED"
     },
     {
@@ -7839,7 +7839,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 25.51,
-      "rsVsNifty": -6.87,
+      "rsVsNifty": -6.16,
       "priorRangePct": 11.3,
       "wickRatio": 0.23,
       "rr": 0.86,
@@ -7854,7 +7854,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 21.29,
+      "readinessScore": 21.91,
       "trafficLight": "RED"
     },
     {
@@ -7875,7 +7875,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 18.6,
-      "rsVsNifty": -7.4,
+      "rsVsNifty": -6.69,
       "priorRangePct": 12.34,
       "wickRatio": 0.15,
       "rr": 1.52,
@@ -7915,7 +7915,7 @@
       "traps": [
         "BELOW_FALLING_200DMA"
       ],
-      "readinessScore": 20.02,
+      "readinessScore": 20.65,
       "trafficLight": "RED"
     },
     {
@@ -7936,7 +7936,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 16.18,
-      "rsVsNifty": 2.97,
+      "rsVsNifty": 3.69,
       "priorRangePct": 9.5,
       "wickRatio": 0.24,
       "rr": 0.98,
@@ -7950,7 +7950,7 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 20,
+      "readinessScore": 20.63,
       "trafficLight": "RED"
     },
     {
@@ -7971,7 +7971,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 23.86,
-      "rsVsNifty": -11.81,
+      "rsVsNifty": -11.09,
       "priorRangePct": 17.41,
       "wickRatio": 0.15,
       "rr": 0.8,
@@ -8007,7 +8007,7 @@
       "rsiDiv": false,
       "histRising": false,
       "adx": 40.76,
-      "rsVsNifty": -8,
+      "rsVsNifty": -7.28,
       "priorRangePct": 12.72,
       "wickRatio": 0,
       "rr": 0.72,
@@ -8022,7 +8022,7 @@
         "BELOW_FALLING_200DMA",
         "LOW_RR"
       ],
-      "readinessScore": 18,
+      "readinessScore": 18.63,
       "trafficLight": "RED"
     }
   ],
@@ -8032,8 +8032,8 @@
     "crossCount": 0,
     "s4SpringBonusCount": 0,
     "confluenceCount": 8,
-    "greenCount": 2,
-    "trapCount": 5,
+    "greenCount": 1,
+    "trapCount": 6,
     "approachingCount": 200,
     "holdingS3": 8,
     "holdingPct": 100,
@@ -8059,8 +8059,8 @@
       "wickRatio": 0.48,
       "priorRangePct": 3.13,
       "triggerRelVol": 0.29,
-      "triggerDelPct": null,
-      "latestDelPct": null,
+      "triggerDelPct": 62.54,
+      "latestDelPct": 62.54,
       "prevMonth": {
         "h": 194.39,
         "l": 188.4,
@@ -8093,7 +8093,7 @@
         "macdSig": -0.34,
         "histRising": true,
         "adx": 13.21,
-        "rsVsNifty": 2.07
+        "rsVsNifty": 2.78
       },
       "annualZone": "Above Ann P",
       "annS3": 182.02,
@@ -8118,8 +8118,8 @@
           "h": 190.97,
           "l": 189.51,
           "c": 190.21,
-          "vol": 373341,
-          "delPct": null,
+          "vol": 373351,
+          "delPct": 62.54,
           "dailyChgPct": -0.51,
           "retPct": 0,
           "isTrigger": true,
@@ -8133,24 +8133,24 @@
       "traps": [
         "LOW_RR"
       ],
-      "readinessScore": 66.95,
+      "readinessScore": 67.54,
       "readinessBreakdown": {
-        "trendPts": 22.04,
+        "trendPts": 22.39,
         "rejPts": 10.92,
         "momPts": 14,
         "confPts": 10,
-        "convPts": 10
+        "convPts": 10.23
       },
-      "rankScore": 51.53,
+      "rankScore": 52.8,
       "scoreBreakdown": {
         "returnPts": 14,
         "peakPts": 0.53,
         "holdPts": 20,
-        "delPts": 10,
+        "delPts": 11.26,
         "sigPts": 7
       },
       "trafficLight": "AMBER",
-      "rank": 8,
+      "rank": 2,
       "readyRank": 1
     },
     {
@@ -8166,8 +8166,8 @@
       "wickRatio": 0.33,
       "priorRangePct": 10.23,
       "triggerRelVol": 2.03,
-      "triggerDelPct": null,
-      "latestDelPct": null,
+      "triggerDelPct": 44.88,
+      "latestDelPct": 44.88,
       "prevMonth": {
         "h": 1260,
         "l": 1131.7,
@@ -8200,11 +8200,11 @@
         "macdSig": -4.28,
         "histRising": true,
         "adx": 17.41,
-        "rsVsNifty": 5.35
+        "rsVsNifty": 6.07
       },
       "annualZone": "Ann S3–P Zone",
-      "annS3": 1064.09,
-      "annPivot": 1403.43,
+      "annS3": 1021.59,
+      "annPivot": 1389.27,
       "annStatus": null,
       "isPriorWinner": false,
       "hasGoldenConfluence": true,
@@ -8225,8 +8225,8 @@
           "h": 1268,
           "l": 1206,
           "c": 1226.3,
-          "vol": 412294,
-          "delPct": null,
+          "vol": 412359,
+          "delPct": 44.88,
           "dailyChgPct": -2.25,
           "retPct": 0,
           "isTrigger": true,
@@ -8240,24 +8240,24 @@
       "traps": [
         "BELOW_FALLING_200DMA"
       ],
-      "readinessScore": 62,
+      "readinessScore": 61.66,
       "readinessBreakdown": {
-        "trendPts": 6.67,
+        "trendPts": 7.04,
         "rejPts": 18.32,
         "momPts": 20,
         "confPts": 10,
-        "convPts": 7
+        "convPts": 6.31
       },
-      "rankScore": 55.53,
+      "rankScore": 51.5,
       "scoreBreakdown": {
         "returnPts": 14,
         "peakPts": 4.53,
         "holdPts": 20,
-        "delPts": 10,
+        "delPts": 5.96,
         "sigPts": 7
       },
       "trafficLight": "GREEN",
-      "rank": 3,
+      "rank": 5,
       "readyRank": 2
     },
     {
@@ -8273,8 +8273,8 @@
       "wickRatio": 0.39,
       "priorRangePct": 8.38,
       "triggerRelVol": 0.53,
-      "triggerDelPct": null,
-      "latestDelPct": null,
+      "triggerDelPct": 48.02,
+      "latestDelPct": 48.02,
       "prevMonth": {
         "h": 402.85,
         "l": 369.65,
@@ -8307,11 +8307,11 @@
         "macdSig": 4.36,
         "histRising": false,
         "adx": 21.78,
-        "rsVsNifty": 5.71
+        "rsVsNifty": 6.43
       },
       "annualZone": "Ann S3–P Zone",
-      "annS3": 343.13,
-      "annPivot": 406.88,
+      "annS3": 342.08,
+      "annPivot": 406.53,
       "annStatus": null,
       "isPriorWinner": false,
       "hasGoldenConfluence": true,
@@ -8332,8 +8332,8 @@
           "h": 391.7,
           "l": 384.05,
           "c": 387,
-          "vol": 1955525,
-          "delPct": null,
+          "vol": 1960457,
+          "delPct": 48.02,
           "dailyChgPct": -2.27,
           "retPct": 0,
           "isTrigger": true,
@@ -8345,24 +8345,24 @@
       "sectorAvgRet": 0,
       "sectorQuartile": "top",
       "traps": [],
-      "readinessScore": 57.41,
+      "readinessScore": 54.78,
       "readinessBreakdown": {
-        "trendPts": 18.86,
+        "trendPts": 19.21,
         "rejPts": 10.56,
         "momPts": 8,
         "confPts": 10,
-        "convPts": 10
+        "convPts": 7
       },
-      "rankScore": 52.61,
+      "rankScore": 49.52,
       "scoreBreakdown": {
         "returnPts": 14,
         "peakPts": 1.61,
         "holdPts": 20,
-        "delPts": 10,
+        "delPts": 6.91,
         "sigPts": 7
       },
-      "trafficLight": "GREEN",
-      "rank": 7,
+      "trafficLight": "AMBER",
+      "rank": 6,
       "readyRank": 3
     },
     {
@@ -8378,8 +8378,8 @@
       "wickRatio": 0.14,
       "priorRangePct": 11.4,
       "triggerRelVol": 0.38,
-      "triggerDelPct": null,
-      "latestDelPct": null,
+      "triggerDelPct": 56.76,
+      "latestDelPct": 56.76,
       "prevMonth": {
         "h": 1739.9,
         "l": 1550,
@@ -8412,11 +8412,11 @@
         "macdSig": 2.84,
         "histRising": false,
         "adx": 14.76,
-        "rsVsNifty": 4.74
+        "rsVsNifty": 5.46
       },
       "annualZone": "Ann S3–P Zone",
-      "annS3": 1431.5,
-      "annPivot": 1730.2,
+      "annS3": 1425.19,
+      "annPivot": 1728.1,
       "annStatus": null,
       "isPriorWinner": false,
       "hasGoldenConfluence": true,
@@ -8438,7 +8438,7 @@
           "l": 1611.5,
           "c": 1617.6,
           "vol": 29406,
-          "delPct": null,
+          "delPct": 56.76,
           "dailyChgPct": -2.93,
           "retPct": 0,
           "isTrigger": true,
@@ -8450,24 +8450,24 @@
       "sectorAvgRet": 0,
       "sectorQuartile": "mid",
       "traps": [],
-      "readinessScore": 45.93,
+      "readinessScore": 48.24,
       "readinessBreakdown": {
-        "trendPts": 11.37,
+        "trendPts": 11.73,
         "rejPts": 9.56,
         "momPts": 8,
         "confPts": 10,
-        "convPts": 7
+        "convPts": 8.95
       },
-      "rankScore": 54.09,
+      "rankScore": 53.62,
       "scoreBreakdown": {
         "returnPts": 14,
         "peakPts": 3.09,
         "holdPts": 20,
-        "delPts": 10,
+        "delPts": 9.53,
         "sigPts": 7
       },
       "trafficLight": "AMBER",
-      "rank": 5,
+      "rank": 1,
       "readyRank": 4
     },
     {
@@ -8483,8 +8483,8 @@
       "wickRatio": 0.12,
       "priorRangePct": 7.45,
       "triggerRelVol": 0.45,
-      "triggerDelPct": null,
-      "latestDelPct": null,
+      "triggerDelPct": 53.87,
+      "latestDelPct": 53.87,
       "prevMonth": {
         "h": 1128,
         "l": 1045.3,
@@ -8517,7 +8517,7 @@
         "macdSig": 6.1,
         "histRising": false,
         "adx": 15.05,
-        "rsVsNifty": 1.76
+        "rsVsNifty": 2.47
       },
       "annualZone": "Above Ann P",
       "annS3": 1012.8,
@@ -8543,7 +8543,7 @@
           "l": 1085,
           "c": 1087.6,
           "vol": 53967,
-          "delPct": null,
+          "delPct": 53.87,
           "dailyChgPct": -1.98,
           "retPct": 0,
           "isTrigger": true,
@@ -8557,133 +8557,25 @@
       "traps": [
         "BELOW_FALLING_200DMA"
       ],
-      "readinessScore": 42.36,
+      "readinessScore": 41.02,
       "readinessBreakdown": {
-        "trendPts": 4.88,
+        "trendPts": 5.24,
         "rejPts": 9.48,
         "momPts": 8,
         "confPts": 10,
-        "convPts": 10
+        "convPts": 8.3
       },
-      "rankScore": 53.45,
+      "rankScore": 52.11,
       "scoreBreakdown": {
         "returnPts": 14,
         "peakPts": 2.45,
         "holdPts": 20,
-        "delPts": 10,
+        "delPts": 8.66,
         "sigPts": 7
       },
       "trafficLight": "AMBER",
-      "rank": 6,
+      "rank": 3,
       "readyRank": 5
-    },
-    {
-      "symbol": "SWIGGY",
-      "companyName": "Swiggy Ltd.",
-      "industry": "Consumer Services",
-      "triggerType": "touch",
-      "triggerDate": "2027-01-01",
-      "triggerClose": 188.13,
-      "reclaimedAfterS4": false,
-      "abovePivotOnTrig": false,
-      "trigGreen": false,
-      "wickRatio": 0.17,
-      "priorRangePct": 26.66,
-      "triggerRelVol": 1,
-      "triggerDelPct": null,
-      "latestDelPct": null,
-      "prevMonth": {
-        "h": 222.85,
-        "l": 169,
-        "c": 202,
-        "range": 53.85
-      },
-      "levels": {
-        "s4": 172.38,
-        "s3": 187.19,
-        "pivot": 197.95,
-        "r3": 216.81,
-        "r4": 231.62
-      },
-      "planner": {
-        "entry50": 188.13,
-        "hardStop": 172.38,
-        "addOnAtPivot": 197.95,
-        "target1": 216.81,
-        "target2": 231.62,
-        "rrRatio": 1.82
-      },
-      "tech": {
-        "sma50": 192.23,
-        "sma200": 248.04,
-        "above200": false,
-        "sma200Rising": false,
-        "rsi": 41.68,
-        "rsiDiv": false,
-        "macd": 1.86,
-        "macdSig": 3.33,
-        "histRising": false,
-        "adx": 24.2,
-        "rsVsNifty": -1
-      },
-      "annualZone": "Ann S3–P Zone",
-      "annS3": 140.15,
-      "annPivot": 254.97,
-      "annStatus": null,
-      "isPriorWinner": false,
-      "hasGoldenConfluence": true,
-      "latestDate": "2027-01-01",
-      "latestClose": 188.13,
-      "currentRetPct": 0,
-      "peakRetPct": 7.88,
-      "maxDrawdownPct": -1.56,
-      "daysTracked": 1,
-      "daysHeld": 1,
-      "holdRatePct": 100,
-      "hitR3Date": null,
-      "status": "Holding S3",
-      "daily": {
-        "2027-01-01": {
-          "state": "trigger",
-          "o": 201.45,
-          "h": 202.95,
-          "l": 185.2,
-          "c": 188.13,
-          "vol": 65566886,
-          "delPct": null,
-          "dailyChgPct": -6.87,
-          "retPct": 0,
-          "isTrigger": true,
-          "hitR3": false
-        }
-      },
-      "enrichment": null,
-      "sectorRank": 2,
-      "sectorAvgRet": 0,
-      "sectorQuartile": "top",
-      "traps": [
-        "BELOW_FALLING_200DMA",
-        "WIDE_RANGE"
-      ],
-      "readinessScore": 38.18,
-      "readinessBreakdown": {
-        "trendPts": 3.5,
-        "rejPts": 9.68,
-        "momPts": 8,
-        "confPts": 10,
-        "convPts": 7
-      },
-      "rankScore": 61.51,
-      "scoreBreakdown": {
-        "returnPts": 14,
-        "peakPts": 10.51,
-        "holdPts": 20,
-        "delPts": 10,
-        "sigPts": 7
-      },
-      "trafficLight": "AMBER",
-      "rank": 1,
-      "readyRank": 6
     },
     {
       "symbol": "KPIL",
@@ -8698,8 +8590,8 @@
       "wickRatio": 0.17,
       "priorRangePct": 7.68,
       "triggerRelVol": 1.5,
-      "triggerDelPct": null,
-      "latestDelPct": null,
+      "triggerDelPct": 29.4,
+      "latestDelPct": 29.4,
       "prevMonth": {
         "h": 1351.3,
         "l": 1253.3,
@@ -8728,11 +8620,11 @@
         "sma200Rising": true,
         "rsi": 34.69,
         "rsiDiv": false,
-        "macd": -14.62,
+        "macd": -14.61,
         "macdSig": -10.23,
         "histRising": false,
         "adx": 12.12,
-        "rsVsNifty": -3.81
+        "rsVsNifty": -3.1
       },
       "annualZone": "Ann S3–P Zone",
       "annS3": 1143.1,
@@ -8757,8 +8649,8 @@
           "h": 1295,
           "l": 1242,
           "c": 1251.1,
-          "vol": 187854,
-          "delPct": null,
+          "vol": 187866,
+          "delPct": 29.4,
           "dailyChgPct": -1.94,
           "retPct": 0,
           "isTrigger": true,
@@ -8769,26 +8661,28 @@
       "sectorRank": 3,
       "sectorAvgRet": 0,
       "sectorQuartile": "mid",
-      "traps": [],
-      "readinessScore": 37.77,
+      "traps": [
+        "LOW_DELIVERY"
+      ],
+      "readinessScore": 34.13,
       "readinessBreakdown": {
-        "trendPts": 7.09,
+        "trendPts": 7.45,
         "rejPts": 9.68,
         "momPts": 4,
         "confPts": 10,
-        "convPts": 7
+        "convPts": 3
       },
-      "rankScore": 55.68,
+      "rankScore": 47,
       "scoreBreakdown": {
         "returnPts": 14,
         "peakPts": 4.68,
         "holdPts": 20,
-        "delPts": 10,
+        "delPts": 1.32,
         "sigPts": 7
       },
       "trafficLight": "RED",
-      "rank": 2,
-      "readyRank": 7
+      "rank": 8,
+      "readyRank": 6
     },
     {
       "symbol": "JUBLFOOD",
@@ -8803,8 +8697,8 @@
       "wickRatio": 0.27,
       "priorRangePct": 10.37,
       "triggerRelVol": 1.92,
-      "triggerDelPct": null,
-      "latestDelPct": null,
+      "triggerDelPct": 41.15,
+      "latestDelPct": 41.15,
       "prevMonth": {
         "h": 439.25,
         "l": 397.3,
@@ -8837,7 +8731,7 @@
         "macdSig": -3.82,
         "histRising": false,
         "adx": 14.17,
-        "rsVsNifty": -4.51
+        "rsVsNifty": -3.79
       },
       "annualZone": "Ann S3–P Zone",
       "annS3": 355.68,
@@ -8862,8 +8756,8 @@
           "h": 404.25,
           "l": 391.1,
           "c": 394.6,
-          "vol": 4163264,
-          "delPct": null,
+          "vol": 4163787,
+          "delPct": 41.15,
           "dailyChgPct": -2.46,
           "retPct": 0,
           "isTrigger": true,
@@ -8877,20 +8771,129 @@
       "traps": [
         "BELOW_FALLING_200DMA"
       ],
-      "readinessScore": 35.83,
+      "readinessScore": 31.66,
       "readinessBreakdown": {
-        "trendPts": 1.75,
+        "trendPts": 2.1,
         "rejPts": 10.08,
         "momPts": 4,
         "confPts": 10,
-        "convPts": 10
+        "convPts": 5.48
       },
-      "rankScore": 54.27,
+      "rankScore": 49.11,
       "scoreBreakdown": {
         "returnPts": 14,
         "peakPts": 3.27,
         "holdPts": 20,
-        "delPts": 10,
+        "delPts": 4.84,
+        "sigPts": 7
+      },
+      "trafficLight": "RED",
+      "rank": 7,
+      "readyRank": 7
+    },
+    {
+      "symbol": "SWIGGY",
+      "companyName": "Swiggy Ltd.",
+      "industry": "Consumer Services",
+      "triggerType": "touch",
+      "triggerDate": "2027-01-01",
+      "triggerClose": 188.13,
+      "reclaimedAfterS4": false,
+      "abovePivotOnTrig": false,
+      "trigGreen": false,
+      "wickRatio": 0.17,
+      "priorRangePct": 26.66,
+      "triggerRelVol": 1,
+      "triggerDelPct": 20.36,
+      "latestDelPct": 20.36,
+      "prevMonth": {
+        "h": 222.85,
+        "l": 169,
+        "c": 202,
+        "range": 53.85
+      },
+      "levels": {
+        "s4": 172.38,
+        "s3": 187.19,
+        "pivot": 197.95,
+        "r3": 216.81,
+        "r4": 231.62
+      },
+      "planner": {
+        "entry50": 188.13,
+        "hardStop": 172.38,
+        "addOnAtPivot": 197.95,
+        "target1": 216.81,
+        "target2": 231.62,
+        "rrRatio": 1.82
+      },
+      "tech": {
+        "sma50": 192.23,
+        "sma200": 248.04,
+        "above200": false,
+        "sma200Rising": false,
+        "rsi": 41.68,
+        "rsiDiv": false,
+        "macd": 1.86,
+        "macdSig": 3.33,
+        "histRising": false,
+        "adx": 24.2,
+        "rsVsNifty": -0.28
+      },
+      "annualZone": "Ann S3–P Zone",
+      "annS3": 140.15,
+      "annPivot": 254.97,
+      "annStatus": null,
+      "isPriorWinner": false,
+      "hasGoldenConfluence": true,
+      "latestDate": "2027-01-01",
+      "latestClose": 188.13,
+      "currentRetPct": 0,
+      "peakRetPct": 7.88,
+      "maxDrawdownPct": -1.56,
+      "daysTracked": 1,
+      "daysHeld": 1,
+      "holdRatePct": 100,
+      "hitR3Date": null,
+      "status": "Holding S3",
+      "daily": {
+        "2027-01-01": {
+          "state": "trigger",
+          "o": 201.45,
+          "h": 202.95,
+          "l": 185.2,
+          "c": 188.13,
+          "vol": 65576871,
+          "delPct": 20.36,
+          "dailyChgPct": -6.87,
+          "retPct": 0,
+          "isTrigger": true,
+          "hitR3": false
+        }
+      },
+      "enrichment": null,
+      "sectorRank": 2,
+      "sectorAvgRet": 0,
+      "sectorQuartile": "top",
+      "traps": [
+        "BELOW_FALLING_200DMA",
+        "WIDE_RANGE",
+        "LOW_DELIVERY"
+      ],
+      "readinessScore": 31.54,
+      "readinessBreakdown": {
+        "trendPts": 3.86,
+        "rejPts": 9.68,
+        "momPts": 8,
+        "confPts": 10,
+        "convPts": 0
+      },
+      "rankScore": 51.51,
+      "scoreBreakdown": {
+        "returnPts": 14,
+        "peakPts": 10.51,
+        "holdPts": 20,
+        "delPts": 0,
         "sigPts": 7
       },
       "trafficLight": "RED",
@@ -8898,14 +8901,5 @@
       "readyRank": 8
     }
   ],
-  "newTriggers": [
-    "CASTROLIND",
-    "TORNTPOWER",
-    "HINDPETRO",
-    "KIRLOSBROS",
-    "MGL",
-    "SWIGGY",
-    "KPIL",
-    "JUBLFOOD"
-  ]
+  "newTriggers": []
 }
